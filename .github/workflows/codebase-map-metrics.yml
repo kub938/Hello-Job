@@ -1,0 +1,41 @@
+name: codebase-map-metrics
+
+# 1) 브랜치가 처음 push될 때 -> 생성 시각 기록
+# 2) PR이 머지될 때 -> 리드타임 · 열람 여부 · HTML 정확도 계산 후 저장
+on:
+  create:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+
+jobs:
+  record-branch:
+    if: github.event_name == 'create' && github.event.ref_type == 'branch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/codebase-map
+      - name: 브랜치 생성 시각 기록
+        run: python .github/codebase-map/record_branch.py
+        env:
+          CODEBASE_MAP_SINK_URL: ${{ secrets.CODEBASE_MAP_SINK_URL }}
+          CODEBASE_MAP_TOKEN: ${{ secrets.CODEBASE_MAP_TOKEN }}
+
+  measure-pr:
+    if: github.event_name == 'pull_request' && github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/codebase-map
+      - name: 리드타임 · 열람 여부 · HTML 정확도 측정
+        run: python .github/codebase-map/measure_pr.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CODEBASE_MAP_SINK_URL: ${{ secrets.CODEBASE_MAP_SINK_URL }}
+          CODEBASE_MAP_TOKEN: ${{ secrets.CODEBASE_MAP_TOKEN }}

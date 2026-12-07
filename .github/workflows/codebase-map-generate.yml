@@ -1,0 +1,126 @@
+name: codebase-map-generate
+
+# 팀원 누구든 GitHub에서 이슈를 만들면 자동 실행
+#  1) A/B 배정 (html / control 반반)
+#  2) Claude가 코드베이스를 분석해 HTML 생성 (control도 정확도 측정용으로 생성만 함)
+#  3) html 그룹이면 GitHub Pages에 올리고 이슈에 링크 코멘트
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "이미 있는 이슈에 수동 실행할 때 이슈 번호"
+        required: true
+
+permissions:
+  contents: write   # codebase-maps 브랜치에 HTML 커밋
+  issues: write     # 이슈에 링크 코멘트
+  id-token: write
+
+jobs:
+  generate:
+    # 저장소 멤버/협업자가 만든 이슈만 (외부인이 API 비용을 쓰지 못하게)
+    if: >
+      github.event_name == 'workflow_dispatch' ||
+      contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+      CODEBASE_MAP_SINK_URL: ${{ secrets.CODEBASE_MAP_SINK_URL }}
+      CODEBASE_MAP_TOKEN: ${{ secrets.CODEBASE_MAP_TOKEN }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 이슈 키 · A/B 배정
+        id: ab
+        run: |
+          KEY="$(jq -r .issue_key_prefix .github/codebase-map/config.json)${ISSUE_NUMBER}"
+          GROUP="$(cd .github/codebase-map && python assign_group.py "$KEY" | tail -1)"
+          GEN_CONTROL="$(jq -r .generate_for_control .github/codebase-map/config.json)"
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          echo "group=$GROUP" >> "$GITHUB_OUTPUT"
+          if [ "$GROUP" = "html" ] || [ "$GEN_CONTROL" = "true" ]; then echo "generate=true" >> "$GITHUB_OUTPUT"; fi
+          echo "### $KEY → $GROUP" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 이슈 내용과 프롬프트 준비
+        if: steps.ab.outputs.generate == 'true'
+        run: |
+          mkdir -p "$RUNNER_TEMP/cbm"
+          gh issue view "$ISSUE_NUMBER" --json title,body,labels \
+            --jq '"# " + .title + "\n\n라벨: " + ([.labels[].name] | join(", ")) + "\n\n" + (.body // "")' \
+            > "$RUNNER_TEMP/cbm/issue.md"
+          KEY="${{ steps.ab.outputs.key }}"
+          sed -e "s#__ISSUE_FILE__#$RUNNER_TEMP/cbm/issue.md#" \
+              -e "s#__OUT_HTML__#$RUNNER_TEMP/cbm/$KEY.raw.html#" \
+              -e "s#__OUT_MANIFEST__#$RUNNER_TEMP/cbm/$KEY.manifest.json#" \
+              .github/codebase-map/prompt.md > "$RUNNER_TEMP/cbm/prompt.md"
+          {
+            echo 'PROMPT<<__CBM_EOF__'
+            cat "$RUNNER_TEMP/cbm/prompt.md"
+            echo '__CBM_EOF__'
+          } >> "$GITHUB_ENV"
+
+      - name: Claude로 코드베이스 분석 · HTML 생성
+        if: steps.ab.outputs.generate == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          prompt: ${{ env.PROMPT }}
+          # 읽기 + 파일 쓰기만 허용 (명령 실행 · 네트워크 · git 조작 불가)
+          claude_args: >-
+            --allowedTools Read,Glob,Grep,Write
+            --disallowedTools Bash,WebFetch,WebSearch,Edit
+            --add-dir ${{ runner.temp }}/cbm
+
+      - name: 측정 코드 삽입 · manifest 전송
+        if: steps.ab.outputs.generate == 'true'
+        run: |
+          KEY="${{ steps.ab.outputs.key }}"
+          python .github/codebase-map/inject_snippet.py "$KEY" \
+            "$RUNNER_TEMP/cbm/$KEY.raw.html" "$RUNNER_TEMP/cbm/$KEY.manifest.json" \
+            "$RUNNER_TEMP/cbm/out/$KEY.html"
+
+      - name: GitHub Pages에 게시 (html 그룹만)
+        if: steps.ab.outputs.group == 'html'
+        run: |
+          KEY="${{ steps.ab.outputs.key }}"
+          SITE="$RUNNER_TEMP/site"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 동시에 이슈가 여러 개 생겨도 push 충돌이 나지 않게 재시도
+          for attempt in 1 2 3 4 5; do
+            rm -rf "$SITE" && mkdir -p "$SITE" && cd "$SITE"
+            git init -q
+            git remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            if git fetch -q --depth 1 origin codebase-maps; then
+              git checkout -q -b codebase-maps FETCH_HEAD
+            else
+              git checkout -q --orphan codebase-maps
+              touch .nojekyll
+            fi
+            mkdir -p maps
+            cp "$RUNNER_TEMP/cbm/out/$KEY.html" "maps/$KEY.html"
+            git add -A && git commit -q -m "codebase map: $KEY"
+            if git push -q origin codebase-maps; then exit 0; fi
+            sleep $((attempt * 5))
+          done
+          echo "push 실패" && exit 1
+
+      - name: 이슈에 링크 코멘트 (html 그룹만)
+        if: steps.ab.outputs.group == 'html'
+        run: |
+          KEY="${{ steps.ab.outputs.key }}"
+          BASE="$(jq -r .pages_base_url .github/codebase-map/config.json)"
+          if [ -z "$BASE" ]; then
+            BASE="https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}"
+          fi
+          cat > "$RUNNER_TEMP/comment.md" <<EOF
+          🗺️ **코드베이스 맵**: ${BASE}/maps/${KEY}.html
+
+          이 이슈와 관련된 모듈·흐름·원인 후보 위치를 정리했어요. 작업 전에 한 번 보고, 다 보셨으면 오른쪽 아래 버튼으로 도움이 됐는지 알려 주세요.
+          _(Pages 반영까지 1~2분 걸릴 수 있어요)_
+          EOF
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/comment.md"
