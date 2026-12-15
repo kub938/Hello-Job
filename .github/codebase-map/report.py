@@ -2,16 +2,15 @@
 
 사용법
   # 구글 시트의 result, vote 탭을 CSV로 내려받은 경우
-  python scripts/report.py --result-csv result.csv --vote-csv vote.csv
+  python report.py --result-csv result.csv --vote-csv vote.csv
   # 저장소에서 바로 가져오는 경우
-  CODEBASE_MAP_SINK_URL=... CODEBASE_MAP_TOKEN=... python scripts/report.py
+  CODEBASE_MAP_SINK_URL=... CODEBASE_MAP_TOKEN=... python report.py
 
 리포트 구성
-  1. 데이터 개요 + A/B 배정 균형 확인
-  2. A/B 비교: 브랜치 생성 → 첫 커밋 (control vs html 전체 vs html 열람 vs html 미열람)
-  3. 주별 HTML 사용 추이 (html 그룹 이슈 중 첫 커밋 전에 열람한 비율)
-  4. 사용자 투표 (도움됨 / 도움 안 됨 / 분석 오류), 주별 추이
-  5. HTML 정확도
+  1. 월별 해결 이슈 수 (주 지표): 도입 전 vs 도입 후
+  2. 주별 HTML 사용률 (해결된 이슈 중 PR 작성자가 머지 전에 HTML을 연 비율)
+  3. 사용자 투표 (도움됨 / 도움 안 됨 / 분석 오류), 주별 추이
+  4. HTML 정확도
 """
 from __future__ import annotations
 
@@ -19,13 +18,14 @@ import argparse
 import csv
 import json
 import os
-import random
 import statistics
 import sys
 import urllib.parse
 import urllib.request
 from collections import Counter, defaultdict
 from datetime import datetime
+
+from metrics import month_kst
 
 VOTE_LABELS = {"helpful": "도움됨", "not_helpful": "도움 안 됨", "wrong": "분석 오류"}
 
@@ -62,117 +62,70 @@ def week_of(ts: str) -> str | None:
     return f"{y}-W{w:02d}"
 
 
-# --------------------------------------------------------------- 통계 ----
-
-def pctl(values: list[float], q: float):
-    if not values:
-        return None
-    s = sorted(values)
-    k = (len(s) - 1) * q
-    lo, hi = int(k), min(int(k) + 1, len(s) - 1)
-    return s[lo] + (s[hi] - s[lo]) * (k - lo)
-
-
-def permutation_p(a: list[float], b: list[float], n_iter: int = 10000, seed: int = 0):
-    """두 그룹 중앙값 차이가 우연히 나올 확률(양측). 표본이 작아도 쓸 수 있는 방법."""
-    if len(a) < 2 or len(b) < 2:
-        return None
-    rng = random.Random(seed)
-    observed = abs(statistics.median(a) - statistics.median(b))
-    pooled, na, hits = a + b, len(a), 0
-    for _ in range(n_iter):
-        rng.shuffle(pooled)
-        if abs(statistics.median(pooled[:na]) - statistics.median(pooled[na:])) >= observed:
-            hits += 1
-    return hits / n_iter
-
-
 def fmt(x, unit="", digits=1):
     return "-" if x is None else f"{x:.{digits}f}{unit}"
 
 
-def leads(rows):
-    return [v for v in (to_float(r.get("lead_hours_business")) for r in rows) if v is not None]
+def resolved_by_month(results: list[dict]) -> dict[str, int]:
+    """이슈 하나는 한 번만 센다. PR 여러 개로 나눠 머지했으면 가장 이른 머지 월."""
+    first = {}
+    for r in results:
+        m = month_kst(str(r.get("merged_at") or ""))
+        if m and r.get("issue"):
+            first[r["issue"]] = min(first.get(r["issue"], m), m)
+    return dict(Counter(first.values()))
+
+
+def after_intro(results: list[dict], cfg: dict) -> list[dict]:
+    start = cfg.get("introduced_on") or ""
+    if not start:
+        return results
+    return [r for r in results if month_kst(str(r.get("merged_at") or "")) and
+            str(r.get("merged_at"))[:10] >= start]
 
 
 # ------------------------------------------------------------- 섹션들 ----
 
-def ab_arms(results: list[dict]) -> dict[str, list[dict]]:
-    html = [r for r in results if r.get("ab_group") == "html"]
-    return {
-        "control (HTML 없음)": [r for r in results if r.get("ab_group") == "control"],
-        "html 전체": html,
-        "html · 열람": [r for r in html if to_bool(r.get("html_viewed"))],
-        "html · 미열람": [r for r in html if not to_bool(r.get("html_viewed"))],
-    }
+def section_resolved(results, cfg) -> str:
+    before = {str(k): int(v) for k, v in (cfg.get("baseline_monthly_resolved") or {}).items()}
+    after = resolved_by_month(after_intro(results, cfg))
+    sample = cfg.get("baseline_is_sample", True)
 
+    out = ["## 1. 월별 해결 이슈 수 (주 지표)"]
+    if before and sample:
+        out.append("> ⚠️ **도입 전 수치는 가짜 샘플 데이터다.** 파이프라인 확인용이며, 이 비교를 실제 효과로 "
+                   "보고하면 안 된다. 실제 도입 전 수치로 바꾼 뒤 config의 `baseline_is_sample`을 false로 둘 것.")
+    out += ["", "| 월 | 구분 | 해결 수 | 출처 |", "|---|---|---|---|"]
+    for m in sorted(before):
+        out.append(f"| {m} | 도입 전 | {before[m]} | {'가짜 샘플' if sample else 'config 입력'} |")
+    for m in sorted(after):
+        out.append(f"| {m} | 도입 후 | {after[m]} | 실측 (PR 머지) |")
+    if not before and not after:
+        out.append("| (데이터 없음) | | | |")
 
-def section_overview(results, assignments) -> str:
-    out = ["## 1. 데이터 개요"]
-    by_group = Counter(r.get("ab_group", "미배정") for r in results)
-    out.append(f"측정 완료 이슈 {len(results)}건 · " +
-               " · ".join(f"{k} {v}건" for k, v in sorted(by_group.items())))
-    if assignments:
-        a = Counter(r["group"] for r in assignments)
-        out.append(f"배정된 이슈 {len(assignments)}건 · html {a.get('html', 0)} / control {a.get('control', 0)}")
-    h, c = by_group.get("html", 0), by_group.get("control", 0)
-    if h + c >= 10 and min(h, c) / max(h, c) < 0.7:
-        out.append("> ⚠️ 측정 완료 건수가 한쪽으로 치우침. 배정은 반반인데 한 그룹만 PR이 덜 머지됐다면 "
-                   "그 자체가 차이일 수 있으니 미완료 이슈를 확인할 것.")
-    return "\n".join(out)
-
-
-def section_ab(results) -> str:
-    arms = ab_arms(results)
-    out = ["\n## 2. A/B 비교: 브랜치 생성 → 첫 커밋 (근무시간)",
-           "| 그룹 | n | 중앙값 | p75 |", "|---|---|---|---|"]
-    for name, rows in arms.items():
-        vs = leads(rows)
-        out.append(f"| {name} | {len(vs)} | {fmt(statistics.median(vs) if vs else None, 'h')} "
-                   f"| {fmt(pctl(vs, .75), 'h')} |")
-
-    c, h = leads(arms["control (HTML 없음)"]), leads(arms["html 전체"])
-    p = permutation_p(c, h)
-    if p is not None:
-        diff = statistics.median(c) - statistics.median(h)
-        out.append(f"\ncontrol 대비 html 전체 중앙값 차이: **{fmt(diff, 'h')}** "
-                   f"(순열검정 p={p:.3f}{', 우연일 가능성 낮음' if p < 0.05 else ', 아직 우연과 구분 어려움'})")
-    out.append("\n> 주 비교는 **control vs html 전체**. 무작위 배정이 지켜지는 비교라 공정하다. "
-               "'html · 열람'은 열어본 사람만 고른 집단이라 효과가 부풀려질 수 있으니 참고용으로 본다.")
-
-    out.append("\n### 레벨 × 난이도별 중앙값 (n)")
-    groups = sorted({(r.get("level", "미분류"), r.get("difficulty", "미분류")) for r in results})
-    out.append("| 레벨 · 난이도 | control | html 전체 | html · 열람 |")
-    out.append("|---|---|---|---|")
-    for lv, df in groups:
-        cells = []
-        for name in ["control (HTML 없음)", "html 전체", "html · 열람"]:
-            vs = leads([r for r in arms[name] if r.get("level") == lv and r.get("difficulty") == df])
-            cells.append(f"{fmt(statistics.median(vs), 'h')} ({len(vs)})" if vs else "-")
-        out.append(f"| {lv} · {df} | " + " | ".join(cells) + " |")
-
-    out.append("\n### 사람별 중앙값 (n) — 같은 사람 안에서 비교")
-    out.append("| 사람 | control | html 전체 |")
-    out.append("|---|---|---|")
-    for person in sorted({r.get("author", "") for r in results}):
-        cells = []
-        for name in ["control (HTML 없음)", "html 전체"]:
-            vs = leads([r for r in arms[name] if r.get("author") == person])
-            cells.append(f"{fmt(statistics.median(vs), 'h')} ({len(vs)})" if vs else "-")
-        out.append(f"| {person} | " + " | ".join(cells) + " |")
+    if before and after:
+        b = statistics.mean(before.values())
+        a = statistics.mean(after.values())
+        change = (a - b) / b * 100 if b else None
+        out.append(f"\n도입 전 월평균 **{b:.1f}건** → 도입 후 월평균 **{a:.1f}건** "
+                   f"({'+' if a >= b else ''}{a - b:.1f}건, {fmt(change, '%')})"
+                   f"{'  ← 가짜 샘플 기준' if sample else ''}")
+    out.append("\n> 해결 = `Closes #번호`로 이슈에 연결된 PR이 머지된 것. 한 이슈는 한 번만 센다. "
+               "월별 해결 수는 그달 들어온 이슈 양·인원·휴가에도 흔들리므로, 2~4장(실제로 쓰였는지, 맞았는지)과 "
+               "함께 읽어야 HTML 효과라고 말할 수 있다.")
     return "\n".join(out)
 
 
 def section_usage(results) -> str:
-    html = [r for r in results if r.get("ab_group") == "html"]
+    html = results
     weekly = defaultdict(lambda: [0, 0])
     for r in html:
         w = week_of(r.get("merged_at", ""))
         if w:
             weekly[w][0] += 1
             weekly[w][1] += to_bool(r.get("html_viewed"))
-    out = ["\n## 3. 주별 HTML 사용 추이 (html 그룹, 머지 주 기준)",
-           "| 주 | 해결 이슈 | 첫 커밋 전 열람 | 미열람 | 사용률 |", "|---|---|---|---|---|"]
+    out = ["\n## 2. 주별 HTML 사용률 (도입 후 해결된 이슈, 머지 주 기준)",
+           "| 주 | 해결 이슈 | 머지 전 열람 | 미열람 | 사용률 |", "|---|---|---|---|---|"]
     for w in sorted(weekly):
         n, v = weekly[w]
         out.append(f"| {w} | {n} | {v} | {n - v} | {v / n * 100:.0f}% |")
@@ -182,12 +135,13 @@ def section_usage(results) -> str:
     if total:
         v = sum(to_bool(r.get("html_viewed")) for r in html)
         out.append(f"\n전체 사용률: {v}/{total} ({v / total * 100:.0f}%). "
-                   "사용률이 주마다 오르면 팀이 HTML을 쓸모 있다고 느낀다는 신호, 떨어지면 신호 반대.")
+                   "사용률이 떨어질 때 투표·정확도도 같이 나빠지면 효과가 없다는 신호이고, "
+                   "투표·정확도는 그대로인데 열람만 줄면 코드에 익숙해져 덜 필요해진 것일 수 있다.")
     return "\n".join(out)
 
 
 def section_votes(votes) -> str:
-    out = ["\n## 4. 사용자 투표 (1인 1이슈 1표)"]
+    out = ["\n## 3. 사용자 투표 (1인 1이슈 1표)"]
     if not votes:
         out.append("(데이터 없음)")
         return "\n".join(out)
@@ -224,7 +178,7 @@ def section_accuracy(results) -> str:
         vs = [v for v in (to_float(r.get(col)) for r in rows) if v is not None]
         return (statistics.mean(vs) * 100 if vs else None), len(vs)
 
-    out = ["\n## 5. HTML 정확도 (manifest가 있는 모든 이슈, 그룹·열람 무관)",
+    out = ["\n## 4. HTML 정확도 (manifest가 있는 모든 이슈, 열람 여부 무관)",
            "| 지표 | 평균 | n |", "|---|---|---|"]
     for col, name in [("file_recall", "파일 Recall (실제 변경 중 HTML이 짚은 비율)"),
                       ("file_precision", "파일 Precision (HTML이 짚은 것 중 실제 변경 비율)"),
@@ -243,28 +197,27 @@ def section_accuracy(results) -> str:
     return "\n".join(out)
 
 
-def build_report(results, votes, assignments) -> str:
+def build_report(results, votes, cfg) -> str:
+    after = after_intro(results, cfg)
     return "\n".join([
         "# 코드베이스 맵 측정 리포트\n",
-        section_overview(results, assignments),
-        section_ab(results),
-        section_usage(results),
+        section_resolved(results, cfg),
+        section_usage(after),
         section_votes(votes),
-        section_accuracy(results),
+        section_accuracy(after),
         "\n> 표본이 적은 칸(n<5)은 경향 확인용으로만 해석할 것.",
     ]) + "\n"
 
 
 def main():
+    from sink import load_config
     ap = argparse.ArgumentParser()
     ap.add_argument("--result-csv", "--csv", dest="result_csv")
     ap.add_argument("--vote-csv")
-    ap.add_argument("--assignment-csv")
     args = ap.parse_args()
     results = load("result", args.result_csv)
     votes = load("vote", args.vote_csv)
-    assignments = load("assignment", args.assignment_csv)
-    sys.stdout.write(build_report(results, votes, assignments))
+    sys.stdout.write(build_report(results, votes, load_config()))
 
 
 if __name__ == "__main__":

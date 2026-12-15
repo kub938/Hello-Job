@@ -1,10 +1,9 @@
 """측정 로직 (순수 함수만 모아둔 파일 - 네트워크 호출 없음, 테스트 대상).
 
-- 근무시간 기준 리드타임 계산
-- HTML 열람 여부 판정 (첫 커밋 '이전'에 PR 작성자가 열람했는가)
+- HTML 열람 여부 판정 (PR 머지 '이전'에 PR 작성자가 열람했는가)
 - HTML 정확도 계산 (HTML이 가리킨 파일 vs 최종 PR 변경 파일)
-- 난이도 결정 (이슈 라벨)
-- 이슈 키 추출 (브랜치 / PR 본문)
+- 이슈 키 추출 (PR 본문 / 브랜치)
+- 해결 월 (한국 시간 기준)
 """
 from __future__ import annotations
 
@@ -25,32 +24,11 @@ def parse_time(value: str) -> datetime:
     return dt.astimezone(timezone.utc)
 
 
-def business_hours_between(start: datetime, end: datetime, cfg: dict) -> float:
-    """start~end 사이의 '근무시간'만 시간 단위로 합산한다.
-
-    cfg 예: {"utc_offset_hours": 9, "start_hour": 10, "end_hour": 19,
-             "weekdays": [0,1,2,3,4]}   # 0=월요일
-    퇴근 후·주말에 비어 있던 시간이 리드타임을 부풀리지 않게 하기 위함.
-    """
-    if end <= start:
-        return 0.0
-    tz = timezone(timedelta(hours=cfg.get("utc_offset_hours", 9)))
-    s, e = start.astimezone(tz), end.astimezone(tz)
-    total = timedelta()
-    day = s.replace(hour=0, minute=0, second=0, microsecond=0)
-    while day <= e:
-        if day.weekday() in cfg.get("weekdays", [0, 1, 2, 3, 4]):
-            work_start = day.replace(hour=cfg.get("start_hour", 10))
-            work_end = day.replace(hour=cfg.get("end_hour", 19))
-            lo, hi = max(s, work_start), min(e, work_end)
-            if hi > lo:
-                total += hi - lo
-        day += timedelta(days=1)
-    return round(total.total_seconds() / 3600, 2)
-
-
-def wall_hours_between(start: datetime, end: datetime) -> float:
-    return round((end - start).total_seconds() / 3600, 2)
+def month_kst(value: str) -> str | None:
+    """ISO 시각 -> 한국 시간 기준 'YYYY-MM'."""
+    if not value:
+        return None
+    return parse_time(value).astimezone(timezone(timedelta(hours=9))).strftime("%Y-%m")
 
 
 # ------------------------------------------------------------- 이슈 키 ----
@@ -80,17 +58,20 @@ def issue_number(key: str, cfg: dict) -> int:
 # ---------------------------------------------------------- 열람 여부 ----
 
 def first_view_before(views: list[dict], viewer: str, deadline: datetime | None) -> datetime | None:
-    """viewer(GitHub 아이디)가 deadline(첫 커밋) 이전에 처음 열람한 시각.
+    """viewer(GitHub 아이디)가 deadline(PR 머지) 이전에 처음 열람한 시각.
 
-    첫 커밋 '이후'의 열람은 파악에 쓰였다고 볼 수 없으므로 제외한다.
-    deadline이 없으면(커밋 정보 없음) 모든 열람을 인정한다.
+    머지 '이후'의 열람은 해결에 쓰였다고 볼 수 없으므로 제외한다.
+    deadline이 없으면 모든 열람을 인정한다.
     """
     viewer = (viewer or "").strip().lower()
     times = []
     for v in views:
         if (v.get("viewer") or "").strip().lower() != viewer:
             continue
-        t = parse_time(v["viewed_at"])
+        raw = v.get("received_at") or v.get("viewed_at")
+        if not raw:
+            continue
+        t = parse_time(str(raw))
         if deadline is None or t <= deadline:
             times.append(t)
     return min(times) if times else None
@@ -172,14 +153,3 @@ def accuracy(predicted_files: list[str], changed_files: list[str],
         "module": module_level,
         f"top{top_k}_hit": (any(p in actual_set for p in top) if top and actual_set else None),
     }
-
-
-# ------------------------------------------------------------ 난이도 ----
-
-def difficulty_bucket(labels: list[str], cfg: dict) -> str | None:
-    """이슈/PR 라벨 difficulty:S|M|L -> S|M|L"""
-    prefix = cfg.get("label_prefix", "difficulty:")
-    for label in labels or []:
-        if label.lower().startswith(prefix.lower()):
-            return label[len(prefix):].strip().upper() or None
-    return None

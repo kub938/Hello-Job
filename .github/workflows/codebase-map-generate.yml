@@ -1,9 +1,8 @@
 name: codebase-map-generate
 
 # 팀원 누구든 GitHub에서 이슈를 만들면 자동 실행
-#  1) A/B 배정 (html / control 반반)
-#  2) Claude가 코드베이스를 분석해 HTML 생성 (control도 정확도 측정용으로 생성만 함)
-#  3) html 그룹이면 GitHub Pages에 올리고 이슈에 링크 코멘트
+#  1) Claude가 코드베이스를 분석해 HTML 생성 + 예측 파일 목록(manifest) 전송
+#  2) GitHub Pages에 올리고 이슈에 링크 코멘트 (모든 이슈)
 on:
   issues:
     types: [opened]
@@ -34,19 +33,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: 이슈 키 · A/B 배정
+      - name: 이슈 키
         id: ab
         run: |
           KEY="$(jq -r .issue_key_prefix .github/codebase-map/config.json)${ISSUE_NUMBER}"
-          GROUP="$(cd .github/codebase-map && python assign_group.py "$KEY" | tail -1)"
-          GEN_CONTROL="$(jq -r .generate_for_control .github/codebase-map/config.json)"
           echo "key=$KEY" >> "$GITHUB_OUTPUT"
-          echo "group=$GROUP" >> "$GITHUB_OUTPUT"
-          if [ "$GROUP" = "html" ] || [ "$GEN_CONTROL" = "true" ]; then echo "generate=true" >> "$GITHUB_OUTPUT"; fi
-          echo "### $KEY → $GROUP" >> "$GITHUB_STEP_SUMMARY"
+          echo "### $KEY" >> "$GITHUB_STEP_SUMMARY"
 
       - name: 이슈 내용과 프롬프트 준비
-        if: steps.ab.outputs.generate == 'true'
         run: |
           mkdir -p "$RUNNER_TEMP/cbm"
           gh issue view "$ISSUE_NUMBER" --json title,body,labels \
@@ -64,7 +58,6 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: Claude로 코드베이스 분석 · HTML 생성
-        if: steps.ab.outputs.generate == 'true'
         uses: anthropics/claude-code-action@v1
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
@@ -76,15 +69,13 @@ jobs:
             --add-dir ${{ runner.temp }}/cbm
 
       - name: 측정 코드 삽입 · manifest 전송
-        if: steps.ab.outputs.generate == 'true'
         run: |
           KEY="${{ steps.ab.outputs.key }}"
           python .github/codebase-map/inject_snippet.py "$KEY" \
             "$RUNNER_TEMP/cbm/$KEY.raw.html" "$RUNNER_TEMP/cbm/$KEY.manifest.json" \
             "$RUNNER_TEMP/cbm/out/$KEY.html"
 
-      - name: GitHub Pages에 게시 (html 그룹만)
-        if: steps.ab.outputs.group == 'html'
+      - name: GitHub Pages에 게시
         run: |
           KEY="${{ steps.ab.outputs.key }}"
           SITE="$RUNNER_TEMP/site"
@@ -109,8 +100,7 @@ jobs:
           done
           echo "push 실패" && exit 1
 
-      - name: 이슈에 링크 코멘트 (html 그룹만)
-        if: steps.ab.outputs.group == 'html'
+      - name: 이슈에 링크 코멘트
         run: |
           KEY="${{ steps.ab.outputs.key }}"
           BASE="$(jq -r .pages_base_url .github/codebase-map/config.json)"

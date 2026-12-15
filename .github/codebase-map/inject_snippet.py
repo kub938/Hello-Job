@@ -58,7 +58,7 @@ def main():
     Path(out_path).parent.mkdir(parents=True, exist_ok=True)
     Path(out_path).write_text(html, encoding="utf-8")
     print(f"manifest 파일 {len(manifest['files'])}개: {manifest['files']}")
-    # 정확도 계산용 - html/control 그룹 모두 전송
+    # 정확도 계산용 - 모든 이슈에서 전송
     print(sink_post(cfg, {"type": "manifest", **manifest}))
 
 

@@ -1,8 +1,10 @@
 {
   "sink_url": "https://script.google.com/macros/s/REPLACE_ME/exec",
+  "introduced_on": "",
+  "baseline_monthly_resolved": {},
+  "baseline_is_sample": true,
   "issue_key_prefix": "GH-",
   "branch_issue_pattern": "(?:^|/)(?:issue-?)?(\\d+)(?:-|$)",
-  "generate_for_control": true,
   "pages_base_url": "",
   "module_depth": 0,
   "ignore_patterns": [
@@ -16,21 +18,5 @@
     "**/gradlew",
     "**/gradlew.bat",
     "**/*.lock"
-  ],
-  "business_hours": {
-    "utc_offset_hours": 9,
-    "start_hour": 10,
-    "end_hour": 19,
-    "weekdays": [
-      0,
-      1,
-      2,
-      3,
-      4
-    ]
-  },
-  "members": {},
-  "difficulty": {
-    "label_prefix": "difficulty:"
-  }
+  ]
 }

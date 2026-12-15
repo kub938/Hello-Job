@@ -2,12 +2,10 @@
  * 코드베이스 맵 측정 데이터 저장소 (Google Apps Script + Google Sheets)
  *
  * 시트 (없으면 자동 생성)
- *   assignment : A/B 배정 결과 (이슈별 html / control)
  *   view       : HTML 열람 기록                 (브라우저, 토큰 없음)
  *   vote       : 도움됨/도움 안 됨/분석 오류 투표 (브라우저, 토큰 없음, 1인 1이슈 1표)
  *   manifest   : HTML이 가리킨 파일 목록        (HTML 생성 파이프라인)
- *   branch     : 브랜치 생성 시각               (GitHub Actions)
- *   result     : 이슈별 최종 측정 결과          (GitHub Actions)
+ *   result     : 해결된 이슈별 측정 결과        (GitHub Actions, PR 머지 시)
  *
  * 설정: 프로젝트 설정 > 스크립트 속성에 WRITE_TOKEN 추가 (GitHub 시크릿 CODEBASE_MAP_TOKEN과 같은 값)
  * 배포: 배포 > 새 배포 > 웹 앱 / 실행: 나 / 액세스: 모든 사용자
@@ -15,15 +13,12 @@
  */
 
 const HEADERS = {
-  assignment: ['received_at', 'issue', 'group'],
   view: ['received_at', 'issue', 'viewer', 'page'],
   vote: ['received_at', 'issue', 'viewer', 'vote', 'reason'],
   manifest: ['received_at', 'issue', 'generated_at', 'files'],
-  branch: ['received_at', 'issue', 'branch', 'created_by', 'created_at'],
   result: [
-    'received_at', 'issue', 'ab_group', 'pr_number', 'pr_url', 'author', 'level', 'difficulty',
-    'merged_at', 'html_viewed', 'first_viewed_at', 'author_vote',
-    'branch_created_at', 'first_commit_at', 'lead_hours_business', 'lead_hours_wall',
+    'received_at', 'issue', 'pr_number', 'pr_url', 'author', 'merged_at',
+    'html_viewed', 'first_viewed_at', 'author_vote',
     'has_manifest', 'file_precision', 'file_recall', 'file_f1',
     'module_precision', 'module_recall', 'module_f1', 'top3_hit',
     'missed_files', 'extra_files', 'notes',
@@ -43,7 +38,7 @@ function doPost(e) {
     return json_({ ok: false, error: 'invalid_json' });
   }
   const type = body.type;
-  const known = HEADERS[type] || type === 'assign';
+  const known = !!HEADERS[type];
   if (!known) return json_({ ok: false, error: 'unknown_type' });
   if (PUBLIC_TYPES.indexOf(type) === -1 && !authorized_(body.token)) {
     return json_({ ok: false, error: 'unauthorized' });
@@ -57,7 +52,6 @@ function doPost(e) {
   const lock = LockService.getScriptLock();
   lock.waitLock(10000);
   try {
-    if (type === 'assign') return json_(assign_(body.issue));
     if (type === 'vote') return json_(vote_(body));
     if (type === 'manifest' && typeof body.files !== 'string') {
       body.files = JSON.stringify(body.files || []);
@@ -67,29 +61,6 @@ function doPost(e) {
   } finally {
     lock.releaseLock();
   }
-}
-
-/**
- * A/B 배정 (블록 랜덤화, 블록 크기 2)
- * - 같은 이슈는 항상 같은 그룹을 돌려준다 (재시도해도 안전)
- * - 짝수 번째 이슈: 무작위, 홀수 번째 이슈: 직전과 반대 그룹
- *   -> 표본이 적어도 html / control 수가 항상 반반(차이 최대 1)으로 유지된다
- */
-function assign_(issue) {
-  const sh = sheet_('assignment');
-  const values = sh.getDataRange().getValues();
-  for (let i = 1; i < values.length; i++) {
-    if (values[i][1] === issue) return { ok: true, issue: issue, group: values[i][2], existing: true };
-  }
-  const n = values.length - 1;
-  let group;
-  if (n % 2 === 0) {
-    group = Math.random() < 0.5 ? 'html' : 'control';
-  } else {
-    group = values[values.length - 1][2] === 'html' ? 'control' : 'html';
-  }
-  append_('assignment', { received_at: new Date().toISOString(), issue: issue, group: group });
-  return { ok: true, issue: issue, group: group, existing: false };
 }
 
 /** 투표: 한 사용자는 한 HTML(이슈)에 한 번만 */
@@ -129,7 +100,7 @@ function doGet(e) {
     o.viewed_at = o.received_at; // view 시트용 별칭
     return o;
   });
-  ['issue', 'branch'].forEach(function (k) {
+  ['issue'].forEach(function (k) {
     if (p[k]) rows = rows.filter(function (r) { return String(r[k]) === p[k]; });
   });
   return json_({ ok: true, rows: rows });
