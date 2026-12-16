@@ -53,7 +53,7 @@ PR 머지 ────▶ [metrics 워크플로] result 1행 (해결 시각·머
 ### 2. GitHub 저장소
 1. `.github/` 폴더를 **기본 브랜치**(master)에 머지한다. 이슈 이벤트는 기본 브랜치에 있는 워크플로만 실행한다.
 2. Settings → Secrets and variables → Actions
-   - `ANTHROPIC_API_KEY`
+   - `CLAUDE_CODE_OAUTH_TOKEN`: Claude 구독 토큰. 터미널에서 `claude setup-token` 실행 후 나온 값 (API 크레딧 불필요, 발급한 사람의 구독 한도에서 차감)
    - `CODEBASE_MAP_SINK_URL`: 1-4의 URL
    - `CODEBASE_MAP_TOKEN`: 1-3의 `WRITE_TOKEN`과 같은 값
 3. Settings → Pages → Source: **Deploy from a branch** → `codebase-maps` / `(root)`. 이 브랜치는 첫 HTML이 만들어질 때 자동으로 생기니, 첫 이슈 이후에 설정해도 된다.
