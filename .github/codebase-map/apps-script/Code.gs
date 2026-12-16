@@ -7,7 +7,9 @@
  *   manifest   : HTML이 가리킨 파일 목록        (HTML 생성 파이프라인)
  *   result     : 해결된 이슈별 측정 결과        (GitHub Actions, PR 머지 시)
  *
- * 설정: 프로젝트 설정 > 스크립트 속성에 WRITE_TOKEN 추가 (GitHub 시크릿 CODEBASE_MAP_TOKEN과 같은 값)
+ * 설정: 프로젝트 설정 > 스크립트 속성
+ *   WRITE_TOKEN : GitHub 시크릿 CODEBASE_MAP_TOKEN과 같은 값
+ *   SHEET_ID    : (독립 실행형 스크립트일 때만) 데이터를 쌓을 구글 시트 ID. 시트에서 확장 프로그램으로 만든 스크립트라면 비워둔다
  * 배포: 배포 > 새 배포 > 웹 앱 / 실행: 나 / 액세스: 모든 사용자
  * 코드를 고친 뒤에는 배포 > 배포 관리 > 수정 > 새 버전 으로 다시 배포해야 반영된다.
  */
@@ -121,7 +123,8 @@ function authorized_(token) {
 }
 
 function sheet_(name) {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const sheetId = PropertiesService.getScriptProperties().getProperty('SHEET_ID');
+  const ss = sheetId ? SpreadsheetApp.openById(sheetId) : SpreadsheetApp.getActiveSpreadsheet();
   let sh = ss.getSheetByName(name);
   if (!sh) {
     sh = ss.insertSheet(name);
