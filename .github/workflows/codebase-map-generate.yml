@@ -60,7 +60,8 @@ jobs:
       - name: Claude로 코드베이스 분석 · HTML 생성
         uses: anthropics/claude-code-action@v1
         with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Claude 구독(Pro/Max 등) 토큰으로 인증 - API 크레딧 불필요. `claude setup-token`으로 발급
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           prompt: ${{ env.PROMPT }}
           # 읽기 + 파일 쓰기만 허용 (명령 실행 · 네트워크 · git 조작 불가)
           claude_args: >-
