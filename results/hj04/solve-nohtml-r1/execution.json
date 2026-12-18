@@ -1,0 +1,997 @@
+[
+  {
+    "type": "system",
+    "subtype": "init",
+    "cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "tools": [
+      "Task",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DesignSync",
+      "Edit",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "PushNotification",
+      "Read",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SendMessage",
+      "Skill",
+      "TaskStop",
+      "ToolSearch",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Write"
+    ],
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "permissionMode": "auto",
+    "slash_commands": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring",
+      "advisor",
+      "agents",
+      "auto-mode-setup",
+      "autocompact",
+      "clear",
+      "color",
+      "compact",
+      "config",
+      "output-style",
+      "context",
+      "effort",
+      "fast",
+      "focus",
+      "heapdump",
+      "init",
+      "mcp",
+      "import",
+      "model",
+      "__remote-workflow",
+      "workflow-launch-exec",
+      "reload-plugins",
+      "reload-skills",
+      "rename",
+      "ultrareview",
+      "security-review",
+      "usage",
+      "insights",
+      "recap",
+      "skill-doctor",
+      "goal",
+      "design-consent",
+      "design-revoke",
+      "list-agents",
+      "team-onboarding"
+    ],
+    "terminal_slash_commands": [
+      "doctor",
+      "color",
+      "focus",
+      "reload-plugins"
+    ],
+    "apiKeySource": "none",
+    "claude_code_version": "2.1.345",
+    "output_style": "default",
+    "agents": [
+      "claude",
+      "claude-code-guide",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "skills": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-telemetry",
+        "path": "builtin",
+        "source": "cc-plugin-telemetry@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "capabilities": [
+      "interrupt_receipt_v1",
+      "interrupt_cancel_queued_v1",
+      "interrupt_send_now_v1",
+      "interrupt_requeue_taken_v1",
+      "msg_lifecycle_v1",
+      "request_marker_lists_v1",
+      "ask_user_question_unanswered_v1",
+      "lifecycle_wakeup_source_v1",
+      "sdk_mcp_tools_list_changed",
+      "sdk_mcp_manifests",
+      "mcp_read_resource_v1",
+      "mcp_tool_ui_meta_v1",
+      "ui_surface_v1",
+      "mcp_call_result_not_for_model_v1",
+      "mcp_call_soft_error_result_v1",
+      "mcp_call_check_permissions_v1",
+      "voice_call_talk_line_v1",
+      "withdrawn_files_note_v2",
+      "withdrawn_tools_v1",
+      "file_attachments_keep_existing_v1",
+      "ui_pane_widget_v1",
+      "reload_plugins_refuse_if_busy_v1",
+      "get_usage_detached_v1",
+      "rewind_replaces_restart_v1",
+      "draft_activity_no_model_request_v1",
+      "lifecycle_idle_v1",
+      "comment_images_v1"
+    ],
+    "analytics_disabled": false,
+    "product_feedback_disabled": false,
+    "served_by_anthropic": true,
+    "uuid": "49834b85-9d48-4d7b-a34f-d4f7b72c81cf",
+    "sandbox_enabled": false,
+    "memory_paths": {
+      "auto": "/home/runner/.claude/projects/-home-runner-work-Hello-Job-Hello-Job/memory/"
+    },
+    "original_cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "additional_directories": [
+      "/home/runner/work/_temp"
+    ],
+    "messaging_socket_path": "/run/user/1001/cc-socks/3033.sock",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "per_turn_effort_active": true,
+    "ultrathink_available": false,
+    "ultrathink_typed_raises": false,
+    "view_mode": "default",
+    "written_at": "2026-12-18T11:36:31.615Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986DaJtoE5741q6s3fn",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01A6X2WvrrfAMoUraq3LPRTB",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/issue.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5440,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5440
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "8a48c854-2419-4d94-82f1-f49864460d41",
+    "timestamp": "2026-12-18T11:36:33.200Z",
+    "request_id": "req_011Ci986DW6TTxaWabT99S9L",
+    "wire_tool_inputs": {
+      "toolu_01A6X2WvrrfAMoUraq3LPRTB": {
+        "file_path": "/home/runner/work/_temp/cbm/issue.md"
+      }
+    }
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.68,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "228034bc-a15b-4c26-ae3c-041dabc5a074",
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "written_at": "2026-12-18T11:36:33.210Z"
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01A6X2WvrrfAMoUraq3LPRTB",
+          "type": "tool_result",
+          "content": "1\t제목: 면접 질문 유형을 고를 때 자기소개서 기반이 아닌데도 로딩창이 떠요\n2\t\n3\t## 문제\n4\t면접 연습에서 자기소개서 기반 질문을 고른 경우에만 질문 생성 로딩창이 떠야 하는데, 다른 유형을 골라도 로딩창이 떠서 불필요하게 기다리게 돼요.\n5\t\n6\t## 원하는 동작\n7\t자기소개서 기반 질문을 고른 경우에만 생성 로딩창이 떠요.\n8\t\n9\t## 승인 기준\n10\t- [ ] CS·인성 등 다른 유형으로 시작하면 자기소개서 질문 생성 로딩창이 뜨지 않는다\n11\t- [ ] 자기소개서 기반 질문으로 시작하면 로딩창이 뜬다\n12\t\n13\t## 고려한 해결 방안 및 대안\n14\t원인 파악 전이라 정하지 않았어요.\n15\t\n16\t## 추가 컨텍스트\n17\t로딩 문구는 '자기소개서 기반 질문을 생성중 입니다'예요.\n18\t\n19\t> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj04` 브랜치\n20\t\n21\t\n22\t---\n23\t_Generated by [Claude Code](https://claude.ai/code)_\n24\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "e17134b7-f309-4650-b3b8-db11d0ec3b83",
+    "timestamp": "2026-12-18T11:36:33.213Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/_temp/cbm/issue.md",
+        "content": "제목: 면접 질문 유형을 고를 때 자기소개서 기반이 아닌데도 로딩창이 떠요\n\n## 문제\n면접 연습에서 자기소개서 기반 질문을 고른 경우에만 질문 생성 로딩창이 떠야 하는데, 다른 유형을 골라도 로딩창이 떠서 불필요하게 기다리게 돼요.\n\n## 원하는 동작\n자기소개서 기반 질문을 고른 경우에만 생성 로딩창이 떠요.\n\n## 승인 기준\n- [ ] CS·인성 등 다른 유형으로 시작하면 자기소개서 질문 생성 로딩창이 뜨지 않는다\n- [ ] 자기소개서 기반 질문으로 시작하면 로딩창이 뜬다\n\n## 고려한 해결 방안 및 대안\n원인 파악 전이라 정하지 않았어요.\n\n## 추가 컨텍스트\n로딩 문구는 '자기소개서 기반 질문을 생성중 입니다'예요.\n\n> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj04` 브랜치\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+        "numLines": 24,
+        "startLine": 1,
+        "totalLines": 24
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01A6X2WvrrfAMoUraq3LPRTB",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986K5D36ewmgRGqdfPr",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_014zLcYkuat7eCNBmK4G5Qry",
+          "name": "Grep",
+          "input": {
+            "pattern": "생성중 입니다",
+            "output_mode": "content",
+            "glob": "!node_modules"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 557,
+        "cache_read_input_tokens": 20818,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 557
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "9596c48d-87e2-43f8-927d-9d3f840c21c2",
+    "timestamp": "2026-12-18T11:36:34.369Z",
+    "request_id": "req_011Ci986JzjqL7mqaW6xSSZB",
+    "wire_tool_inputs": {
+      "toolu_014zLcYkuat7eCNBmK4G5Qry": {
+        "pattern": "생성중 입니다",
+        "output_mode": "content",
+        "glob": "!node_modules"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_014zLcYkuat7eCNBmK4G5Qry",
+          "type": "tool_result",
+          "content": "frontend/src/pages/Interview/pages/PreparePage.tsx:431:              <div className=\"mt-3\">자기소개서 기반 질문을 생성중 입니다</div>"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "79b8e352-1226-4d9c-8c45-7962d71343ce",
+    "timestamp": "2026-12-18T11:36:34.385Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "frontend/src/pages/Interview/pages/PreparePage.tsx:431:              <div className=\"mt-3\">자기소개서 기반 질문을 생성중 입니다</div>",
+      "numLines": 1,
+      "totalLines": 1
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_014zLcYkuat7eCNBmK4G5Qry",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986Py8riNbqTgQqvXtd",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01LmS11ri7bX5FzmTpJgFMFj",
+          "name": "Grep",
+          "input": {
+            "pattern": "isPending|isLoading|isGenerating|loading|Loading",
+            "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+            "output_mode": "content"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 171,
+        "cache_read_input_tokens": 21375,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 171
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "a55d9054-fcdf-4086-9bfd-0a0b89c8fe92",
+    "timestamp": "2026-12-18T11:36:35.798Z",
+    "request_id": "req_011Ci986PuAYpzGCT4u9si9v",
+    "wire_tool_inputs": {
+      "toolu_01LmS11ri7bX5FzmTpJgFMFj": {
+        "pattern": "isPending|isLoading|isGenerating|loading|Loading",
+        "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+        "output_mode": "content"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01LmS11ri7bX5FzmTpJgFMFj",
+          "type": "tool_result",
+          "content": "14:import Loading from \"@/components/Loading/Loading\";\n426:      {startInterviewMutation.isPending && (\n430:              <Loading />"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "7a073592-4ff5-4914-8e31-eaf12ad18bdb",
+    "timestamp": "2026-12-18T11:36:35.808Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "14:import Loading from \"@/components/Loading/Loading\";\n426:      {startInterviewMutation.isPending && (\n430:              <Loading />",
+      "numLines": 3,
+      "totalLines": 3
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01LmS11ri7bX5FzmTpJgFMFj",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986W5zKmW2HnmnZ7Czu",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01AnGtTZ4fX4pvaJJtvQf4Zd",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+            "offset": 20,
+            "limit": 420
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 213,
+        "cache_read_input_tokens": 21546,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 213
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "9f478043-218c-4948-811b-b9bfea4752a3",
+    "timestamp": "2026-12-18T11:36:37.116Z",
+    "request_id": "req_011Ci986W1mkDMWYZwJyDim3",
+    "wire_tool_inputs": {
+      "toolu_01AnGtTZ4fX4pvaJJtvQf4Zd": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+        "offset": 20,
+        "limit": 420
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01AnGtTZ4fX4pvaJJtvQf4Zd",
+          "type": "tool_result",
+          "content": "20\t  kind: string; // 장치 유형(videoinput, audioinput 등)\n21\t  label: string; // 사용자가 읽을 수 있는 장치 이름\n22\t}\n23\t\n24\tfunction PreparePage() {\n25\t  const {\n26\t    videoDevices, //사용 가능한 카메라 장치 목록\n27\t    setVideoDevices,\n28\t    selectedVideo, //선택된 카메라 장치 ID\n29\t    setSelectedVideo,\n30\t  } = useCameraDeviceStore();\n31\t\n32\t  // useCameraStream 훅 사용\n33\t  const { cameraStream, videoRef } = useCameraStream({\n34\t    selectedDevice: selectedVideo,\n35\t    onError: (message) => setError(message),\n36\t  });\n37\t\n38\t  const [audioStream, setAudioStream] = useState<MediaStream | null>(null);\n39\t\n40\t  const { audioDevices, setAudioDevices, selectedAudio, setSelectedAudio } =\n41\t    useAudioDeviceStore();\n42\t\n43\t  const {\n44\t    speakerDevices,\n45\t    setSpeakerDevices,\n46\t    selectedSpeaker,\n47\t    setSelectedSpeaker,\n48\t  } = useSpeakerDeviceStore();\n49\t\n50\t  const navigate = useNavigate();\n51\t\n52\t  const [audioLevel, setAudioLevel] = useState<number>(0); // 현재 오디오 입력 레벨(볼륨)\n53\t  const [error, setError] = useState<string>(\"\"); // 오류 메시지 상태\n54\t\n55\t  const [isAudioTest, setIsAudioTest] = useState<boolean>(false); // 오디오 테스트 상태\n56\t\n57\t  // 테스트용 오디오 연결을 저장할 참조 객체 추가\n58\t  const audioSourceRef = useRef<MediaStreamAudioSourceNode | null>(null);\n59\t  const audioDestinationRef = useRef<MediaStreamAudioDestinationNode | null>(\n60\t    null\n61\t  );\n62\t  const delayNodeRef = useRef<DelayNode | null>(null);\n63\t  const testAudioElementRef = useRef<HTMLAudioElement | null>(null);\n64\t  const outputAnalyserRef = useRef<AnalyserNode | null>(null); // 출력 음량 분석을 위한 추가 참조\n65\t\n66\t  const handleTestAudio = () => {\n67\t    // 다음 상태의 반대값을 미리 계산\n68\t    const nextAudioTestState = !isAudioTest;\n69\t    setIsAudioTest(nextAudioTestState);\n70\t\n71\t    // 오디오 테스트 상태에 따른 동작\n72\t    if (nextAudioTestState) {\n73\t      // 오디오 테스트 시작 - 마이크 켜기\n74\t      if (audioStream && selectedSpeaker) {\n75\t        // 오디오 컨텍스트가 없으면 새로 생성\n76\t        if (!audioContextRef.current) {\n77\t          const AudioContextClass =\n78\t            window.AudioContext || (window as any).webkitAudioContext;\n79\t          audioContextRef.current = new AudioContextClass();\n80\t        }\n81\t\n82\t        const audioCtx = audioContextRef.current;\n83\t\n84\t        // 마이크 입력을 오디오 컨텍스트의 소스로 연결\n85\t        audioSourceRef.current = audioCtx.createMediaStreamSource(audioStream);\n86\t\n87\t        // 지연 노드 생성 (1초 지연)\n88\t        delayNodeRef.current = audioCtx.createDelay(3.0);\n89\t        delayNodeRef.current.delayTime.value = 1.0; // 1초 지연\n90\t\n91\t        // 출력 음량 분석을 위한 분석기 노드 생성\n92\t        outputAnalyserRef.current = audioCtx.createAnalyser();\n93\t        outputAnalyserRef.current.fftSize = 256;\n94\t\n95\t        // 오디오 출력 대상 생성\n96\t        audioDestinationRef.current = audioCtx.createMediaStreamDestination();\n97\t\n98\t        // 노드들을 연결: 소스 -> 지연 -> 분석기 -> 출력\n99\t        audioSourceRef.current.connect(delayNodeRef.current);\n100\t        delayNodeRef.current.connect(outputAnalyserRef.current);\n101\t        outputAnalyserRef.current.connect(audioDestinationRef.current);\n102\t\n103\t        // 오디오 요소 생성 및 출력 스트림 설정\n104\t        const audioElement = new Audio();\n105\t        audioElement.srcObject = audioDestinationRef.current.stream;\n106\t        testAudioElementRef.current = audioElement;\n107\t\n108\t        // 오디오 요소에 선택된 스피커 설정\n109\t        if (typeof audioElement.setSinkId !== \"undefined\") {\n110\t          audioElement\n111\t            .setSinkId(selectedSpeaker)\n112\t            .then(() => {\n113\t              console.log(\"테스트 오디오의 출력 장치가 성공적으로 설정됨\");\n114\t              audioElement\n115\t                .play()\n116\t                .catch((err) => console.error(\"오디오 재생 실패:\", err));\n117\t\n118\t              // 출력 레벨 업데이트 시작\n119\t              updateOutputLevel();\n120\t            })\n121\t            .catch((err) => console.error(\"출력 장치 설정 실패:\", err));\n122\t        } else {\n123\t          console.warn(\n124\t            \"이 브라우저는 오디오 출력 장치 선택을 지원하지 않습니다.\"\n125\t          );\n126\t          audioElement\n127\t            .play()\n128\t            .catch((err) => console.error(\"오디오 재생 실패:\", err));\n129\t\n130\t          // 출력 레벨 업데이트 시작\n131\t          updateOutputLevel();\n132\t        }\n133\t\n134\t        console.log(\"오디오 테스트 시작됨\");\n135\t      } else {\n136\t        console.error(\"마이크 또는 스피커가 선택되지 않았습니다.\");\n137\t        setIsAudioTest(false); // 오류 시 상태 되돌림\n138\t      }\n139\t    } else {\n140\t      // 오디오 테스트 종료 - 마이크 끄기\n141\t      if (testAudioElementRef.current) {\n142\t        testAudioElementRef.current.pause();\n143\t        testAudioElementRef.current.srcObject = null;\n144\t        testAudioElementRef.current = null;\n145\t      }\n146\t\n147\t      // 애니메이션 프레임 취소\n148\t      if (animationFrameRef.current) {\n149\t        cancelAnimationFrame(animationFrameRef.current);\n150\t        animationFrameRef.current = null;\n151\t      }\n152\t\n153\t      // 오디오 연결 해제\n154\t      if (outputAnalyserRef.current) {\n155\t        outputAnalyserRef.current.disconnect();\n156\t        outputAnalyserRef.current = null;\n157\t      }\n158\t\n159\t      if (delayNodeRef.current) {\n160\t        delayNodeRef.current.disconnect();\n161\t        delayNodeRef.current = null;\n162\t      }\n163\t\n164\t      if (audioSourceRef.current) {\n165\t        audioSourceRef.current.disconnect();\n166\t        audioSourceRef.current = null;\n167\t      }\n168\t\n169\t      if (audioDestinationRef.current) {\n170\t        audioDestinationRef.current.disconnect();\n171\t        audioDestinationRef.current = null;\n172\t      }\n173\t\n174\t      // 테스트 종료 후 마이크 입력 레벨 측정으로 복귀\n175\t      if (!isAudioTest && analyserRef.current) {\n176\t        updateAudioLevel();\n177\t      }\n178\t\n179\t      console.log(\"오디오 테스트 종료됨\");\n180\t    }\n181\t  };\n182\t\n183\t  // useRef 훅을 사용한 참조 객체들\n184\t  const audioContextRef = useRef<AudioContext | null>(null); // 오디오 컨텍스트 참조(오디오 처리를 위한 API)\n185\t  const analyserRef = useRef<AnalyserNode | null>(null); // 오디오 분석기 노드 참조(볼륨 레벨 분석용)\n186\t  const animationFrameRef = useRef<number | null>(null); // requestAnimationFrame ID 저장용 참조\n187\t\n188\t  // 면접 시작 훅\n189\t  //location 완전 모의면접/ 선택 문항 연습 구분 한 뒤에 다음 버튼 눌렀을 때 훅 부를지 말지 선택\n190\t  const location = useLocation();\n191\t  const { selectCategory, selectInterviewType, selectCoverLetterId } =\n192\t    useInterviewStore();\n193\t  const startInterviewMutation = useStartInterview();\n194\t\n195\t  const handleStartInterview = () => {\n196\t    if (selectInterviewType === \"question\") {\n197\t      const locationState = location.state;\n198\t      console.log(locationState);\n199\t      navigate(\"/interview/practice\", { state: locationState });\n200\t    } else if (selectInterviewType === \"practice\") {\n201\t      const mutationData =\n202\t        selectCategory === \"cover-letter\" && selectCoverLetterId\n203\t          ? { category: selectCategory, coverLetterId: selectCoverLetterId }\n204\t          : { category: selectCategory };\n205\t\n206\t      startInterviewMutation.mutate(mutationData, {\n207\t        onSuccess: (response) => {\n208\t          navigate(\"/interview/practice\", {\n209\t            state: response,\n210\t          });\n211\t        },\n212\t        onError: (error) => {\n213\t          console.log(\"면접 시작 오류\", error);\n214\t          toast.error(\"면접을 정상적으로 실행할 수 없습니다.\");\n215\t        },\n216\t      });\n217\t    } else {\n218\t      alert(\"면접 유형을 선택해 주세요\");\n219\t      navigate(\"/interview/select\");\n220\t    }\n221\t  };\n222\t  // 컴포넌트가 마운트될 때 실행되는 useEffect 훅 - 장치 목록 가져오기\n223\t  useEffect(() => {\n224\t    async function getDevices(): Promise<void> {\n225\t      try {\n226\t        console.log(\"미디어 장치 권한 요청 중...\");\n227\t        // 브라우저에서 사용자에게 카메라와 마이크 접근 권한을 요청\n228\t        // 권한이 없으면 장치 목록을 가져올 수 없음\n229\t        await navigator.mediaDevices.getUserMedia({ audio: true, video: true });\n230\t        console.log(\"미디어 권한 획득 성공\");\n231\t\n232\t        // 모든 미디어 장치 목록 가져오기\n233\t        const devices = await navigator.mediaDevices.enumerateDevices();\n234\t        console.log(\"모든 미디어 장치:\", devices);\n235\t\n236\t        // 장치 목록에서 비디오 입력(카메라)과 오디오 입력(마이크) 장치만 필터링\n237\t        const videos = devices.filter(\n238\t          (device) => device.kind === \"videoinput\"\n239\t        ) as MediaDeviceInfo[];\n240\t        const audios = devices.filter(\n241\t          (device) => device.kind === \"audioinput\"\n242\t        ) as MediaDeviceInfo[];\n243\t        //스피커 장치 찾기\n244\t        const speakers = devices.filter(\n245\t          (device) => device.kind === \"audiooutput\"\n246\t        ) as MediaDeviceInfo[];\n247\t\n248\t        console.log(\"발견된 비디오 장치:\", videos);\n249\t        console.log(\"발견된 오디오 장치:\", audios);\n250\t        console.log(\"발견된 스피커 장치:\", speakers);\n251\t\n252\t        // 필터링된 장치 목록을 상태에 저장\n253\t        setVideoDevices(videos);\n254\t        setAudioDevices(audios);\n255\t        setSpeakerDevices(speakers);\n256\t\n257\t        // 장치가 있으면 첫 번째 장치를 기본값으로 선택\n258\t        if (videos.length > 0) setSelectedVideo(videos[0].deviceId);\n259\t        if (audios.length > 0) setSelectedAudio(audios[0].deviceId);\n260\t        if (speakers.length > 0) setSelectedSpeaker(speakers[0].deviceId);\n261\t      } catch (err) {\n262\t        console.error(\"장치 목록을 가져오는 중 오류 발생:\", err);\n263\t        setError(\"카메라 또는 마이크 접근 권한이 필요합니다.\");\n264\t      }\n265\t    }\n266\t\n267\t    getDevices(); // 함수 호출\n268\t\n269\t    // 컴포넌트 언마운트 시 정리(clean-up) 함수 - 메모리 누수 방지\n270\t    return () => {\n271\t      if (audioStream) {\n272\t        audioStream.getTracks().forEach((track) => track.stop());\n273\t      }\n274\t      if (audioContextRef.current) {\n275\t        audioContextRef.current.close(); // 오디오 컨텍스트 종료\n276\t      }\n277\t      if (animationFrameRef.current) {\n278\t        cancelAnimationFrame(animationFrameRef.current); // 애니메이션 프레임 취소\n279\t      }\n280\t    };\n281\t  }, []); // 빈 배열을 전달하여 컴포넌트 마운트 시에만 실행\n282\t\n283\t  // 선택된 오디오 장치가 변경될 때 스트림 업데이트하는 useEffect 훅\n284\t  useEffect(() => {\n285\t    if (selectedAudio) {\n286\t      console.log(\"선택된 오디오 장치 변경됨:\", selectedAudio);\n287\t      startAudioStream(); // 새 오디오 스트림 시작\n288\t    }\n289\t  }, [selectedAudio]); // selectedAudio 상태가 변경될 때마다 실행\n290\t\n291\t  //선택된 스피커 장치가 변경될 때.\n292\t  useEffect(() => {\n293\t    if (selectedSpeaker) {\n294\t      console.log(\"선택된 스피커 장치 변경됨:\", selectedSpeaker);\n295\t\n296\t      // 브라우저가 setSinkId API를 지원하는지 확인\n297\t      if (typeof HTMLMediaElement.prototype.setSinkId !== \"undefined\") {\n298\t        // 현재 페이지의 모든 오디오/비디오 요소 찾기\n299\t        const mediaElements = document.querySelectorAll(\"video, audio\");\n300\t\n301\t        // 각 미디어 요소의 출력 장치 변경\n302\t        mediaElements.forEach((element: any) => {\n303\t          if (element.setSinkId) {\n304\t            element\n305\t              .setSinkId(selectedSpeaker)\n306\t              .then(() => {\n307\t                console.log(\"출력 장치가 성공적으로 변경됨\");\n308\t              })\n309\t              .catch((err: Error) => {\n310\t                console.error(\"출력 장치 변경 실패:\", err);\n311\t                setError(\"스피커 변경 중 오류가 발생했습니다.\");\n312\t              });\n313\t          }\n314\t        });\n315\t      } else {\n316\t        console.warn(\n317\t          \"이 브라우저는 오디오 출력 장치 선택을 지원하지 않습니다.\"\n318\t        );\n319\t      }\n320\t    }\n321\t  }, [selectedSpeaker]); // selectedSpeaker 상태가 변경될 때마다 실행\n322\t\n323\t  // 오디오 스트림을 시작하고 오디오 레벨 분석을 설정하는 함수\n324\t  const startAudioStream = async (): Promise<void> => {\n325\t    try {\n326\t      // 기존 오디오 스트림이 있으면 중지(리소스 정리)\n327\t      if (audioStream) {\n328\t        console.log(\"기존 오디오 스트림 중지 중...\");\n329\t        audioStream.getTracks().forEach((track) => track.stop());\n330\t      }\n331\t\n332\t      // 기존 오디오 컨텍스트가 있으면 종료(리소스 정리)\n333\t      if (audioContextRef.current) {\n334\t        console.log(\"기존 오디오 컨텍스트 종료 중...\");\n335\t        audioContextRef.current.close();\n336\t      }\n337\t\n338\t      console.log(\"마이크 연결 시도 중...\");\n339\t      // 선택된 마이크 장치로 미디어 스트림 요청\n340\t      const stream = await navigator.mediaDevices.getUserMedia({\n341\t        audio: {\n342\t          deviceId: selectedAudio ? { exact: selectedAudio } : undefined, // 선택된 장치 ID 지정\n343\t        },\n344\t      });\n345\t      console.log(\"마이크 스트림 획득 성공:\", stream);\n346\t\n347\t      setAudioStream(stream); // 오디오 스트림 상태 업데이트\n348\t\n349\t      // 오디오 레벨 분석을 위한 Web Audio API 설정\n350\t      console.log(\"오디오 컨텍스트 설정 중...\");\n351\t      // AudioContext 생성(크로스 브라우저 호환성을 위한 웹킷 접두사 처리)\n352\t      const AudioContextClass =\n353\t        window.AudioContext || (window as any).webkitAudioContext;\n354\t      const audioContext = new AudioContextClass();\n355\t      audioContextRef.current = audioContext;\n356\t\n357\t      // 오디오 분석기 노드 생성 및 설정\n358\t      const analyser = audioContext.createAnalyser();\n359\t      analyserRef.current = analyser;\n360\t      analyser.fftSize = 256; // FFT(고속 푸리에 변환) 크기 설정 - 주파수 분석을 위한 샘플 수\n361\t\n362\t      // 오디오 스트림을 오디오 컨텍스트 소스로 연결\n363\t      const source = audioContext.createMediaStreamSource(stream);\n364\t      source.connect(analyser); // 소스를 분석기에 연결\n365\t      console.log(\"오디오 분석 파이프라인 설정 완료\");\n366\t\n367\t      // 오디오 레벨 업데이트 시작\n368\t      updateAudioLevel();\n369\t    } catch (err) {\n370\t      console.error(\"마이크 스트림 시작 중 오류 발생:\", err);\n371\t      setError(\"마이크를 시작할 수 없습니다. 권한을 확인해주세요.\");\n372\t    }\n373\t  };\n374\t\n375\t  // 오디오 레벨(볼륨)을 지속적으로 업데이트하는 함수\n376\t  const updateAudioLevel = (): void => {\n377\t    if (!analyserRef.current || !audioContextRef.current) return;\n378\t\n379\t    // 주파수 데이터를 저장할 Uint8Array 생성\n380\t    const dataArray = new Uint8Array(analyserRef.current.frequencyBinCount);\n381\t    // 현재 오디오 주파수 데이터 가져오기\n382\t    analyserRef.current.getByteFrequencyData(dataArray);\n383\t\n384\t    // 모든 주파수 값의 평균을 계산하여 오디오 레벨 결정\n385\t    const average =\n386\t      dataArray.reduce((acc, val) => acc + val, 0) / dataArray.length;\n387\t    setAudioLevel(average); // 오디오 레벨 상태 업데이트\n388\t\n389\t    // 애니메이션 프레임을 요청하여 다음 프레임에서도 업데이트 계속\n390\t    // requestAnimationFrame은 브라우저의 리페인트 전에 호출되어 부드러운 애니메이션 구현\n391\t    animationFrameRef.current = requestAnimationFrame(updateAudioLevel);\n392\t  };\n393\t\n394\t  // 오디오 출력 레벨(볼륨)을 지속적으로 업데이트하는 함수\n395\t  const updateOutputLevel = (): void => {\n396\t    if (!outputAnalyserRef.current || !audioContextRef.current) return;\n397\t\n398\t    // 주파수 데이터를 저장할 Uint8Array 생성\n399\t    const dataArray = new Uint8Array(\n400\t      outputAnalyserRef.current.frequencyBinCount\n401\t    );\n402\t    // 현재 오디오 주파수 데이터 가져오기\n403\t    outputAnalyserRef.current.getByteFrequencyData(dataArray);\n404\t\n405\t    // 모든 주파수 값의 평균을 계산하여 오디오 레벨 결정\n406\t    const average =\n407\t      dataArray.reduce((acc, val) => acc + val, 0) / dataArray.length;\n408\t    setAudioLevel(average); // 오디오 레벨 상태 업데이트\n409\t\n410\t    // 애니메이션 프레임을 요청하여 다음 프레임에서도 업데이트 계속\n411\t    animationFrameRef.current = requestAnimationFrame(updateOutputLevel);\n412\t  };\n413\t\n414\t  // 다른 페이지로 이동하는 함수 (React Router의 Link 대신 사용)\n415\t  const handleNavigation = (path: string): void => {\n416\t    navigate(path);\n417\t  };\n418\t\n419\t  // 비디오 로딩 완료 이벤트 핸들러\n420\t  const handleVideoLoadedData = () => {\n421\t    console.log(\"비디오 데이터 로드됨\");\n422\t  };\n423\t\n424\t  return (\n425\t    <>\n426\t      {startInterviewMutation.isPending && (\n427\t        <>\n428\t          <div className=\"modal-overlay\">\n429\t            <div className=\"modal-container h-50 w-100 flex flex-col justify-center items-center\">\n430\t              <Loading />\n431\t              <div className=\"mt-3\">자기소개서 기반 질문을 생성중 입니다</div>\n432\t              <div>잠시만 기다려 주세요!</div>\n433\t            </div>\n434\t          </div>\n435\t        </>\n436\t      )}\n437\t      {/* 페이지 제목 및 안내 텍스트 */}\n438\t      <div className=\"mb-8 text-center\">\n439\t        <h2 className=\"mb-2 text-2xl font-bold\">면접 준비</h2>"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "47dffb7a-1a92-470c-bb7e-bf42d736b0b4",
+    "timestamp": "2026-12-18T11:36:37.123Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+        "content": "  kind: string; // 장치 유형(videoinput, audioinput 등)\n  label: string; // 사용자가 읽을 수 있는 장치 이름\n}\n\nfunction PreparePage() {\n  const {\n    videoDevices, //사용 가능한 카메라 장치 목록\n    setVideoDevices,\n    selectedVideo, //선택된 카메라 장치 ID\n    setSelectedVideo,\n  } = useCameraDeviceStore();\n\n  // useCameraStream 훅 사용\n  const { cameraStream, videoRef } = useCameraStream({\n    selectedDevice: selectedVideo,\n    onError: (message) => setError(message),\n  });\n\n  const [audioStream, setAudioStream] = useState<MediaStream | null>(null);\n\n  const { audioDevices, setAudioDevices, selectedAudio, setSelectedAudio } =\n    useAudioDeviceStore();\n\n  const {\n    speakerDevices,\n    setSpeakerDevices,\n    selectedSpeaker,\n    setSelectedSpeaker,\n  } = useSpeakerDeviceStore();\n\n  const navigate = useNavigate();\n\n  const [audioLevel, setAudioLevel] = useState<number>(0); // 현재 오디오 입력 레벨(볼륨)\n  const [error, setError] = useState<string>(\"\"); // 오류 메시지 상태\n\n  const [isAudioTest, setIsAudioTest] = useState<boolean>(false); // 오디오 테스트 상태\n\n  // 테스트용 오디오 연결을 저장할 참조 객체 추가\n  const audioSourceRef = useRef<MediaStreamAudioSourceNode | null>(null);\n  const audioDestinationRef = useRef<MediaStreamAudioDestinationNode | null>(\n    null\n  );\n  const delayNodeRef = useRef<DelayNode | null>(null);\n  const testAudioElementRef = useRef<HTMLAudioElement | null>(null);\n  const outputAnalyserRef = useRef<AnalyserNode | null>(null); // 출력 음량 분석을 위한 추가 참조\n\n  const handleTestAudio = () => {\n    // 다음 상태의 반대값을 미리 계산\n    const nextAudioTestState = !isAudioTest;\n    setIsAudioTest(nextAudioTestState);\n\n    // 오디오 테스트 상태에 따른 동작\n    if (nextAudioTestState) {\n      // 오디오 테스트 시작 - 마이크 켜기\n      if (audioStream && selectedSpeaker) {\n        // 오디오 컨텍스트가 없으면 새로 생성\n        if (!audioContextRef.current) {\n          const AudioContextClass =\n            window.AudioContext || (window as any).webkitAudioContext;\n          audioContextRef.current = new AudioContextClass();\n        }\n\n        const audioCtx = audioContextRef.current;\n\n        // 마이크 입력을 오디오 컨텍스트의 소스로 연결\n        audioSourceRef.current = audioCtx.createMediaStreamSource(audioStream);\n\n        // 지연 노드 생성 (1초 지연)\n        delayNodeRef.current = audioCtx.createDelay(3.0);\n        delayNodeRef.current.delayTime.value = 1.0; // 1초 지연\n\n        // 출력 음량 분석을 위한 분석기 노드 생성\n        outputAnalyserRef.current = audioCtx.createAnalyser();\n        outputAnalyserRef.current.fftSize = 256;\n\n        // 오디오 출력 대상 생성\n        audioDestinationRef.current = audioCtx.createMediaStreamDestination();\n\n        // 노드들을 연결: 소스 -> 지연 -> 분석기 -> 출력\n        audioSourceRef.current.connect(delayNodeRef.current);\n        delayNodeRef.current.connect(outputAnalyserRef.current);\n        outputAnalyserRef.current.connect(audioDestinationRef.current);\n\n        // 오디오 요소 생성 및 출력 스트림 설정\n        const audioElement = new Audio();\n        audioElement.srcObject = audioDestinationRef.current.stream;\n        testAudioElementRef.current = audioElement;\n\n        // 오디오 요소에 선택된 스피커 설정\n        if (typeof audioElement.setSinkId !== \"undefined\") {\n          audioElement\n            .setSinkId(selectedSpeaker)\n            .then(() => {\n              console.log(\"테스트 오디오의 출력 장치가 성공적으로 설정됨\");\n              audioElement\n                .play()\n                .catch((err) => console.error(\"오디오 재생 실패:\", err));\n\n              // 출력 레벨 업데이트 시작\n              updateOutputLevel();\n            })\n            .catch((err) => console.error(\"출력 장치 설정 실패:\", err));\n        } else {\n          console.warn(\n            \"이 브라우저는 오디오 출력 장치 선택을 지원하지 않습니다.\"\n          );\n          audioElement\n            .play()\n            .catch((err) => console.error(\"오디오 재생 실패:\", err));\n\n          // 출력 레벨 업데이트 시작\n          updateOutputLevel();\n        }\n\n        console.log(\"오디오 테스트 시작됨\");\n      } else {\n        console.error(\"마이크 또는 스피커가 선택되지 않았습니다.\");\n        setIsAudioTest(false); // 오류 시 상태 되돌림\n      }\n    } else {\n      // 오디오 테스트 종료 - 마이크 끄기\n      if (testAudioElementRef.current) {\n        testAudioElementRef.current.pause();\n        testAudioElementRef.current.srcObject = null;\n        testAudioElementRef.current = null;\n      }\n\n      // 애니메이션 프레임 취소\n      if (animationFrameRef.current) {\n        cancelAnimationFrame(animationFrameRef.current);\n        animationFrameRef.current = null;\n      }\n\n      // 오디오 연결 해제\n      if (outputAnalyserRef.current) {\n        outputAnalyserRef.current.disconnect();\n        outputAnalyserRef.current = null;\n      }\n\n      if (delayNodeRef.current) {\n        delayNodeRef.current.disconnect();\n        delayNodeRef.current = null;\n      }\n\n      if (audioSourceRef.current) {\n        audioSourceRef.current.disconnect();\n        audioSourceRef.current = null;\n      }\n\n      if (audioDestinationRef.current) {\n        audioDestinationRef.current.disconnect();\n        audioDestinationRef.current = null;\n      }\n\n      // 테스트 종료 후 마이크 입력 레벨 측정으로 복귀\n      if (!isAudioTest && analyserRef.current) {\n        updateAudioLevel();\n      }\n\n      console.log(\"오디오 테스트 종료됨\");\n    }\n  };\n\n  // useRef 훅을 사용한 참조 객체들\n  const audioContextRef = useRef<AudioContext | null>(null); // 오디오 컨텍스트 참조(오디오 처리를 위한 API)\n  const analyserRef = useRef<AnalyserNode | null>(null); // 오디오 분석기 노드 참조(볼륨 레벨 분석용)\n  const animationFrameRef = useRef<number | null>(null); // requestAnimationFrame ID 저장용 참조\n\n  // 면접 시작 훅\n  //location 완전 모의면접/ 선택 문항 연습 구분 한 뒤에 다음 버튼 눌렀을 때 훅 부를지 말지 선택\n  const location = useLocation();\n  const { selectCategory, selectInterviewType, selectCoverLetterId } =\n    useInterviewStore();\n  const startInterviewMutation = useStartInterview();\n\n  const handleStartInterview = () => {\n    if (selectInterviewType === \"question\") {\n      const locationState = location.state;\n      console.log(locationState);\n      navigate(\"/interview/practice\", { state: locationState });\n    } else if (selectInterviewType === \"practice\") {\n      const mutationData =\n        selectCategory === \"cover-letter\" && selectCoverLetterId\n          ? { category: selectCategory, coverLetterId: selectCoverLetterId }\n          : { category: selectCategory };\n\n      startInterviewMutation.mutate(mutationData, {\n        onSuccess: (response) => {\n          navigate(\"/interview/practice\", {\n            state: response,\n          });\n        },\n        onError: (error) => {\n          console.log(\"면접 시작 오류\", error);\n          toast.error(\"면접을 정상적으로 실행할 수 없습니다.\");\n        },\n      });\n    } else {\n      alert(\"면접 유형을 선택해 주세요\");\n      navigate(\"/interview/select\");\n    }\n  };\n  // 컴포넌트가 마운트될 때 실행되는 useEffect 훅 - 장치 목록 가져오기\n  useEffect(() => {\n    async function getDevices(): Promise<void> {\n      try {\n        console.log(\"미디어 장치 권한 요청 중...\");\n        // 브라우저에서 사용자에게 카메라와 마이크 접근 권한을 요청\n        // 권한이 없으면 장치 목록을 가져올 수 없음\n        await navigator.mediaDevices.getUserMedia({ audio: true, video: true });\n        console.log(\"미디어 권한 획득 성공\");\n\n        // 모든 미디어 장치 목록 가져오기\n        const devices = await navigator.mediaDevices.enumerateDevices();\n        console.log(\"모든 미디어 장치:\", devices);\n\n        // 장치 목록에서 비디오 입력(카메라)과 오디오 입력(마이크) 장치만 필터링\n        const videos = devices.filter(\n          (device) => device.kind === \"videoinput\"\n        ) as MediaDeviceInfo[];\n        const audios = devices.filter(\n          (device) => device.kind === \"audioinput\"\n        ) as MediaDeviceInfo[];\n        //스피커 장치 찾기\n        const speakers = devices.filter(\n          (device) => device.kind === \"audiooutput\"\n        ) as MediaDeviceInfo[];\n\n        console.log(\"발견된 비디오 장치:\", videos);\n        console.log(\"발견된 오디오 장치:\", audios);\n        console.log(\"발견된 스피커 장치:\", speakers);\n\n        // 필터링된 장치 목록을 상태에 저장\n        setVideoDevices(videos);\n        setAudioDevices(audios);\n        setSpeakerDevices(speakers);\n\n        // 장치가 있으면 첫 번째 장치를 기본값으로 선택\n        if (videos.length > 0) setSelectedVideo(videos[0].deviceId);\n        if (audios.length > 0) setSelectedAudio(audios[0].deviceId);\n        if (speakers.length > 0) setSelectedSpeaker(speakers[0].deviceId);\n      } catch (err) {\n        console.error(\"장치 목록을 가져오는 중 오류 발생:\", err);\n        setError(\"카메라 또는 마이크 접근 권한이 필요합니다.\");\n      }\n    }\n\n    getDevices(); // 함수 호출\n\n    // 컴포넌트 언마운트 시 정리(clean-up) 함수 - 메모리 누수 방지\n    return () => {\n      if (audioStream) {\n        audioStream.getTracks().forEach((track) => track.stop());\n      }\n      if (audioContextRef.current) {\n        audioContextRef.current.close(); // 오디오 컨텍스트 종료\n      }\n      if (animationFrameRef.current) {\n        cancelAnimationFrame(animationFrameRef.current); // 애니메이션 프레임 취소\n      }\n    };\n  }, []); // 빈 배열을 전달하여 컴포넌트 마운트 시에만 실행\n\n  // 선택된 오디오 장치가 변경될 때 스트림 업데이트하는 useEffect 훅\n  useEffect(() => {\n    if (selectedAudio) {\n      console.log(\"선택된 오디오 장치 변경됨:\", selectedAudio);\n      startAudioStream(); // 새 오디오 스트림 시작\n    }\n  }, [selectedAudio]); // selectedAudio 상태가 변경될 때마다 실행\n\n  //선택된 스피커 장치가 변경될 때.\n  useEffect(() => {\n    if (selectedSpeaker) {\n      console.log(\"선택된 스피커 장치 변경됨:\", selectedSpeaker);\n\n      // 브라우저가 setSinkId API를 지원하는지 확인\n      if (typeof HTMLMediaElement.prototype.setSinkId !== \"undefined\") {\n        // 현재 페이지의 모든 오디오/비디오 요소 찾기\n        const mediaElements = document.querySelectorAll(\"video, audio\");\n\n        // 각 미디어 요소의 출력 장치 변경\n        mediaElements.forEach((element: any) => {\n          if (element.setSinkId) {\n            element\n              .setSinkId(selectedSpeaker)\n              .then(() => {\n                console.log(\"출력 장치가 성공적으로 변경됨\");\n              })\n              .catch((err: Error) => {\n                console.error(\"출력 장치 변경 실패:\", err);\n                setError(\"스피커 변경 중 오류가 발생했습니다.\");\n              });\n          }\n        });\n      } else {\n        console.warn(\n          \"이 브라우저는 오디오 출력 장치 선택을 지원하지 않습니다.\"\n        );\n      }\n    }\n  }, [selectedSpeaker]); // selectedSpeaker 상태가 변경될 때마다 실행\n\n  // 오디오 스트림을 시작하고 오디오 레벨 분석을 설정하는 함수\n  const startAudioStream = async (): Promise<void> => {\n    try {\n      // 기존 오디오 스트림이 있으면 중지(리소스 정리)\n      if (audioStream) {\n        console.log(\"기존 오디오 스트림 중지 중...\");\n        audioStream.getTracks().forEach((track) => track.stop());\n      }\n\n      // 기존 오디오 컨텍스트가 있으면 종료(리소스 정리)\n      if (audioContextRef.current) {\n        console.log(\"기존 오디오 컨텍스트 종료 중...\");\n        audioContextRef.current.close();\n      }\n\n      console.log(\"마이크 연결 시도 중...\");\n      // 선택된 마이크 장치로 미디어 스트림 요청\n      const stream = await navigator.mediaDevices.getUserMedia({\n        audio: {\n          deviceId: selectedAudio ? { exact: selectedAudio } : undefined, // 선택된 장치 ID 지정\n        },\n      });\n      console.log(\"마이크 스트림 획득 성공:\", stream);\n\n      setAudioStream(stream); // 오디오 스트림 상태 업데이트\n\n      // 오디오 레벨 분석을 위한 Web Audio API 설정\n      console.log(\"오디오 컨텍스트 설정 중...\");\n      // AudioContext 생성(크로스 브라우저 호환성을 위한 웹킷 접두사 처리)\n      const AudioContextClass =\n        window.AudioContext || (window as any).webkitAudioContext;\n      const audioContext = new AudioContextClass();\n      audioContextRef.current = audioContext;\n\n      // 오디오 분석기 노드 생성 및 설정\n      const analyser = audioContext.createAnalyser();\n      analyserRef.current = analyser;\n      analyser.fftSize = 256; // FFT(고속 푸리에 변환) 크기 설정 - 주파수 분석을 위한 샘플 수\n\n      // 오디오 스트림을 오디오 컨텍스트 소스로 연결\n      const source = audioContext.createMediaStreamSource(stream);\n      source.connect(analyser); // 소스를 분석기에 연결\n      console.log(\"오디오 분석 파이프라인 설정 완료\");\n\n      // 오디오 레벨 업데이트 시작\n      updateAudioLevel();\n    } catch (err) {\n      console.error(\"마이크 스트림 시작 중 오류 발생:\", err);\n      setError(\"마이크를 시작할 수 없습니다. 권한을 확인해주세요.\");\n    }\n  };\n\n  // 오디오 레벨(볼륨)을 지속적으로 업데이트하는 함수\n  const updateAudioLevel = (): void => {\n    if (!analyserRef.current || !audioContextRef.current) return;\n\n    // 주파수 데이터를 저장할 Uint8Array 생성\n    const dataArray = new Uint8Array(analyserRef.current.frequencyBinCount);\n    // 현재 오디오 주파수 데이터 가져오기\n    analyserRef.current.getByteFrequencyData(dataArray);\n\n    // 모든 주파수 값의 평균을 계산하여 오디오 레벨 결정\n    const average =\n      dataArray.reduce((acc, val) => acc + val, 0) / dataArray.length;\n    setAudioLevel(average); // 오디오 레벨 상태 업데이트\n\n    // 애니메이션 프레임을 요청하여 다음 프레임에서도 업데이트 계속\n    // requestAnimationFrame은 브라우저의 리페인트 전에 호출되어 부드러운 애니메이션 구현\n    animationFrameRef.current = requestAnimationFrame(updateAudioLevel);\n  };\n\n  // 오디오 출력 레벨(볼륨)을 지속적으로 업데이트하는 함수\n  const updateOutputLevel = (): void => {\n    if (!outputAnalyserRef.current || !audioContextRef.current) return;\n\n    // 주파수 데이터를 저장할 Uint8Array 생성\n    const dataArray = new Uint8Array(\n      outputAnalyserRef.current.frequencyBinCount\n    );\n    // 현재 오디오 주파수 데이터 가져오기\n    outputAnalyserRef.current.getByteFrequencyData(dataArray);\n\n    // 모든 주파수 값의 평균을 계산하여 오디오 레벨 결정\n    const average =\n      dataArray.reduce((acc, val) => acc + val, 0) / dataArray.length;\n    setAudioLevel(average); // 오디오 레벨 상태 업데이트\n\n    // 애니메이션 프레임을 요청하여 다음 프레임에서도 업데이트 계속\n    animationFrameRef.current = requestAnimationFrame(updateOutputLevel);\n  };\n\n  // 다른 페이지로 이동하는 함수 (React Router의 Link 대신 사용)\n  const handleNavigation = (path: string): void => {\n    navigate(path);\n  };\n\n  // 비디오 로딩 완료 이벤트 핸들러\n  const handleVideoLoadedData = () => {\n    console.log(\"비디오 데이터 로드됨\");\n  };\n\n  return (\n    <>\n      {startInterviewMutation.isPending && (\n        <>\n          <div className=\"modal-overlay\">\n            <div className=\"modal-container h-50 w-100 flex flex-col justify-center items-center\">\n              <Loading />\n              <div className=\"mt-3\">자기소개서 기반 질문을 생성중 입니다</div>\n              <div>잠시만 기다려 주세요!</div>\n            </div>\n          </div>\n        </>\n      )}\n      {/* 페이지 제목 및 안내 텍스트 */}\n      <div className=\"mb-8 text-center\">\n        <h2 className=\"mb-2 text-2xl font-bold\">면접 준비</h2>",
+        "numLines": 420,
+        "startLine": 20,
+        "totalLines": 573
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01AnGtTZ4fX4pvaJJtvQf4Zd",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986bgLTimNw6QLuLAyD",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_0187Sa2nvfsjbBkm5hHQ79DE",
+          "name": "Edit",
+          "input": {
+            "replace_all": false,
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+            "old_string": "      {startInterviewMutation.isPending && (",
+            "new_string": "      {startInterviewMutation.isPending && selectCategory === \"cover-letter\" && ("
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7705,
+        "cache_read_input_tokens": 21759,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7705
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "53f31d4c-8b60-4fbe-8752-8887866faf20",
+    "timestamp": "2026-12-18T11:36:38.803Z",
+    "request_id": "req_011Ci986bc8Pi4Cbf9YAMzpF",
+    "wire_tool_inputs": {
+      "toolu_0187Sa2nvfsjbBkm5hHQ79DE": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+        "old_string": "      {startInterviewMutation.isPending && (",
+        "new_string": "      {startInterviewMutation.isPending && selectCategory === \"cover-letter\" && ("
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_0187Sa2nvfsjbBkm5hHQ79DE",
+          "type": "tool_result",
+          "content": "The file /home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx has been updated successfully."
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "d9be140d-9e79-4bc2-be8c-c4b6b4b40e4a",
+    "timestamp": "2026-12-18T11:36:38.813Z",
+    "tool_use_result": {
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages/PreparePage.tsx",
+      "oldString": "      {startInterviewMutation.isPending && (",
+      "newString": "      {startInterviewMutation.isPending && selectCategory === \"cover-letter\" && (",
+      "originalFile": "import { useState, useEffect, useRef } from \"react\"; // React 훅 가져오기: 상태 관리, 생명주기, 참조 객체 생성에 사용\nimport {\n  useAudioDeviceStore,\n  useCameraDeviceStore,\n  useSpeakerDeviceStore,\n} from \"@/store/deviceStore\";\nimport { Button } from \"@/components/Button\";\nimport VideoDisplay from \"../components/VideoDisplay\";\nimport { useCameraStream } from \"../hooks/cameraStream\";\nimport { useStartInterview } from \"@/hooks/interviewHooks\";\nimport { useInterviewStore } from \"@/store/interviewStore\";\nimport { useLocation, useNavigate } from \"react-router\";\nimport { toast } from \"sonner\";\nimport Loading from \"@/components/Loading/Loading\";\n\n// MediaDevice 관련 타입 정의 - 미디어 장치(카메라, 마이크)의 정보를 저장하는 인터페이스\ninterface MediaDeviceInfo {\n  deviceId: string; // 장치의 고유 식별자\n  groupId: string; // 동일한 물리적 장치에 속한 입력/출력 장치를 그룹화하는 식별자\n  kind: string; // 장치 유형(videoinput, audioinput 등)\n  label: string; // 사용자가 읽을 수 있는 장치 이름\n}\n\nfunction PreparePage() {\n  const {\n    videoDevices, //사용 가능한 카메라 장치 목록\n    setVideoDevices,\n    selectedVideo, //선택된 카메라 장치 ID\n    setSelectedVideo,\n  } = useCameraDeviceStore();\n\n  // useCameraStream 훅 사용\n  const { cameraStream, videoRef } = useCameraStream({\n    selectedDevice: selectedVideo,\n    onError: (message) => setError(message),\n  });\n\n  const [audioStream, setAudioStream] = useState<MediaStream | null>(null);\n\n  const { audioDevices, setAudioDevices, selectedAudio, setSelectedAudio } =\n    useAudioDeviceStore();\n\n  const {\n    speakerDevices,\n    setSpeakerDevices,\n    selectedSpeaker,\n    setSelectedSpeaker,\n  } = useSpeakerDeviceStore();\n\n  const navigate = useNavigate();\n\n  const [audioLevel, setAudioLevel] = useState<number>(0); // 현재 오디오 입력 레벨(볼륨)\n  const [error, setError] = useState<string>(\"\"); // 오류 메시지 상태\n\n  const [isAudioTest, setIsAudioTest] = useState<boolean>(false); // 오디오 테스트 상태\n\n  // 테스트용 오디오 연결을 저장할 참조 객체 추가\n  const audioSourceRef = useRef<MediaStreamAudioSourceNode | null>(null);\n  const audioDestinationRef = useRef<MediaStreamAudioDestinationNode | null>(\n    null\n  );\n  const delayNodeRef = useRef<DelayNode | null>(null);\n  const testAudioElementRef = useRef<HTMLAudioElement | null>(null);\n  const outputAnalyserRef = useRef<AnalyserNode | null>(null); // 출력 음량 분석을 위한 추가 참조\n\n  const handleTestAudio = () => {\n    // 다음 상태의 반대값을 미리 계산\n    const nextAudioTestState = !isAudioTest;\n    setIsAudioTest(nextAudioTestState);\n\n    // 오디오 테스트 상태에 따른 동작\n    if (nextAudioTestState) {\n      // 오디오 테스트 시작 - 마이크 켜기\n      if (audioStream && selectedSpeaker) {\n        // 오디오 컨텍스트가 없으면 새로 생성\n        if (!audioContextRef.current) {\n          const AudioContextClass =\n            window.AudioContext || (window as any).webkitAudioContext;\n          audioContextRef.current = new AudioContextClass();\n        }\n\n        const audioCtx = audioContextRef.current;\n\n        // 마이크 입력을 오디오 컨텍스트의 소스로 연결\n        audioSourceRef.current = audioCtx.createMediaStreamSource(audioStream);\n\n        // 지연 노드 생성 (1초 지연)\n        delayNodeRef.current = audioCtx.createDelay(3.0);\n        delayNodeRef.current.delayTime.value = 1.0; // 1초 지연\n\n        // 출력 음량 분석을 위한 분석기 노드 생성\n        outputAnalyserRef.current = audioCtx.createAnalyser();\n        outputAnalyserRef.current.fftSize = 256;\n\n        // 오디오 출력 대상 생성\n        audioDestinationRef.current = audioCtx.createMediaStreamDestination();\n\n        // 노드들을 연결: 소스 -> 지연 -> 분석기 -> 출력\n        audioSourceRef.current.connect(delayNodeRef.current);\n        delayNodeRef.current.connect(outputAnalyserRef.current);\n        outputAnalyserRef.current.connect(audioDestinationRef.current);\n\n        // 오디오 요소 생성 및 출력 스트림 설정\n        const audioElement = new Audio();\n        audioElement.srcObject = audioDestinationRef.current.stream;\n        testAudioElementRef.current = audioElement;\n\n        // 오디오 요소에 선택된 스피커 설정\n        if (typeof audioElement.setSinkId !== \"undefined\") {\n          audioElement\n            .setSinkId(selectedSpeaker)\n            .then(() => {\n              console.log(\"테스트 오디오의 출력 장치가 성공적으로 설정됨\");\n              audioElement\n                .play()\n                .catch((err) => console.error(\"오디오 재생 실패:\", err));\n\n              // 출력 레벨 업데이트 시작\n              updateOutputLevel();\n            })\n            .catch((err) => console.error(\"출력 장치 설정 실패:\", err));\n        } else {\n          console.warn(\n            \"이 브라우저는 오디오 출력 장치 선택을 지원하지 않습니다.\"\n          );\n          audioElement\n            .play()\n            .catch((err) => console.error(\"오디오 재생 실패:\", err));\n\n          // 출력 레벨 업데이트 시작\n          updateOutputLevel();\n        }\n\n        console.log(\"오디오 테스트 시작됨\");\n      } else {\n        console.error(\"마이크 또는 스피커가 선택되지 않았습니다.\");\n        setIsAudioTest(false); // 오류 시 상태 되돌림\n      }\n    } else {\n      // 오디오 테스트 종료 - 마이크 끄기\n      if (testAudioElementRef.current) {\n        testAudioElementRef.current.pause();\n        testAudioElementRef.current.srcObject = null;\n        testAudioElementRef.current = null;\n      }\n\n      // 애니메이션 프레임 취소\n      if (animationFrameRef.current) {\n        cancelAnimationFrame(animationFrameRef.current);\n        animationFrameRef.current = null;\n      }\n\n      // 오디오 연결 해제\n      if (outputAnalyserRef.current) {\n        outputAnalyserRef.current.disconnect();\n        outputAnalyserRef.current = null;\n      }\n\n      if (delayNodeRef.current) {\n        delayNodeRef.current.disconnect();\n        delayNodeRef.current = null;\n      }\n\n      if (audioSourceRef.current) {\n        audioSourceRef.current.disconnect();\n        audioSourceRef.current = null;\n      }\n\n      if (audioDestinationRef.current) {\n        audioDestinationRef.current.disconnect();\n        audioDestinationRef.current = null;\n      }\n\n      // 테스트 종료 후 마이크 입력 레벨 측정으로 복귀\n      if (!isAudioTest && analyserRef.current) {\n        updateAudioLevel();\n      }\n\n      console.log(\"오디오 테스트 종료됨\");\n    }\n  };\n\n  // useRef 훅을 사용한 참조 객체들\n  const audioContextRef = useRef<AudioContext | null>(null); // 오디오 컨텍스트 참조(오디오 처리를 위한 API)\n  const analyserRef = useRef<AnalyserNode | null>(null); // 오디오 분석기 노드 참조(볼륨 레벨 분석용)\n  const animationFrameRef = useRef<number | null>(null); // requestAnimationFrame ID 저장용 참조\n\n  // 면접 시작 훅\n  //location 완전 모의면접/ 선택 문항 연습 구분 한 뒤에 다음 버튼 눌렀을 때 훅 부를지 말지 선택\n  const location = useLocation();\n  const { selectCategory, selectInterviewType, selectCoverLetterId } =\n    useInterviewStore();\n  const startInterviewMutation = useStartInterview();\n\n  const handleStartInterview = () => {\n    if (selectInterviewType === \"question\") {\n      const locationState = location.state;\n      console.log(locationState);\n      navigate(\"/interview/practice\", { state: locationState });\n    } else if (selectInterviewType === \"practice\") {\n      const mutationData =\n        selectCategory === \"cover-letter\" && selectCoverLetterId\n          ? { category: selectCategory, coverLetterId: selectCoverLetterId }\n          : { category: selectCategory };\n\n      startInterviewMutation.mutate(mutationData, {\n        onSuccess: (response) => {\n          navigate(\"/interview/practice\", {\n            state: response,\n          });\n        },\n        onError: (error) => {\n          console.log(\"면접 시작 오류\", error);\n          toast.error(\"면접을 정상적으로 실행할 수 없습니다.\");\n        },\n      });\n    } else {\n      alert(\"면접 유형을 선택해 주세요\");\n      navigate(\"/interview/select\");\n    }\n  };\n  // 컴포넌트가 마운트될 때 실행되는 useEffect 훅 - 장치 목록 가져오기\n  useEffect(() => {\n    async function getDevices(): Promise<void> {\n      try {\n        console.log(\"미디어 장치 권한 요청 중...\");\n        // 브라우저에서 사용자에게 카메라와 마이크 접근 권한을 요청\n        // 권한이 없으면 장치 목록을 가져올 수 없음\n        await navigator.mediaDevices.getUserMedia({ audio: true, video: true });\n        console.log(\"미디어 권한 획득 성공\");\n\n        // 모든 미디어 장치 목록 가져오기\n        const devices = await navigator.mediaDevices.enumerateDevices();\n        console.log(\"모든 미디어 장치:\", devices);\n\n        // 장치 목록에서 비디오 입력(카메라)과 오디오 입력(마이크) 장치만 필터링\n        const videos = devices.filter(\n          (device) => device.kind === \"videoinput\"\n        ) as MediaDeviceInfo[];\n        const audios = devices.filter(\n          (device) => device.kind === \"audioinput\"\n        ) as MediaDeviceInfo[];\n        //스피커 장치 찾기\n        const speakers = devices.filter(\n          (device) => device.kind === \"audiooutput\"\n        ) as MediaDeviceInfo[];\n\n        console.log(\"발견된 비디오 장치:\", videos);\n        console.log(\"발견된 오디오 장치:\", audios);\n        console.log(\"발견된 스피커 장치:\", speakers);\n\n        // 필터링된 장치 목록을 상태에 저장\n        setVideoDevices(videos);\n        setAudioDevices(audios);\n        setSpeakerDevices(speakers);\n\n        // 장치가 있으면 첫 번째 장치를 기본값으로 선택\n        if (videos.length > 0) setSelectedVideo(videos[0].deviceId);\n        if (audios.length > 0) setSelectedAudio(audios[0].deviceId);\n        if (speakers.length > 0) setSelectedSpeaker(speakers[0].deviceId);\n      } catch (err) {\n        console.error(\"장치 목록을 가져오는 중 오류 발생:\", err);\n        setError(\"카메라 또는 마이크 접근 권한이 필요합니다.\");\n      }\n    }\n\n    getDevices(); // 함수 호출\n\n    // 컴포넌트 언마운트 시 정리(clean-up) 함수 - 메모리 누수 방지\n    return () => {\n      if (audioStream) {\n        audioStream.getTracks().forEach((track) => track.stop());\n      }\n      if (audioContextRef.current) {\n        audioContextRef.current.close(); // 오디오 컨텍스트 종료\n      }\n      if (animationFrameRef.current) {\n        cancelAnimationFrame(animationFrameRef.current); // 애니메이션 프레임 취소\n      }\n    };\n  }, []); // 빈 배열을 전달하여 컴포넌트 마운트 시에만 실행\n\n  // 선택된 오디오 장치가 변경될 때 스트림 업데이트하는 useEffect 훅\n  useEffect(() => {\n    if (selectedAudio) {\n      console.log(\"선택된 오디오 장치 변경됨:\", selectedAudio);\n      startAudioStream(); // 새 오디오 스트림 시작\n    }\n  }, [selectedAudio]); // selectedAudio 상태가 변경될 때마다 실행\n\n  //선택된 스피커 장치가 변경될 때.\n  useEffect(() => {\n    if (selectedSpeaker) {\n      console.log(\"선택된 스피커 장치 변경됨:\", selectedSpeaker);\n\n      // 브라우저가 setSinkId API를 지원하는지 확인\n      if (typeof HTMLMediaElement.prototype.setSinkId !== \"undefined\") {\n        // 현재 페이지의 모든 오디오/비디오 요소 찾기\n        const mediaElements = document.querySelectorAll(\"video, audio\");\n\n        // 각 미디어 요소의 출력 장치 변경\n        mediaElements.forEach((element: any) => {\n          if (element.setSinkId) {\n            element\n              .setSinkId(selectedSpeaker)\n              .then(() => {\n                console.log(\"출력 장치가 성공적으로 변경됨\");\n              })\n              .catch((err: Error) => {\n                console.error(\"출력 장치 변경 실패:\", err);\n                setError(\"스피커 변경 중 오류가 발생했습니다.\");\n              });\n          }\n        });\n      } else {\n        console.warn(\n          \"이 브라우저는 오디오 출력 장치 선택을 지원하지 않습니다.\"\n        );\n      }\n    }\n  }, [selectedSpeaker]); // selectedSpeaker 상태가 변경될 때마다 실행\n\n  // 오디오 스트림을 시작하고 오디오 레벨 분석을 설정하는 함수\n  const startAudioStream = async (): Promise<void> => {\n    try {\n      // 기존 오디오 스트림이 있으면 중지(리소스 정리)\n      if (audioStream) {\n        console.log(\"기존 오디오 스트림 중지 중...\");\n        audioStream.getTracks().forEach((track) => track.stop());\n      }\n\n      // 기존 오디오 컨텍스트가 있으면 종료(리소스 정리)\n      if (audioContextRef.current) {\n        console.log(\"기존 오디오 컨텍스트 종료 중...\");\n        audioContextRef.current.close();\n      }\n\n      console.log(\"마이크 연결 시도 중...\");\n      // 선택된 마이크 장치로 미디어 스트림 요청\n      const stream = await navigator.mediaDevices.getUserMedia({\n        audio: {\n          deviceId: selectedAudio ? { exact: selectedAudio } : undefined, // 선택된 장치 ID 지정\n        },\n      });\n      console.log(\"마이크 스트림 획득 성공:\", stream);\n\n      setAudioStream(stream); // 오디오 스트림 상태 업데이트\n\n      // 오디오 레벨 분석을 위한 Web Audio API 설정\n      console.log(\"오디오 컨텍스트 설정 중...\");\n      // AudioContext 생성(크로스 브라우저 호환성을 위한 웹킷 접두사 처리)\n      const AudioContextClass =\n        window.AudioContext || (window as any).webkitAudioContext;\n      const audioContext = new AudioContextClass();\n      audioContextRef.current = audioContext;\n\n      // 오디오 분석기 노드 생성 및 설정\n      const analyser = audioContext.createAnalyser();\n      analyserRef.current = analyser;\n      analyser.fftSize = 256; // FFT(고속 푸리에 변환) 크기 설정 - 주파수 분석을 위한 샘플 수\n\n      // 오디오 스트림을 오디오 컨텍스트 소스로 연결\n      const source = audioContext.createMediaStreamSource(stream);\n      source.connect(analyser); // 소스를 분석기에 연결\n      console.log(\"오디오 분석 파이프라인 설정 완료\");\n\n      // 오디오 레벨 업데이트 시작\n      updateAudioLevel();\n    } catch (err) {\n      console.error(\"마이크 스트림 시작 중 오류 발생:\", err);\n      setError(\"마이크를 시작할 수 없습니다. 권한을 확인해주세요.\");\n    }\n  };\n\n  // 오디오 레벨(볼륨)을 지속적으로 업데이트하는 함수\n  const updateAudioLevel = (): void => {\n    if (!analyserRef.current || !audioContextRef.current) return;\n\n    // 주파수 데이터를 저장할 Uint8Array 생성\n    const dataArray = new Uint8Array(analyserRef.current.frequencyBinCount);\n    // 현재 오디오 주파수 데이터 가져오기\n    analyserRef.current.getByteFrequencyData(dataArray);\n\n    // 모든 주파수 값의 평균을 계산하여 오디오 레벨 결정\n    const average =\n      dataArray.reduce((acc, val) => acc + val, 0) / dataArray.length;\n    setAudioLevel(average); // 오디오 레벨 상태 업데이트\n\n    // 애니메이션 프레임을 요청하여 다음 프레임에서도 업데이트 계속\n    // requestAnimationFrame은 브라우저의 리페인트 전에 호출되어 부드러운 애니메이션 구현\n    animationFrameRef.current = requestAnimationFrame(updateAudioLevel);\n  };\n\n  // 오디오 출력 레벨(볼륨)을 지속적으로 업데이트하는 함수\n  const updateOutputLevel = (): void => {\n    if (!outputAnalyserRef.current || !audioContextRef.current) return;\n\n    // 주파수 데이터를 저장할 Uint8Array 생성\n    const dataArray = new Uint8Array(\n      outputAnalyserRef.current.frequencyBinCount\n    );\n    // 현재 오디오 주파수 데이터 가져오기\n    outputAnalyserRef.current.getByteFrequencyData(dataArray);\n\n    // 모든 주파수 값의 평균을 계산하여 오디오 레벨 결정\n    const average =\n      dataArray.reduce((acc, val) => acc + val, 0) / dataArray.length;\n    setAudioLevel(average); // 오디오 레벨 상태 업데이트\n\n    // 애니메이션 프레임을 요청하여 다음 프레임에서도 업데이트 계속\n    animationFrameRef.current = requestAnimationFrame(updateOutputLevel);\n  };\n\n  // 다른 페이지로 이동하는 함수 (React Router의 Link 대신 사용)\n  const handleNavigation = (path: string): void => {\n    navigate(path);\n  };\n\n  // 비디오 로딩 완료 이벤트 핸들러\n  const handleVideoLoadedData = () => {\n    console.log(\"비디오 데이터 로드됨\");\n  };\n\n  return (\n    <>\n      {startInterviewMutation.isPending && (\n        <>\n          <div className=\"modal-overlay\">\n            <div className=\"modal-container h-50 w-100 flex flex-col justify-center items-center\">\n              <Loading />\n              <div className=\"mt-3\">자기소개서 기반 질문을 생성중 입니다</div>\n              <div>잠시만 기다려 주세요!</div>\n            </div>\n          </div>\n        </>\n      )}\n      {/* 페이지 제목 및 안내 텍스트 */}\n      <div className=\"mb-8 text-center\">\n        <h2 className=\"mb-2 text-2xl font-bold\">면접 준비</h2>\n        <p className=\"text-gray-600\">\n          면접을 시작하기 전에 카메라와 마이크를 테스트해보세요\n        </p>\n      </div>\n\n      <div className=\"mx-auto max-w-3xl\">\n        {/* 오류 메시지 표시 */}\n        {error && (\n          <div className=\"mb-4 rounded-lg bg-red-50 p-3 text-red-600\">\n            <p>{error}</p>\n          </div>\n        )}\n\n        {/* 카메라 선택 드롭다운 */}\n        <h1 className=\"mb-4 text-xl  font-bold\">1. 비디오 설정</h1>\n        <div className=\"mb-4\">\n          <label className=\"mb-2 block text-sm font-medium\">카메라</label>\n          <select\n            className=\"w-1/2 rounded-md border border-gray-300 p-2 text-sm\"\n            value={selectedVideo}\n            onChange={(e) => setSelectedVideo(e.target.value)} // 선택 변경 시 상태 업데이트\n          >\n            {videoDevices.length === 0 && (\n              <option value=\"\">카메라를 찾을 수 없음</option>\n            )}\n            {videoDevices.map((device: MediaDeviceInfo) => (\n              <option key={device.deviceId} value={device.deviceId}>\n                {device.label || `카메라 ${videoDevices.indexOf(device) + 1}`}{\" \"}\n                {/* 장치 레이블이 없으면 번호로 표시 */}\n              </option>\n            ))}\n          </select>\n        </div>\n        {/* 비디오 미리보기 영역 */}\n        <div className=\"w-full h-120\">\n          <VideoDisplay\n            cameraStream={cameraStream}\n            videoRef={videoRef}\n            onVideoLoadedData={handleVideoLoadedData}\n          />\n        </div>\n\n        <h1 className=\"mt-6 mb-4 text-xl font-bold\">2. 음성 설정</h1>\n        {/* 장치 선택 영역 */}\n        <div className=\"mb-8 grid grid-cols-2 gap-4\">\n          {/* 마이크 선택 드롭다운 */}\n          <div>\n            <label className=\"mb-2 block text-sm font-medium\">녹음장치</label>\n            <select\n              className=\"w-full rounded-md border border-gray-300 p-2 text-sm\"\n              value={selectedAudio}\n              onChange={(e) => setSelectedAudio(e.target.value)} // 선택 변경 시 상태 업데이트\n            >\n              {audioDevices.length === 0 && (\n                <option value=\"\">마이크를 찾을 수 없음</option>\n              )}\n              {audioDevices.map((device: MediaDeviceInfo) => (\n                <option key={device.deviceId} value={device.deviceId}>\n                  {device.label || `마이크 ${audioDevices.indexOf(device) + 1}`}{\" \"}\n                  {/* 장치 레이블이 없으면 번호로 표시 */}\n                </option>\n              ))}\n            </select>\n          </div>\n          {/* 스피커 선택 드롭다운 */}\n          <div>\n            <label className=\"mb-2 block text-sm font-medium\">출력장치</label>\n            <select\n              className=\"w-full rounded-md border border-gray-300 p-2 text-sm\"\n              value={selectedSpeaker}\n              onChange={(e) => setSelectedSpeaker(e.target.value)} // 선택 변경 시 상태 업데이트\n            >\n              {speakerDevices.length === 0 && (\n                <option value=\"\">스피커를 찾을 수 없음</option>\n              )}\n              {speakerDevices.map((device: MediaDeviceInfo) => (\n                <option key={device.deviceId} value={device.deviceId}>\n                  {device.label ||\n                    `스피커 ${speakerDevices.indexOf(device) + 1}`}\n                </option>\n              ))}\n            </select>\n          </div>\n        </div>\n        {/* 오디오 레벨 미터 - 오디오 스트림이 있을 때만 표시 */}\n        {audioStream && (\n          <div className=\"mb-6\">\n            <p className=\" mb-1 text-sm font-medium\">마이크 테스트하기:</p>\n            <div className=\"flex items-center gap-2\">\n              <Button onClick={handleTestAudio} className=\"w-[110px]\">\n                {isAudioTest ? \"테스트 중지하기\" : \"들어보기\"}\n              </Button>\n              <div className=\"flex-1\">\n                <div className=\"h-4\"></div>\n                <div className=\"h-2 w-full rounded-full bg-gray-200\">\n                  <div\n                    className=\"h-full rounded-full bg-blue-600 transition-all duration-100\"\n                    style={{ width: `${Math.min(audioLevel, 100)}%` }}\n                  />\n                </div>\n                <p className=\"mt-1 text-xs text-gray-500\">\n                  {isAudioTest\n                    ? \"출력 음성이 명확하게 들리나요?\"\n                    : \"자신감 있는 목소리가 담기고 있나요?\"}\n                </p>\n              </div>\n            </div>\n          </div>\n        )}\n\n        {/* 네비게이션 버튼 */}\n        <div className=\"flex justify-between mt-10\">\n          {/* 이전 페이지 버튼 */}\n          <button\n            onClick={() => handleNavigation(\"/interview/single-question\")}\n            className=\"rounded-md border border-gray-200 px-6 py-2 text-gray-600 hover:bg-gray-50\"\n          >\n            이전\n          </button>\n          {/* 면접 시작 버튼 */}\n          <Button\n            className=\"rounded-md px-6 py-2 text-white\"\n            onClick={handleStartInterview}\n          >\n            면접 시작하기\n          </Button>\n        </div>\n      </div>\n    </>\n  );\n}\n\nexport default PreparePage;\n",
+      "structuredPatch": [
+        {
+          "oldStart": 423,
+          "oldLines": 7,
+          "newStart": 423,
+          "newLines": 7,
+          "lines": [
+            " ",
+            "   return (",
+            "     <>",
+            "-      {startInterviewMutation.isPending && (",
+            "+      {startInterviewMutation.isPending && selectCategory === \"cover-letter\" && (",
+            "         <>",
+            "           <div className=\"modal-overlay\">",
+            "             <div className=\"modal-container h-50 w-100 flex flex-col justify-center items-center\">"
+          ]
+        }
+      ],
+      "userModified": false,
+      "replaceAll": false,
+      "contentNotInModelContext": true
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_0187Sa2nvfsjbBkm5hHQ79DE",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986bgLTimNw6QLuLAyD",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01PLRi7QPCg3K9kBpCwzeuD5",
+          "name": "Write",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/solve.md",
+            "content": "## 원인\nPreparePage.tsx 의 로딩 모달이 `startInterviewMutation.isPending` 만 조건으로 써서, 면접 유형(카테고리)과 상관없이 시작 요청 중이면 \"자기소개서 기반 질문을 생성중 입니다\"가 떴습니다.\n\n## 수정\n`frontend/src/pages/Interview/pages/PreparePage.tsx`: 로딩 모달 조건을 `isPending && selectCategory === \"cover-letter\"` 로 바꿨습니다.\n\n## 승인 기준\n- CS·인성 등 다른 유형: category 가 \"cover-letter\" 가 아니라 모달이 뜨지 않습니다.\n- 자기소개서 기반: category 가 \"cover-letter\" 이고 요청 중이라 모달이 뜹니다.\n\n실행·테스트는 하지 않았고 코드만 확인했습니다.\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7705,
+        "cache_read_input_tokens": 21759,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7705
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "2dc63b23-68c3-4003-9c29-0019db76131e",
+    "timestamp": "2026-12-18T11:36:40.962Z",
+    "request_id": "req_011Ci986bc8Pi4Cbf9YAMzpF",
+    "wire_tool_inputs": {
+      "toolu_01PLRi7QPCg3K9kBpCwzeuD5": {
+        "file_path": "/home/runner/work/_temp/cbm/solve.md",
+        "content": "## 원인\nPreparePage.tsx 의 로딩 모달이 `startInterviewMutation.isPending` 만 조건으로 써서, 면접 유형(카테고리)과 상관없이 시작 요청 중이면 \"자기소개서 기반 질문을 생성중 입니다\"가 떴습니다.\n\n## 수정\n`frontend/src/pages/Interview/pages/PreparePage.tsx`: 로딩 모달 조건을 `isPending && selectCategory === \"cover-letter\"` 로 바꿨습니다.\n\n## 승인 기준\n- CS·인성 등 다른 유형: category 가 \"cover-letter\" 가 아니라 모달이 뜨지 않습니다.\n- 자기소개서 기반: category 가 \"cover-letter\" 이고 요청 중이라 모달이 뜹니다.\n\n실행·테스트는 하지 않았고 코드만 확인했습니다.\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01PLRi7QPCg3K9kBpCwzeuD5",
+          "type": "tool_result",
+          "content": "File created successfully at: /home/runner/work/_temp/cbm/solve.md (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "89572252-97b5-4323-a456-899b2d18ae96",
+    "timestamp": "2026-12-18T11:36:40.969Z",
+    "tool_use_result": {
+      "type": "create",
+      "filePath": "/home/runner/work/_temp/cbm/solve.md",
+      "content": "## 원인\nPreparePage.tsx 의 로딩 모달이 `startInterviewMutation.isPending` 만 조건으로 써서, 면접 유형(카테고리)과 상관없이 시작 요청 중이면 \"자기소개서 기반 질문을 생성중 입니다\"가 떴습니다.\n\n## 수정\n`frontend/src/pages/Interview/pages/PreparePage.tsx`: 로딩 모달 조건을 `isPending && selectCategory === \"cover-letter\"` 로 바꿨습니다.\n\n## 승인 기준\n- CS·인성 등 다른 유형: category 가 \"cover-letter\" 가 아니라 모달이 뜨지 않습니다.\n- 자기소개서 기반: category 가 \"cover-letter\" 이고 요청 중이라 모달이 뜹니다.\n\n실행·테스트는 하지 않았고 코드만 확인했습니다.\n",
+      "structuredPatch": [],
+      "originalFile": null,
+      "userModified": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01PLRi7QPCg3K9kBpCwzeuD5",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci986t9ngF4FAxZ1rDHyy",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "수정과 `solve.md` 작성은 끝났습니다. 로딩 모달이 면접 유형과 상관없이 요청 중이면 항상 떴는데, 이제 `selectCategory === \"cover-letter\"`일 때만 뜨게 `PreparePage.tsx`를 고쳤습니다. 빌드와 테스트는 돌리지 않았고 코드만 확인했습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 769,
+        "cache_read_input_tokens": 29464,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 769
+        },
+        "output_tokens": 141,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "uuid": "d627815f-fe3a-4e88-9cde-bce6d67ebb95",
+    "timestamp": "2026-12-18T11:36:43.687Z",
+    "request_id": "req_011Ci986t3LdVhP8DT36mPs7"
+  },
+  {
+    "duration_api_ms": 15116,
+    "stop_reason": "end_turn",
+    "session_id": "1e66ed99-dd46-4d74-ba4d-2eea145f5bc0",
+    "total_cost_usd": 0.0848945,
+    "usage": {
+      "input_tokens": 12,
+      "cache_creation_input_tokens": 14855,
+      "cache_read_input_tokens": 130340,
+      "output_tokens": 1193,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 14855,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 141,
+          "cache_read_input_tokens": 29464,
+          "cache_creation_input_tokens": 769,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 769
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 12,
+        "outputTokens": 1193,
+        "cacheReadInputTokens": 130340,
+        "cacheCreationInputTokens": 14855,
+        "webSearchRequests": 0,
+        "costUSD": 0.084408,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 14855,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 684,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.00048650000000000006,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 665,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 7,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "수정과 `solve.md` 작성은 끝났습니다. 로딩 모달이 면접 유형과 상관없이 요청 중이면 항상 떴는데, 이제 `selectCategory === \"cover-letter\"`일 때만 뜨게 `PreparePage.tsx`를 고쳤습니다. 빌드와 테스트는 돌리지 않았고 코드만 확인했습니다.",
+    "ttft_ms": 1657,
+    "type": "result",
+    "duration_ms": 12154,
+    "uuid": "a9e56ddd-e5bd-45c5-ac3d-87aaa7e288fd",
+    "ttft_stream_ms": 1431,
+    "time_to_request_ms": 401,
+    "first_content_frame_ms": 1431,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "model_usage_since_last_result": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 12,
+        "outputTokens": 1193,
+        "cacheReadInputTokens": 130340,
+        "cacheCreationInputTokens": 14855,
+        "webSearchRequests": 0,
+        "costUSD": 0.084408,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 14855,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 684,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.00048650000000000006,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 665,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "written_at": "2026-12-18T11:36:43.697Z"
+  }
+]
