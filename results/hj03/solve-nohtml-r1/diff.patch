@@ -1,0 +1,22 @@
+diff --git a/frontend/src/components/Common/Header.tsx b/frontend/src/components/Common/Header.tsx
+index bf1f891..160e086 100644
+--- a/frontend/src/components/Common/Header.tsx
++++ b/frontend/src/components/Common/Header.tsx
+@@ -90,7 +90,7 @@ function Header({ isMinimize = false }: HeaderProps) {
+ 
+               <li
+                 className={`${
+-                  nowPath === pathName[1] || nowPath.includes("/cover-letter")
++                  nowPath === pathName[1] || nowPath.startsWith("/cover-letter/")
+                     ? "text-accent"
+                     : ""
+                 }`}
+@@ -99,7 +99,7 @@ function Header({ isMinimize = false }: HeaderProps) {
+               </li>
+               <li
+                 className={`${
+-                  nowPath === pathName[2] || nowPath.includes("/interview")
++                  nowPath === pathName[2] || nowPath.startsWith("/interview/")
+                     ? "text-accent"
+                     : ""
+                 }`}
