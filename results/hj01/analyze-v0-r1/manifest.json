@@ -1,0 +1,1 @@
+{ "files": ["frontend/src/pages/Interview/pages/InterviewLayoutPage.tsx", "frontend/src/routes/routes.tsx", "frontend/src/components/layouts/DefaultLayout.tsx", "frontend/src/App.tsx", "frontend/src/pages/Interview/pages/PreparePage.tsx", "frontend/src/pages/Interview/pages/SelectQuestionPage.tsx", "frontend/src/components/Common/Header.tsx"] }
