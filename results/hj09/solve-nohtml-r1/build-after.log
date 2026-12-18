@@ -1,0 +1,26 @@
+
+> fe@0.0.0 build
+> tsc -b && vite build
+
+[36mvite v6.2.6 [32mbuilding for production...[36m[39m
+transforming...
+[32m✓[39m 2691 modules transformed.
+rendering chunks...
+computing gzip size...
+[2mdist/[22m[32mindex.html                                [39m[1m[2m  1.80 kB[22m[1m[22m[2m │ gzip:   0.94 kB[22m
+[2mdist/[22m[2massets/[22m[32mfavicon-96x96-DLJK28a0.png         [39m[1m[2m 10.21 kB[22m[1m[22m
+[2mdist/[22m[2massets/[22m[32mInterviewer-Dj-UeZqd.webp          [39m[1m[2m 47.83 kB[22m[1m[22m
+[2mdist/[22m[2massets/[22m[35mindex-Cm-jk1Sp.css                 [39m[1m[2m 84.36 kB[22m[1m[22m[2m │ gzip:  15.31 kB[22m
+[2mdist/[22m[2massets/[22m[36mcover-letter-Bk-EX9S6.js           [39m[1m[2m 13.82 kB[22m[1m[22m[2m │ gzip:   5.06 kB[22m
+[2mdist/[22m[2massets/[22m[36mindex-Cl2IXmqZ.js                  [39m[1m[2m 23.46 kB[22m[1m[22m[2m │ gzip:   8.05 kB[22m
+[2mdist/[22m[2massets/[22m[36mcorporate-HtyVuB1I.js              [39m[1m[2m 48.37 kB[22m[1m[22m[2m │ gzip:  13.37 kB[22m
+[2mdist/[22m[2massets/[22m[36mmypage-Ynl5Heqe.js                 [39m[1m[2m 59.34 kB[22m[1m[22m[2m │ gzip:  12.97 kB[22m
+[2mdist/[22m[2massets/[22m[36minterview-CyHhmo5Z.js              [39m[1m[2m 62.96 kB[22m[1m[22m[2m │ gzip:  16.28 kB[22m
+[2mdist/[22m[2massets/[22m[36mcover-letter-analysis-DeqaFHVA.js  [39m[1m[2m 69.76 kB[22m[1m[22m[2m │ gzip:  15.40 kB[22m
+[2mdist/[22m[2massets/[22m[36mvendor-Cn9d86so.js                 [39m[1m[33m767.88 kB[39m[22m[2m │ gzip: 244.95 kB[22m
+[33m
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rollupOptions.output.manualChunks to improve chunking: https://rollupjs.org/configuration-options/#output-manualchunks
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.[39m
+[32m✓ built in 9.01s[39m
