@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#hj07 로그인이 만료되면(401) 아무 안내 없이 요청만 실패해요</title>
+<style>
+:root{--bg:#fff;--surface:#f6f7f9;--border:#e2e5ea;--text:#1d2330;--muted:#5d6675;--accent:#2f6feb;--accent-soft:#e8f0fe;--hot:#d1242f;--hot-soft:#fdecee;--guess:#9a6700;--guess-soft:#fff4d6;--code-bg:#f3f4f6}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1218;--surface:#171b23;--border:#2a303b;--text:#e6e9ef;--muted:#9aa3b2;--accent:#6ea8fe;--accent-soft:#1b2a44;--hot:#ff6b6b;--hot-soft:#3a1d22;--guess:#e3b341;--guess-soft:#3a2f12;--code-bg:#1d222b}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.65 -apple-system,"Apple SD Gothic Neo",sans-serif}
+main{max-width:920px;margin:0 auto;padding:32px 16px 64px}a{color:var(--accent)}h1{font-size:26px;margin:4px 0 8px}
+h2{font-size:19px;margin:40px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--border)}h3{font-size:16px;margin:0 0 6px}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:4px 14px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:12px 0}.card.hot{border-color:var(--hot);background:var(--hot-soft)}
+.badge{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:999px}
+.badge.hot{color:var(--hot);background:var(--hot-soft);border:1px solid var(--hot)}.badge.guess{color:var(--guess);background:var(--guess-soft);border:1px solid var(--guess)}.badge.role{color:var(--accent);background:var(--accent-soft)}
+dl{display:grid;grid-template-columns:96px 1fr;gap:6px 12px;margin:10px 0 0}dt{color:var(--muted);font-size:13px}dd{margin:0}dd ol,dd ul{margin:0;padding-left:20px}dd li+li{margin-top:4px}
+code{font:13px/1.5 ui-monospace,Menlo,monospace;background:var(--code-bg);padding:1px 5px;border-radius:4px}
+pre{background:var(--code-bg);border:1px solid var(--border);border-radius:8px;padding:12px 14px;overflow-x:auto}pre code{background:none;padding:0;display:block}
+.ln{color:var(--muted);user-select:none;display:inline-block;width:3ch;text-align:right;margin-right:12px}.hl{background:var(--hot-soft);display:inline-block;width:100%}
+.diagram{overflow-x:auto}.diagram svg{display:block;margin:0 auto;max-width:100%;height:auto}.diagram svg text{fill:var(--text);font:13px -apple-system,sans-serif}
+.diagram .node rect{fill:var(--surface);stroke:var(--border);stroke-width:1.5}.diagram .node.hot rect{fill:var(--hot-soft);stroke:var(--hot)}.diagram .edge{stroke:var(--muted);stroke-width:1.5;fill:none}.diagram .edge-label{fill:var(--muted);font-size:11px}
+.legend{display:flex;justify-content:flex-end;align-items:center;gap:6px;margin-top:8px;color:var(--muted);font-size:12px}.legend .swatch{width:14px;height:14px;border-radius:3px;background:var(--hot-soft);border:1.5px solid var(--hot)}
+ol.flow{list-style:none;counter-reset:step;padding:0;margin:12px 0}ol.flow li{counter-increment:step;position:relative;padding:8px 12px 8px 44px;border-left:2px solid var(--border);margin-left:14px}
+ol.flow li::before{content:counter(step);position:absolute;left:-15px;top:8px;width:28px;height:28px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:13px;display:grid;place-items:center}
+ol.flow li.hot{border-left-color:var(--hot)}ol.flow li.hot::before{background:var(--hot);color:#fff}footer{margin-top:48px;color:var(--muted);font-size:12px}
+@media(max-width:560px){dl{grid-template-columns:1fr}}
+</style></head><body><main>
+<div class="meta"><span>이슈 hj07 (번호 없음)</span><span>작성 기준 커밋 <code>91bc03e</code></span></div>
+<h1>로그인이 만료되면(401) 아무 안내 없이 요청만 실패해요</h1>
+
+<h2>이슈 요약</h2>
+<div class="card"><dl>
+<dt>문제</dt><dd>세션이 만료된 상태에서 기능을 쓰면 서버가 401을 주지만, 화면에는 로그인 필요 안내와 로그인 이동 수단이 보이지 않고 요청만 실패한다.</dd>
+<dt>문제 원인</dt><dd><ol>
+<li>대부분의 API 모듈은 <code>authApi</code>를 쓰고, 401이 오면 refresh 재발급을 시도한다. <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/instance.ts#L126-L150"><code>instance.ts:126-150</code></a></li>
+<li>refresh도 실패하면 안내를 직접 띄우지 않고 전역 상태 <code>isLoginAlert=true</code>만 세팅한 뒤 에러를 reject한다. <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/instance.ts#L21-L25"><code>instance.ts:21-25</code></a></li>
+<li>안내(토스트)는 <code>App</code>의 effect가 이 플래그를 읽어 띄우는 구조이고, 띄운 직후 플래그를 곧바로 false로 되돌린다. 토스트가 보이지 않는 구체적 조건은 코드만으로 확정하지 못했다. <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/App.tsx#L32-L44"><code>App.tsx:32-44</code></a> <span class="badge guess">추정</span></li>
+<li>403용 "로그인이 필요합니다" 화면(<code>ErrorPage</code>)은 <code>status===403</code>일 때만 로그인 버튼을 그리고, 401은 라우트 에러(<code>RouterErrorHandler</code>)로 던져질 때만 처리된다. axios 에러는 라우트 에러가 아니므로 이 화면에 닿지 않는다. <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/components/Error/ErrorPage.tsx#L15-L18"><code>ErrorPage.tsx:15-18</code></a> <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/components/Error/RouterErrorHandler.tsx#L20-L26"><code>RouterErrorHandler.tsx:20-26</code></a></li>
+<li>인스턴스마다 401 처리가 제각각이다: <code>api</code>는 alert 후 <code>/login</code> 이동, <code>plainApi</code>는 개발자용 alert 후 <code>/</code> 이동. <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/api.ts#L42-L49"><code>api.ts:42-49</code></a> <a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/instance.ts#L56-L65"><code>instance.ts:56-65</code></a></li>
+</ol></dd>
+<dt>결과</dt><dd>만료 후 사용자는 왜 실패하는지, 어디로 가야 하는지 알 수 없다. 호출한 화면의 <code>catch</code>가 에러를 삼키면 화면 변화가 없다.</dd>
+</dl></div>
+
+<h2>연관 모듈 지도</h2>
+<div class="card diagram">
+<svg viewBox="0 0 760 260" role="img" aria-label="모듈 관계도">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+<g class="node"><rect x="10" y="20" width="160" height="50" rx="8"/><text x="90" y="50" text-anchor="middle">*Api.ts (authApi 사용)</text></g>
+<g class="node hot"><rect x="260" y="20" width="200" height="50" rx="8"/><text x="360" y="50" text-anchor="middle">api/instance.ts 인터셉터</text></g>
+<g class="node"><rect x="550" y="20" width="190" height="50" rx="8"/><text x="645" y="50" text-anchor="middle">store/userStore.ts</text></g>
+<g class="node hot"><rect x="550" y="120" width="190" height="50" rx="8"/><text x="645" y="150" text-anchor="middle">App.tsx (토스트 effect)</text></g>
+<g class="node"><rect x="260" y="120" width="200" height="50" rx="8"/><text x="360" y="150" text-anchor="middle">api/api.ts (alert+/login)</text></g>
+<g class="node"><rect x="10" y="200" width="300" height="50" rx="8"/><text x="160" y="230" text-anchor="middle">ErrorPage / RouterErrorHandler</text></g>
+<path class="edge" d="M170,45 L260,45" marker-end="url(#arrow)"/><text class="edge-label" x="215" y="38" text-anchor="middle">401</text>
+<path class="edge" d="M460,45 L550,45" marker-end="url(#arrow)"/><text class="edge-label" x="505" y="38" text-anchor="middle">isLoginAlert</text>
+<path class="edge" d="M645,70 L645,120" marker-end="url(#arrow)"/><text class="edge-label" x="690" y="98">구독</text>
+</svg>
+<div class="legend"><span class="swatch"></span>빨간색 칸 = 이슈 발생 지점</div></div>
+
+<h2>동작 흐름</h2>
+<div class="card"><ol class="flow">
+<li>세션 만료 상태에서 사용자가 기능을 쓴다 → <code>authApi.*</code> 호출</li>
+<li>서버가 401 응답 → authApi 응답 인터셉터 진입</li>
+<li><code>_retry</code> 표시 후 <code>POST /api/v1/auth/refresh</code> 시도</li>
+<li>refresh도 401 → 내부 인터셉터가 <code>invalidRefreshToken()</code> 호출, 외부 catch에서도 다시 호출</li>
+<li><code>isLoggedIn=false</code>, <code>isLoginAlert=true</code> 세팅 후 에러 reject</li>
+<li class="hot">호출한 화면은 에러를 받아 처리(또는 무시)한다. 로그인 안내는 App 토스트에만 의존한다 <span class="badge hot">증상 발생</span> <span class="badge guess">추정</span></li>
+</ol></div>
+
+<h2>모듈별 상세 동작</h2>
+<div class="card hot"><h3><code>api/instance.ts</code> <span class="badge role">axios 인터셉터</span> <span class="badge hot">이슈 지점</span></h3><dl>
+<dt>역할</dt><dd>쿠키 포함 <code>authApi</code>와 쿠키 없는 <code>plainApi</code>의 응답 에러 공통 처리.</dd>
+<dt>입력</dt><dd>axios 에러(<code>error.response.status</code>)</dd>
+<dt>동작</dt><dd>401이면 refresh 후 원 요청 재시도, 실패 시 스토어 플래그 세팅.</dd>
+<dt>출력</dt><dd>reject된 에러, 스토어 상태 변경. 화면 이동이나 직접 안내는 없음.</dd>
+<dt>이슈 관계</dt><dd>안내를 UI에 위임만 하고, 호출부에서 401을 구분할 단서가 없다.</dd></dl>
+<pre><code><span class="ln">21</span>const invalidRefreshToken = () =&gt; {
+<span class="ln">22</span>  const { setIsLoggedIn, setIsLoginAlert } = useAuthStore.getState();
+<span class="hl"><span class="ln">23</span>  setIsLoggedIn(false);</span>
+<span class="hl"><span class="ln">24</span>  setIsLoginAlert(true);</span>
+<span class="ln">25</span>};</code></pre><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/instance.ts#L21-L25"><code>instance.ts:21-25</code></a></div>
+
+<div class="card hot"><h3><code>App.tsx</code> <span class="badge role">루트 컴포넌트</span> <span class="badge hot">이슈 지점</span></h3><dl>
+<dt>역할</dt><dd>마운트 시 로그인 확인, <code>isLoginAlert</code>가 true면 토스트("로그인" 액션 → <code>/login</code>) 표시.</dd>
+<dt>입력</dt><dd><code>useAuthStore</code>의 <code>isLoginAlert</code></dd>
+<dt>동작</dt><dd>토스트 후 즉시 <code>setIsLoginAlert(false)</code>.</dd>
+<dt>출력</dt><dd>sonner 토스트</dd>
+<dt>이슈 관계</dt><dd>이슈가 요구하는 안내·이동의 유일한 구현체. 비교적 눈에 띄지 않는 토스트라는 점, 첫 로드 시 <code>checkLogin</code>의 401과 구분되지 않는 점이 의심 지점이다. <span class="badge guess">추정</span></dd></dl>
+<a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/App.tsx#L32-L44"><code>App.tsx:32-44</code></a></div>
+
+<div class="card"><h3><code>api/api.ts</code> <span class="badge role">axios 인스턴스</span></h3><dl>
+<dt>역할</dt><dd><code>jobRoleAnalysisApi.ts</code>가 쓰는 별도 인스턴스.</dd>
+<dt>동작</dt><dd>401이면 <code>alert("인증이 만료되었습니다")</code> 후 <code>/login</code>으로 replace. refresh 없음.</dd>
+<dt>이슈 관계</dt><dd>같은 401인데 authApi와 다른 UX. 처리 방식이 통일돼 있지 않다.</dd></dl><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/api.ts#L42-L49"><code>api.ts:42-49</code></a></div>
+
+<div class="card"><h3><code>components/Error/ErrorPage.tsx</code>, <code>RouterErrorHandler.tsx</code> <span class="badge role">컴포넌트</span></h3><dl>
+<dt>역할</dt><dd>라우트 에러 화면. 403이면 "로그인이 필요합니다" + 로그인하기 버튼.</dd>
+<dt>이슈 관계</dt><dd>이슈의 "추가 컨텍스트"가 가리키는 화면. 401 분기는 있으나 라우트 에러(loader 등)에서만 도달한다. 이슈 본문의 "403" 설명과 달리 인터셉터는 403에서 아무것도 하지 않는다.</dd></dl>
+<a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/components/Error/ErrorPage.tsx#L42-L48"><code>ErrorPage.tsx:42-48</code></a></div>
+
+<h2>추가로 확인할 점</h2>
+<ul>
+<li>브라우저에서 실제 재현해 토스트가 뜨는지 확인 필요 (코드상으로는 뜨는 경로가 있음). <span class="badge guess">추정</span></li>
+<li>각 페이지의 <code>catch</code>(예: <code>PreparePage.tsx</code>, <code>CreateCorporate.tsx</code>)가 에러를 삼키는지.</li>
+<li>서버가 만료 시 401 대신 403을 주는 경우가 있는지 (<code>Mypage.tsx:45</code> 주석은 403을 언급).</li>
+</ul>
+
+<h2>참고 파일</h2><ul>
+<li><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/instance.ts#L1"><code>instance.ts:1</code></a> — 인터셉터</li><li><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/App.tsx#L1"><code>App.tsx:1</code></a> — 토스트</li><li><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/store/userStore.ts#L1"><code>userStore.ts:1</code></a> — 인증 스토어</li><li><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/api/api.ts#L1"><code>api.ts:1</code></a> — 별도 인스턴스</li><li><a href="https://github.com/kub938/Hello-Job/blob/91bc03eabe5751dd611fd4b2e0108ae82ab92326/frontend/src/components/Error/ErrorPage.tsx#L1"><code>ErrorPage.tsx:1</code></a> — 403 화면</li></ul>
+<footer>issue-explainer 스킬로 생성됨 · 작성 시점 커밋 기준.</footer></main></body></html>
