@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#hj04 면접 질문 유형을 고를 때 자기소개서 기반이 아닌데도 로딩창이 떠요</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;
+    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;
+    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;
+      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;
+      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .card.hot { border-color: var(--hot); background: var(--hot-soft); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }
+  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }
+  .badge.role { color: var(--accent); background: var(--accent-soft); }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  dd ol, dd ul { margin: 0; padding-left: 20px; }
+  dd li + li { margin-top: 4px; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  pre code { background: none; padding: 0; display: block; }
+  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }
+  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }
+  .diagram { overflow-x: auto; }
+  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  .diagram svg text { fill: var(--text); font: 13px -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }
+  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .diagram .edge-label { fill: var(--muted); font-size: 11px; }
+  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }
+  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }
+  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }
+  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+  ol.flow li.hot { border-left-color: var(--hot); }
+  ol.flow li.hot::before { background: var(--hot); color: #fff; }
+  ul.files { padding-left: 18px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">
+    <span>이슈 #hj04</span>
+    <span>작성 기준 커밋 <code>b3f2173</code></span>
+    <span>2026-12-18</span>
+  </div>
+  <h1>면접 질문 유형을 고를 때 자기소개서 기반이 아닌데도 로딩창이 떠요</h1>
+
+  <h2>이슈 요약</h2>
+  <div class="card">
+    <dl>
+      <dt>문제</dt><dd>면접 연습(practice)에서 CS·인성을 골라 시작해도 “자기소개서 기반 질문을 생성중 입니다” 로딩창이 뜬다. 자기소개서 유형을 고른 경우에만 떠야 한다.</dd>
+      <dt>문제 원인</dt><dd>
+        <ol>
+          <li>로딩 모달은 카테고리를 보지 않고 <code>startInterviewMutation.isPending</code> 하나만으로 렌더된다. <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/pages/PreparePage.tsx#L426-L436">PreparePage.tsx:426-436</a></li>
+          <li><code>handleStartInterview</code>는 practice이면 카테고리와 무관하게 <code>mutate</code>를 호출하므로 CS·인성에서도 <code>isPending</code>이 true가 된다. <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/pages/PreparePage.tsx#L200-L206">PreparePage.tsx:200-206</a></li>
+          <li>모달 문구가 자기소개서 전용으로 고정돼 있다. <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/pages/PreparePage.tsx#L431">PreparePage.tsx:431</a></li>
+        </ol>
+      </dd>
+      <dt>결과</dt><dd>CS·인성 면접 시작 요청 동안 사용자가 자기소개서와 무관한 문구의 전체 화면 로딩창을 보게 되어 혼란스럽고 불필요하게 기다리는 것처럼 느낀다.</dd>
+    </dl>
+  </div>
+
+  <h2>연관 모듈 지도</h2>
+  <div class="card diagram">
+    <svg viewBox="0 0 760 230" role="img" aria-label="모듈 관계도">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <g class="node"><rect x="10" y="30" width="170" height="50" rx="8"/><text x="95" y="60" text-anchor="middle">CategorySelectModal</text></g>
+      <g class="node"><rect x="10" y="140" width="170" height="50" rx="8"/><text x="95" y="170" text-anchor="middle">interviewStore</text></g>
+      <g class="node hot"><rect x="300" y="85" width="170" height="50" rx="8"/><text x="385" y="115" text-anchor="middle">PreparePage</text></g>
+      <g class="node"><rect x="580" y="30" width="170" height="50" rx="8"/><text x="665" y="60" text-anchor="middle">useStartInterview</text></g>
+      <g class="node"><rect x="580" y="140" width="170" height="50" rx="8"/><text x="665" y="170" text-anchor="middle">interviewApi.startInterview</text></g>
+      <path class="edge" d="M180,60 L300,100" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="225" y="70">navigate</text>
+      <path class="edge" d="M95,80 L95,140" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="100" y="115">setSelectCategory</text>
+      <path class="edge" d="M180,165 L300,125" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="215" y="165">상태 읽기</text>
+      <path class="edge" d="M470,100 L580,60" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="500" y="70">mutate</text>
+      <path class="edge" d="M665,80 L665,140" marker-end="url(#arrow)"/>
+    </svg>
+    <div class="legend"><span class="swatch"></span>빨간색 칸 = 이슈 발생 지점</div>
+  </div>
+
+  <h2>동작 흐름</h2>
+  <div class="card">
+    <ol class="flow">
+      <li>사용자가 연습 유형(practice)을 고른다 → <code>TypeSelectPage</code>가 <code>setSelectInterviewType("practice")</code> 호출</li>
+      <li>카테고리 모달에서 CS 또는 인성을 클릭 → <code>setSelectCategory</code> 후 <code>navigate("/interview/prepare")</code> (자기소개서 선택 패널은 열리지 않음)</li>
+      <li><code>PreparePage</code>에서 카메라·마이크를 점검하고 “면접 시작하기”를 누른다 → <code>handleStartInterview</code></li>
+      <li><code>selectInterviewType === "practice"</code> 분기에서 <code>{ category: "cs" }</code>로 <code>startInterviewMutation.mutate</code> 호출</li>
+      <li class="hot">mutation이 pending이 되어 <code>isPending</code>이 true → 카테고리 조건 없이 “자기소개서 기반 질문을 생성중 입니다” 모달 렌더 <span class="badge hot">증상 발생</span></li>
+      <li>응답이 오면 <code>/interview/practice</code>로 이동하며 모달이 사라진다.</li>
+    </ol>
+  </div>
+
+  <h2>모듈별 상세 동작</h2>
+
+  <div class="card hot">
+    <h3><code>frontend/src/pages/Interview/pages/PreparePage.tsx</code> <span class="badge role">페이지 컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>면접 시작 전 장치 점검 화면이자, 연습 면접을 서버에 시작시키는 지점.</dd>
+      <dt>입력</dt><dd>zustand의 <code>selectCategory</code>, <code>selectInterviewType</code>, <code>selectCoverLetterId</code>, 라우터 <code>location.state</code>, “면접 시작하기” 클릭.</dd>
+      <dt>동작</dt><dd>유형이 <code>question</code>이면 mutation 없이 이동, <code>practice</code>이면 카테고리 값으로 body를 만들어 mutation 호출(자기소개서일 때만 <code>coverLetterId</code> 포함).</dd>
+      <dt>출력</dt><dd>성공 시 <code>/interview/practice</code>로 이동, 실패 시 toast. pending 동안 로딩 모달 렌더.</dd>
+      <dt>이슈 관계</dt><dd>모달 렌더 조건이 <code>isPending</code>뿐이라 카테고리를 구분하지 못한다.</dd>
+    </dl>
+    <pre><code><span class="ln">200</span>} else if (selectInterviewType === "practice") {
+<span class="ln">201</span>  const mutationData = ...
+<span class="ln">206</span>  startInterviewMutation.mutate(mutationData, {
+...
+<span class="hl"><span class="ln">426</span>{startInterviewMutation.isPending &amp;&amp; (</span>
+<span class="ln">431</span>  &lt;div className="mt-3"&gt;자기소개서 기반 질문을 생성중 입니다&lt;/div&gt;</code></pre>
+    <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/pages/PreparePage.tsx#L195-L221">PreparePage.tsx:195-221</a> ·
+    <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/pages/PreparePage.tsx#L426-L436">PreparePage.tsx:426-436</a>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/hooks/interviewHooks.ts</code> <span class="badge role">React Query 훅</span></h3>
+    <dl>
+      <dt>역할</dt><dd><code>useStartInterview</code>가 <code>interviewApi.startInterview(category, coverLetterId)</code>를 감싼 mutation을 제공.</dd>
+      <dt>입력</dt><dd><code>{ category, coverLetterId? }</code></dd>
+      <dt>동작</dt><dd>카테고리 구분 없이 동일 mutation을 쓰므로 <code>isPending</code>도 카테고리 정보를 담지 않는다.</dd>
+      <dt>출력</dt><dd>mutation 객체(<code>isPending</code>, <code>mutate</code>).</dd>
+      <dt>이슈 관계</dt><dd>직접 원인은 아니지만, 모달 조건을 만들 때 이 값만으로는 구분이 안 된다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/hooks/interviewHooks.ts#L113-L129">interviewHooks.ts:113-129</a>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/store/interviewStore.ts</code> <span class="badge role">zustand 스토어</span></h3>
+    <dl>
+      <dt>역할</dt><dd>선택한 면접 유형·카테고리·자기소개서 ID를 페이지 간에 전달.</dd>
+      <dt>입력</dt><dd><code>setSelectCategory</code>, <code>setSelectInterviewType</code>, <code>setSelectCoverLetterId</code></dd>
+      <dt>동작</dt><dd>값을 그대로 저장.</dd>
+      <dt>출력</dt><dd>PreparePage가 읽는 <code>selectCategory</code> 등.</dd>
+      <dt>이슈 관계</dt><dd>로딩 모달 조건에 쓸 수 있는 <code>selectCategory</code>가 이미 PreparePage에서 사용 가능하다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/store/interviewStore.ts#L14-L36">interviewStore.ts:14-36</a>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/pages/Interview/components/CategorySelectModal.tsx</code> <span class="badge role">컴포넌트</span></h3>
+    <dl>
+      <dt>역할</dt><dd>카테고리(자기소개서/CS/인성)를 고르고 다음 화면으로 보낸다.</dd>
+      <dt>입력</dt><dd>카테고리 버튼 클릭, 스토어의 <code>selectInterviewType</code>.</dd>
+      <dt>동작</dt><dd>practice이면 자기소개서는 선택 패널을 열고, CS·인성은 바로 <code>/interview/prepare</code>로 이동.</dd>
+      <dt>출력</dt><dd>스토어에 카테고리 저장 + 라우팅.</dd>
+      <dt>이슈 관계</dt><dd>CS·인성도 같은 PreparePage로 합류하므로, PreparePage가 카테고리별로 UI를 나눠야 한다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/components/CategorySelectModal.tsx#L47-L65">CategorySelectModal.tsx:47-65</a>
+  </div>
+
+  <h2>추가로 확인할 점</h2>
+  <ul>
+    <li>CS·인성 시작 요청에도 서버가 질문을 생성하느라 시간이 걸린다면, 별도 문구의 로딩창이 필요한지는 기획 확인이 필요하다. <span class="badge guess">추정</span></li>
+    <li><code>CreateCoverLetterQuestionModal.tsx:113</code>에도 비슷한 문구가 있으나 별도 흐름이며 이 이슈와는 무관해 보인다 (본문만 확인).</li>
+  </ul>
+
+  <h2>참고 파일</h2>
+  <ul class="files">
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/pages/PreparePage.tsx"><code>frontend/src/pages/Interview/pages/PreparePage.tsx</code></a> — 로딩 모달과 시작 핸들러</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/hooks/interviewHooks.ts"><code>frontend/src/hooks/interviewHooks.ts</code></a> — useStartInterview</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/store/interviewStore.ts"><code>frontend/src/store/interviewStore.ts</code></a> — 선택 상태</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b3f2173390e933c25557b4cc11239375305fdb53/frontend/src/pages/Interview/components/CategorySelectModal.tsx"><code>frontend/src/pages/Interview/components/CategorySelectModal.tsx</code></a> — 카테고리 선택</li>
+  </ul>
+
+  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>
+</main>
+</body>
+</html>
