@@ -1,0 +1,40 @@
+diff --git a/frontend/src/components/Common/Header.tsx b/frontend/src/components/Common/Header.tsx
+index adb4f23..1648f73 100644
+--- a/frontend/src/components/Common/Header.tsx
++++ b/frontend/src/components/Common/Header.tsx
+@@ -14,6 +14,8 @@ function Header({ isMinimize = false }: HeaderProps) {
+   const location = useLocation();
+   const nowPath = location.pathname;
+   const pathName = ["/corporate-search", "/cover-letter", "/interview"];
++  const isActive = (path: string) =>
++    nowPath === path || nowPath.startsWith(path + "/");
+ 
+   useEffect(() => {
+     const handleScroll = () => {
+@@ -84,23 +86,18 @@ function Header({ isMinimize = false }: HeaderProps) {
+               {/* <li>
+                 <Link to="/resume">인적사항</Link>
+               </li> */}
+-              <li className={`${nowPath === pathName[0] && "text-accent "}`}>
++              <li className={isActive(pathName[0]) ? "text-accent" : ""}>
+                 <Link to="/corporate-search">기업/직무분석</Link>
+               </li>
+ 
+-              <li
+-                className={`${
+-                  nowPath === pathName[1] ||
+-                  (nowPath.includes("cover-letter") && "text-accent ")
+-                }`}
+-              >
++              <li className={isActive(pathName[1]) ? "text-accent" : ""}>
+                 <Link to="/cover-letter">자기소개서</Link>
+               </li>
+               <li
+                 onClick={() => {
+                   alert("ai 모의면접은 2차 배포때 오픈됩니다!");
+                 }}
+-                className={`${nowPath === pathName[2] && "text-accent "}`}
++                className={isActive(pathName[2]) ? "text-accent" : ""}
+               >
+                 <button>면접</button>
+                 {/* <Link to="/interview/select">면접</Link> */}

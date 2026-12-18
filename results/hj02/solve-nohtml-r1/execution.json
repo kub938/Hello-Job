@@ -1,0 +1,1218 @@
+[
+  {
+    "type": "system",
+    "subtype": "init",
+    "cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "tools": [
+      "Task",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DesignSync",
+      "Edit",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "PushNotification",
+      "Read",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SendMessage",
+      "Skill",
+      "TaskStop",
+      "ToolSearch",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Write"
+    ],
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "permissionMode": "auto",
+    "slash_commands": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring",
+      "advisor",
+      "agents",
+      "auto-mode-setup",
+      "autocompact",
+      "clear",
+      "color",
+      "compact",
+      "config",
+      "output-style",
+      "context",
+      "effort",
+      "fast",
+      "focus",
+      "heapdump",
+      "init",
+      "mcp",
+      "import",
+      "model",
+      "__remote-workflow",
+      "workflow-launch-exec",
+      "reload-plugins",
+      "reload-skills",
+      "rename",
+      "ultrareview",
+      "security-review",
+      "usage",
+      "insights",
+      "recap",
+      "skill-doctor",
+      "goal",
+      "design-consent",
+      "design-revoke",
+      "list-agents",
+      "team-onboarding"
+    ],
+    "terminal_slash_commands": [
+      "doctor",
+      "color",
+      "focus",
+      "reload-plugins"
+    ],
+    "apiKeySource": "none",
+    "claude_code_version": "2.1.345",
+    "output_style": "default",
+    "agents": [
+      "claude",
+      "claude-code-guide",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "skills": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-telemetry",
+        "path": "builtin",
+        "source": "cc-plugin-telemetry@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "capabilities": [
+      "interrupt_receipt_v1",
+      "interrupt_cancel_queued_v1",
+      "interrupt_send_now_v1",
+      "interrupt_requeue_taken_v1",
+      "msg_lifecycle_v1",
+      "request_marker_lists_v1",
+      "ask_user_question_unanswered_v1",
+      "lifecycle_wakeup_source_v1",
+      "sdk_mcp_tools_list_changed",
+      "sdk_mcp_manifests",
+      "mcp_read_resource_v1",
+      "mcp_tool_ui_meta_v1",
+      "ui_surface_v1",
+      "mcp_call_result_not_for_model_v1",
+      "mcp_call_soft_error_result_v1",
+      "mcp_call_check_permissions_v1",
+      "voice_call_talk_line_v1",
+      "withdrawn_files_note_v2",
+      "withdrawn_tools_v1",
+      "file_attachments_keep_existing_v1",
+      "ui_pane_widget_v1",
+      "reload_plugins_refuse_if_busy_v1",
+      "get_usage_detached_v1",
+      "rewind_replaces_restart_v1",
+      "draft_activity_no_model_request_v1",
+      "lifecycle_idle_v1",
+      "comment_images_v1"
+    ],
+    "analytics_disabled": false,
+    "product_feedback_disabled": false,
+    "served_by_anthropic": true,
+    "uuid": "10f31017-d8d3-4ec9-a3bd-cbb8649f8873",
+    "sandbox_enabled": false,
+    "memory_paths": {
+      "auto": "/home/runner/.claude/projects/-home-runner-work-Hello-Job-Hello-Job/memory/"
+    },
+    "original_cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "additional_directories": [
+      "/home/runner/work/_temp"
+    ],
+    "messaging_socket_path": "/run/user/1001/cc-socks/2708.sock",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "per_turn_effort_active": true,
+    "ultrathink_available": false,
+    "ultrathink_typed_raises": false,
+    "view_mode": "default",
+    "written_at": "2026-12-18T11:35:31.674Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981oNQnSnwbnBguUDqN",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01DzAGFzm9NkYLVcmJE75J4z",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/issue.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5474,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5474
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "48de6682-bd3b-4657-be9f-8b1ac36be77e",
+    "timestamp": "2026-12-18T11:35:33.280Z",
+    "request_id": "req_011Ci981oJwVEGM6EFv3VmZw",
+    "wire_tool_inputs": {
+      "toolu_01DzAGFzm9NkYLVcmJE75J4z": {
+        "file_path": "/home/runner/work/_temp/cbm/issue.md"
+      }
+    }
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.66,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "403ee881-3616-44f9-af1f-6af0a718477b",
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "written_at": "2026-12-18T11:35:33.289Z"
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01DzAGFzm9NkYLVcmJE75J4z",
+          "type": "tool_result",
+          "content": "1\t제목: 헤더 메뉴의 현재 페이지 표시(글자색)가 실제 페이지와 달라요\n2\t\n3\t## 문제\n4\t상단 헤더에서 지금 보고 있는 페이지의 메뉴 글자색이 바뀌어야 하는데, 다른 메뉴가 강조되거나 현재 메뉴가 강조되지 않는 경우가 있어요.\n5\t\n6\t## 원하는 동작\n7\t헤더에서 지금 있는 페이지에 해당하는 메뉴만 강조돼요.\n8\t\n9\t## 승인 기준\n10\t- [ ] 각 메뉴 페이지와 그 하위 페이지에서 해당 메뉴만 강조된다\n11\t- [ ] 강조되지 않아야 할 메뉴는 기본 색이다\n12\t\n13\t## 고려한 해결 방안 및 대안\n14\t원인 파악 전이라 정하지 않았어요. 경로 비교 방식을 바꿀지, 메뉴마다 강조 규칙을 따로 둘지 분석 후 정할게요.\n15\t\n16\t## 추가 컨텍스트\n17\t헤더 메뉴: 기업·직무 분석, 자기소개서, 면접.\n18\t\n19\t> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj02` 브랜치\n20\t\n21\t\n22\t---\n23\t_Generated by [Claude Code](https://claude.ai/code)_\n24\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "fbd87383-b06c-46a8-865c-f1d1abb61859",
+    "timestamp": "2026-12-18T11:35:33.296Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/_temp/cbm/issue.md",
+        "content": "제목: 헤더 메뉴의 현재 페이지 표시(글자색)가 실제 페이지와 달라요\n\n## 문제\n상단 헤더에서 지금 보고 있는 페이지의 메뉴 글자색이 바뀌어야 하는데, 다른 메뉴가 강조되거나 현재 메뉴가 강조되지 않는 경우가 있어요.\n\n## 원하는 동작\n헤더에서 지금 있는 페이지에 해당하는 메뉴만 강조돼요.\n\n## 승인 기준\n- [ ] 각 메뉴 페이지와 그 하위 페이지에서 해당 메뉴만 강조된다\n- [ ] 강조되지 않아야 할 메뉴는 기본 색이다\n\n## 고려한 해결 방안 및 대안\n원인 파악 전이라 정하지 않았어요. 경로 비교 방식을 바꿀지, 메뉴마다 강조 규칙을 따로 둘지 분석 후 정할게요.\n\n## 추가 컨텍스트\n헤더 메뉴: 기업·직무 분석, 자기소개서, 면접.\n\n> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj02` 브랜치\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+        "numLines": 24,
+        "startLine": 1,
+        "totalLines": 24
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01DzAGFzm9NkYLVcmJE75J4z",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981tn6qD2M4Br8iv9fo",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01EzhyeRZc6WgAee7ah7JQ5L",
+          "name": "Grep",
+          "input": {
+            "pattern": "pathname",
+            "glob": "**/*eader*",
+            "output_mode": "content",
+            "path": "/home/runner/work/Hello-Job/Hello-Job"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 584,
+        "cache_read_input_tokens": 20852,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 584
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "66ccfd8f-b8ee-42c3-a752-d4116204c42f",
+    "timestamp": "2026-12-18T11:35:34.691Z",
+    "request_id": "req_011Ci981tidH5BtXJ6pK1UGf",
+    "wire_tool_inputs": {
+      "toolu_01EzhyeRZc6WgAee7ah7JQ5L": {
+        "pattern": "pathname",
+        "glob": "**/*eader*",
+        "output_mode": "content",
+        "path": "/home/runner/work/Hello-Job/Hello-Job"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01EzhyeRZc6WgAee7ah7JQ5L",
+          "type": "tool_result",
+          "content": "frontend/src/components/Common/Header.tsx:15:  const nowPath = location.pathname;"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "9afda9e1-91ac-40bc-a5e7-d6c8fde29163",
+    "timestamp": "2026-12-18T11:35:34.710Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "frontend/src/components/Common/Header.tsx:15:  const nowPath = location.pathname;",
+      "numLines": 1,
+      "totalLines": 1
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01EzhyeRZc6WgAee7ah7JQ5L",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981zok3D83eL9tuBRyg",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_018LL8QdmivX5yxoosdkNAmd",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 181,
+        "cache_read_input_tokens": 21436,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 181
+        },
+        "output_tokens": 20,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "c5f9ea19-3384-4f71-ac95-d5a007125196",
+    "timestamp": "2026-12-18T11:35:35.820Z",
+    "request_id": "req_011Ci981zkX3WaavZ5VXVBhJ",
+    "wire_tool_inputs": {
+      "toolu_018LL8QdmivX5yxoosdkNAmd": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_018LL8QdmivX5yxoosdkNAmd",
+          "type": "tool_result",
+          "content": "1\timport { useGetToken } from \"@/hooks/tokenHook\";\n2\timport { useAuthStore } from \"@/store/userStore\";\n3\timport { useEffect, useState } from \"react\";\n4\timport { Link, useLocation } from \"react-router\";\n5\t\n6\tinterface HeaderProps {\n7\t  isMinimize?: boolean;\n8\t}\n9\t\n10\tfunction Header({ isMinimize = false }: HeaderProps) {\n11\t  const [scrolled, setScrolled] = useState(false);\n12\t  const { isLoggedIn, userName } = useAuthStore();\n13\t  const [token, setToken] = useState<number | undefined>();\n14\t  const location = useLocation();\n15\t  const nowPath = location.pathname;\n16\t  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n17\t\n18\t  useEffect(() => {\n19\t    const handleScroll = () => {\n20\t      const isScrolled = window.scrollY >= 10;\n21\t      if (isScrolled !== scrolled) {\n22\t        setScrolled(isScrolled);\n23\t      }\n24\t    };\n25\t\n26\t    window.addEventListener(\"scroll\", handleScroll);\n27\t\n28\t    return () => {\n29\t      window.removeEventListener(\"scroll\", handleScroll);\n30\t    };\n31\t  }, [scrolled]);\n32\t\n33\t  console.log(location);\n34\t\n35\t  const tokenData = useGetToken(isLoggedIn && isMinimize);\n36\t\n37\t  useEffect(() => {\n38\t    if (tokenData.data?.token) {\n39\t      setToken(tokenData.data.token);\n40\t    }\n41\t  }, [tokenData.data?.token]);\n42\t\n43\t  return (\n44\t    <>\n45\t      <header\n46\t        className={`${\n47\t          scrolled && \"bg-white\"\n48\t        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n49\t      >\n50\t        <Link to=\"/\">\n51\t          <div className=\"font-bold text-2xl ml-5\">\n52\t            <span>HELLO</span>\n53\t            <span className=\"text-primary\">JOB</span>\n54\t          </div>\n55\t        </Link>\n56\t        {isMinimize ? (\n57\t          isLoggedIn ? (\n58\t            <div>\n59\t              <Link\n60\t                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n61\t                to=\"/mypage/account\"\n62\t              >\n63\t                토큰:{\" \"}\n64\t                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n65\t              </Link>\n66\t              <Link\n67\t                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n68\t                to=\"/mypage\"\n69\t              >\n70\t                {userName}님 정보\n71\t              </Link>\n72\t            </div>\n73\t          ) : (\n74\t            <Link\n75\t              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n76\t              to=\"/login\"\n77\t            >\n78\t              로그인\n79\t            </Link>\n80\t          )\n81\t        ) : (\n82\t          <div className=\"flex\">\n83\t            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n84\t              {/* <li>\n85\t                <Link to=\"/resume\">인적사항</Link>\n86\t              </li> */}\n87\t              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n88\t                <Link to=\"/corporate-search\">기업/직무분석</Link>\n89\t              </li>\n90\t\n91\t              <li\n92\t                className={`${\n93\t                  nowPath === pathName[1] ||\n94\t                  (nowPath.includes(\"cover-letter\") && \"text-accent \")\n95\t                }`}\n96\t              >\n97\t                <Link to=\"/cover-letter\">자기소개서</Link>\n98\t              </li>\n99\t              <li\n100\t                onClick={() => {\n101\t                  alert(\"ai 모의면접은 2차 배포때 오픈됩니다!\");\n102\t                }}\n103\t                className={`${nowPath === pathName[2] && \"text-accent \"}`}\n104\t              >\n105\t                <button>면접</button>\n106\t                {/* <Link to=\"/interview/select\">면접</Link> */}\n107\t              </li>\n108\t            </ul>\n109\t            <span>\n110\t              {isLoggedIn ? (\n111\t                <Link\n112\t                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n113\t                  to=\"/mypage\"\n114\t                >\n115\t                  {userName}님 정보\n116\t                </Link>\n117\t              ) : (\n118\t                <Link\n119\t                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n120\t                  to=\"/login\"\n121\t                >\n122\t                  로그인\n123\t                </Link>\n124\t              )}\n125\t            </span>\n126\t          </div>\n127\t        )}\n128\t      </header>\n129\t    </>\n130\t  );\n131\t}\n132\t\n133\texport default Header;\n134\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "651f88e5-a520-42c1-a007-085aad359ec4",
+    "timestamp": "2026-12-18T11:35:35.827Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+        "content": "import { useGetToken } from \"@/hooks/tokenHook\";\nimport { useAuthStore } from \"@/store/userStore\";\nimport { useEffect, useState } from \"react\";\nimport { Link, useLocation } from \"react-router\";\n\ninterface HeaderProps {\n  isMinimize?: boolean;\n}\n\nfunction Header({ isMinimize = false }: HeaderProps) {\n  const [scrolled, setScrolled] = useState(false);\n  const { isLoggedIn, userName } = useAuthStore();\n  const [token, setToken] = useState<number | undefined>();\n  const location = useLocation();\n  const nowPath = location.pathname;\n  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n\n  useEffect(() => {\n    const handleScroll = () => {\n      const isScrolled = window.scrollY >= 10;\n      if (isScrolled !== scrolled) {\n        setScrolled(isScrolled);\n      }\n    };\n\n    window.addEventListener(\"scroll\", handleScroll);\n\n    return () => {\n      window.removeEventListener(\"scroll\", handleScroll);\n    };\n  }, [scrolled]);\n\n  console.log(location);\n\n  const tokenData = useGetToken(isLoggedIn && isMinimize);\n\n  useEffect(() => {\n    if (tokenData.data?.token) {\n      setToken(tokenData.data.token);\n    }\n  }, [tokenData.data?.token]);\n\n  return (\n    <>\n      <header\n        className={`${\n          scrolled && \"bg-white\"\n        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n      >\n        <Link to=\"/\">\n          <div className=\"font-bold text-2xl ml-5\">\n            <span>HELLO</span>\n            <span className=\"text-primary\">JOB</span>\n          </div>\n        </Link>\n        {isMinimize ? (\n          isLoggedIn ? (\n            <div>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage/account\"\n              >\n                토큰:{\" \"}\n                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n              </Link>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage\"\n              >\n                {userName}님 정보\n              </Link>\n            </div>\n          ) : (\n            <Link\n              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n              to=\"/login\"\n            >\n              로그인\n            </Link>\n          )\n        ) : (\n          <div className=\"flex\">\n            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n              {/* <li>\n                <Link to=\"/resume\">인적사항</Link>\n              </li> */}\n              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li\n                className={`${\n                  nowPath === pathName[1] ||\n                  (nowPath.includes(\"cover-letter\") && \"text-accent \")\n                }`}\n              >\n                <Link to=\"/cover-letter\">자기소개서</Link>\n              </li>\n              <li\n                onClick={() => {\n                  alert(\"ai 모의면접은 2차 배포때 오픈됩니다!\");\n                }}\n                className={`${nowPath === pathName[2] && \"text-accent \"}`}\n              >\n                <button>면접</button>\n                {/* <Link to=\"/interview/select\">면접</Link> */}\n              </li>\n            </ul>\n            <span>\n              {isLoggedIn ? (\n                <Link\n                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/mypage\"\n                >\n                  {userName}님 정보\n                </Link>\n              ) : (\n                <Link\n                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/login\"\n                >\n                  로그인\n                </Link>\n              )}\n            </span>\n          </div>\n        )}\n      </header>\n    </>\n  );\n}\n\nexport default Header;\n",
+        "numLines": 134,
+        "startLine": 1,
+        "totalLines": 134
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_018LL8QdmivX5yxoosdkNAmd",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.67,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "687a0083-a55a-4b71-88fd-d60700da949f",
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "written_at": "2026-12-18T11:35:35.830Z"
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 50,
+    "estimated_tokens_delta": 50,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "cc45f1c0-1f64-4c31-8fff-3667bd1398e1"
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 189,
+    "estimated_tokens_delta": 139,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "69cdddc9-378e-4982-a32b-dce1da7d33ab"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci9825cU4gXNAggENnwDz",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAQS7QUKEAgkGAI4AUIIdGhpbmtpbmcSDLpSNUjSZKVGaSKfBBoM9GYjc6f46vY9Y7WHIjCjFrK5s6tKu7KPgbMdj7mnPQuYncu8yK8c8VVHZDXgWPYxQUVBmK4izGtX7442fJIqigXlt8PTwl/XrBZBQrVWWplv1Q5iM/FdHhVq3D7VSn+2kg0LGUMdAbIkiQtkYbriXg+tAQykrnMPkg/ANp8P/gmfICnj4m2tDv64m16a6Ayp5v4VZj80c2KVBQzQ2pg0Ww3xUHIz61waOfMVCJV+FrN2qTR1OCB4H9omkotLfAc65MKEk2Km/Fc5aYLGH0Uuqi68C4BDqb6SC5cOJk41MAIVHAXpgr9db+EHjqVZ4cIdNvHLIhcxtSY00EDfvic13bhfJE55Q4y/hPJIJDDFkpdCKm2jQOqsr/P+OZUjLw87+pasUDkfhEoPnRE3TRrTn2naEVJ9/aeODvQg3xVmFceE1nEwbevi2cAO8/GJh5GlpurfDkCBnzm4RkopJKIIH2GplhRsPZVPg8mr7RMX/1H4n8rDZGGTxMefQT9Y5GOSXmv2VA+Ss5YnO6p+Edb30TXyc7PuimAwghuTAIwvwmTdLbYuO66NIttbgKK/v+UvciGkZDUbxguBjMdsd7RVHVpTI5TgG5Xn4j4XIwelUnurheoOyV0rKRU5DCfjOWxJQ1PmEncJmZD8rzIIxLaqLjbWVm6Kh5TQ31gcCtVaoLVR6FK/oxSBEtZrQuwGMtKEBqzQ1RktwUwTeLTnSjsW/VvRNCbE0DSm2yyfCfnRndbCj1Orocsw78g4JpVeLTF0oJsqTSpM13GRVKyAVLq+EfcaK1TDlgfid5UCzuksqERj72aZDtniPRnOhNoXNdRBLyC7P+dlNlaxR7rMyXuEOjxzABWc9pgIB3UO7iwAfBnky0GlIPx/PlAkR7OxAIxRBpUEh0cRM8qoonc1zGg+kiPetqEnM/eWqfv3jmpEM6kX3tznhVEO9YBTTxgB"
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1838,
+        "cache_read_input_tokens": 21617,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1838
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "f0b5b48d-134f-4f6b-822f-d028e568818a",
+    "timestamp": "2026-12-18T11:35:37.336Z",
+    "request_id": "req_011Ci9825ZFB4sPCEsYVSp7T",
+    "thinking_duration_ms": 438,
+    "thinking_display": "updates"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci9825cU4gXNAggENnwDz",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01BWPrFvyxJoTFrgn94z2QEd",
+          "name": "Edit",
+          "input": {
+            "replace_all": false,
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+            "old_string": "              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li\n                className={`${\n                  nowPath === pathName[1] ||\n                  (nowPath.includes(\"cover-letter\") && \"text-accent \")\n                }`}\n              >",
+            "new_string": "              <li className={isActive(pathName[0]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li className={isActive(pathName[1]) ? \"text-accent\" : \"\"}>"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1838,
+        "cache_read_input_tokens": 21617,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1838
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "38db82a1-ab3e-4ed7-a99b-fa27b2c95d9d",
+    "timestamp": "2026-12-18T11:35:38.850Z",
+    "request_id": "req_011Ci9825ZFB4sPCEsYVSp7T",
+    "wire_tool_inputs": {
+      "toolu_01BWPrFvyxJoTFrgn94z2QEd": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+        "old_string": "              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li\n                className={`${\n                  nowPath === pathName[1] ||\n                  (nowPath.includes(\"cover-letter\") && \"text-accent \")\n                }`}\n              >",
+        "new_string": "              <li className={isActive(pathName[0]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li className={isActive(pathName[1]) ? \"text-accent\" : \"\"}>"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01BWPrFvyxJoTFrgn94z2QEd",
+          "type": "tool_result",
+          "content": "The file /home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx has been updated successfully. (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "c0af63fc-396d-4d5f-9e16-2402a7e22429",
+    "timestamp": "2026-12-18T11:35:38.862Z",
+    "tool_use_result": {
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+      "oldString": "              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li\n                className={`${\n                  nowPath === pathName[1] ||\n                  (nowPath.includes(\"cover-letter\") && \"text-accent \")\n                }`}\n              >",
+      "newString": "              <li className={isActive(pathName[0]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li className={isActive(pathName[1]) ? \"text-accent\" : \"\"}>",
+      "originalFile": "import { useGetToken } from \"@/hooks/tokenHook\";\nimport { useAuthStore } from \"@/store/userStore\";\nimport { useEffect, useState } from \"react\";\nimport { Link, useLocation } from \"react-router\";\n\ninterface HeaderProps {\n  isMinimize?: boolean;\n}\n\nfunction Header({ isMinimize = false }: HeaderProps) {\n  const [scrolled, setScrolled] = useState(false);\n  const { isLoggedIn, userName } = useAuthStore();\n  const [token, setToken] = useState<number | undefined>();\n  const location = useLocation();\n  const nowPath = location.pathname;\n  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n\n  useEffect(() => {\n    const handleScroll = () => {\n      const isScrolled = window.scrollY >= 10;\n      if (isScrolled !== scrolled) {\n        setScrolled(isScrolled);\n      }\n    };\n\n    window.addEventListener(\"scroll\", handleScroll);\n\n    return () => {\n      window.removeEventListener(\"scroll\", handleScroll);\n    };\n  }, [scrolled]);\n\n  console.log(location);\n\n  const tokenData = useGetToken(isLoggedIn && isMinimize);\n\n  useEffect(() => {\n    if (tokenData.data?.token) {\n      setToken(tokenData.data.token);\n    }\n  }, [tokenData.data?.token]);\n\n  return (\n    <>\n      <header\n        className={`${\n          scrolled && \"bg-white\"\n        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n      >\n        <Link to=\"/\">\n          <div className=\"font-bold text-2xl ml-5\">\n            <span>HELLO</span>\n            <span className=\"text-primary\">JOB</span>\n          </div>\n        </Link>\n        {isMinimize ? (\n          isLoggedIn ? (\n            <div>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage/account\"\n              >\n                토큰:{\" \"}\n                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n              </Link>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage\"\n              >\n                {userName}님 정보\n              </Link>\n            </div>\n          ) : (\n            <Link\n              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n              to=\"/login\"\n            >\n              로그인\n            </Link>\n          )\n        ) : (\n          <div className=\"flex\">\n            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n              {/* <li>\n                <Link to=\"/resume\">인적사항</Link>\n              </li> */}\n              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li\n                className={`${\n                  nowPath === pathName[1] ||\n                  (nowPath.includes(\"cover-letter\") && \"text-accent \")\n                }`}\n              >\n                <Link to=\"/cover-letter\">자기소개서</Link>\n              </li>\n              <li\n                onClick={() => {\n                  alert(\"ai 모의면접은 2차 배포때 오픈됩니다!\");\n                }}\n                className={`${nowPath === pathName[2] && \"text-accent \"}`}\n              >\n                <button>면접</button>\n                {/* <Link to=\"/interview/select\">면접</Link> */}\n              </li>\n            </ul>\n            <span>\n              {isLoggedIn ? (\n                <Link\n                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/mypage\"\n                >\n                  {userName}님 정보\n                </Link>\n              ) : (\n                <Link\n                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/login\"\n                >\n                  로그인\n                </Link>\n              )}\n            </span>\n          </div>\n        )}\n      </header>\n    </>\n  );\n}\n\nexport default Header;\n",
+      "structuredPatch": [
+        {
+          "oldStart": 84,
+          "oldLines": 16,
+          "newStart": 84,
+          "newLines": 11,
+          "lines": [
+            "               {/* <li>",
+            "                 <Link to=\"/resume\">인적사항</Link>",
+            "               </li> */}",
+            "-              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>",
+            "+              <li className={isActive(pathName[0]) ? \"text-accent\" : \"\"}>",
+            "                 <Link to=\"/corporate-search\">기업/직무분석</Link>",
+            "               </li>",
+            " ",
+            "-              <li",
+            "-                className={`${",
+            "-                  nowPath === pathName[1] ||",
+            "-                  (nowPath.includes(\"cover-letter\") && \"text-accent \")",
+            "-                }`}",
+            "-              >",
+            "+              <li className={isActive(pathName[1]) ? \"text-accent\" : \"\"}>",
+            "                 <Link to=\"/cover-letter\">자기소개서</Link>",
+            "               </li>",
+            "               <li"
+          ]
+        }
+      ],
+      "userModified": false,
+      "replaceAll": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01BWPrFvyxJoTFrgn94z2QEd",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci9825cU4gXNAggENnwDz",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_019bXcvEV7dzsx2XLNzCtv4i",
+          "name": "Edit",
+          "input": {
+            "replace_all": false,
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+            "old_string": "                className={`${nowPath === pathName[2] && \"text-accent \"}`}",
+            "new_string": "                className={isActive(pathName[2]) ? \"text-accent\" : \"\"}"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1838,
+        "cache_read_input_tokens": 21617,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1838
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "b4bb6f0f-e4f1-41e2-b2f9-9ec71c53e2f1",
+    "timestamp": "2026-12-18T11:35:39.583Z",
+    "request_id": "req_011Ci9825ZFB4sPCEsYVSp7T",
+    "wire_tool_inputs": {
+      "toolu_019bXcvEV7dzsx2XLNzCtv4i": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+        "old_string": "                className={`${nowPath === pathName[2] && \"text-accent \"}`}",
+        "new_string": "                className={isActive(pathName[2]) ? \"text-accent\" : \"\"}"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_019bXcvEV7dzsx2XLNzCtv4i",
+          "type": "tool_result",
+          "content": "The file /home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx has been updated successfully. (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "4c21777f-5235-4269-a47e-168dc7245ee1",
+    "timestamp": "2026-12-18T11:35:39.594Z",
+    "tool_use_result": {
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+      "oldString": "                className={`${nowPath === pathName[2] && \"text-accent \"}`}",
+      "newString": "                className={isActive(pathName[2]) ? \"text-accent\" : \"\"}",
+      "originalFile": "import { useGetToken } from \"@/hooks/tokenHook\";\nimport { useAuthStore } from \"@/store/userStore\";\nimport { useEffect, useState } from \"react\";\nimport { Link, useLocation } from \"react-router\";\n\ninterface HeaderProps {\n  isMinimize?: boolean;\n}\n\nfunction Header({ isMinimize = false }: HeaderProps) {\n  const [scrolled, setScrolled] = useState(false);\n  const { isLoggedIn, userName } = useAuthStore();\n  const [token, setToken] = useState<number | undefined>();\n  const location = useLocation();\n  const nowPath = location.pathname;\n  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n\n  useEffect(() => {\n    const handleScroll = () => {\n      const isScrolled = window.scrollY >= 10;\n      if (isScrolled !== scrolled) {\n        setScrolled(isScrolled);\n      }\n    };\n\n    window.addEventListener(\"scroll\", handleScroll);\n\n    return () => {\n      window.removeEventListener(\"scroll\", handleScroll);\n    };\n  }, [scrolled]);\n\n  console.log(location);\n\n  const tokenData = useGetToken(isLoggedIn && isMinimize);\n\n  useEffect(() => {\n    if (tokenData.data?.token) {\n      setToken(tokenData.data.token);\n    }\n  }, [tokenData.data?.token]);\n\n  return (\n    <>\n      <header\n        className={`${\n          scrolled && \"bg-white\"\n        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n      >\n        <Link to=\"/\">\n          <div className=\"font-bold text-2xl ml-5\">\n            <span>HELLO</span>\n            <span className=\"text-primary\">JOB</span>\n          </div>\n        </Link>\n        {isMinimize ? (\n          isLoggedIn ? (\n            <div>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage/account\"\n              >\n                토큰:{\" \"}\n                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n              </Link>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage\"\n              >\n                {userName}님 정보\n              </Link>\n            </div>\n          ) : (\n            <Link\n              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n              to=\"/login\"\n            >\n              로그인\n            </Link>\n          )\n        ) : (\n          <div className=\"flex\">\n            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n              {/* <li>\n                <Link to=\"/resume\">인적사항</Link>\n              </li> */}\n              <li className={isActive(pathName[0]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li className={isActive(pathName[1]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/cover-letter\">자기소개서</Link>\n              </li>\n              <li\n                onClick={() => {\n                  alert(\"ai 모의면접은 2차 배포때 오픈됩니다!\");\n                }}\n                className={`${nowPath === pathName[2] && \"text-accent \"}`}\n              >\n                <button>면접</button>\n                {/* <Link to=\"/interview/select\">면접</Link> */}\n              </li>\n            </ul>\n            <span>\n              {isLoggedIn ? (\n                <Link\n                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/mypage\"\n                >\n                  {userName}님 정보\n                </Link>\n              ) : (\n                <Link\n                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/login\"\n                >\n                  로그인\n                </Link>\n              )}\n            </span>\n          </div>\n        )}\n      </header>\n    </>\n  );\n}\n\nexport default Header;\n",
+      "structuredPatch": [
+        {
+          "oldStart": 95,
+          "oldLines": 7,
+          "newStart": 95,
+          "newLines": 7,
+          "lines": [
+            "                 onClick={() => {",
+            "                   alert(\"ai 모의면접은 2차 배포때 오픈됩니다!\");",
+            "                 }}",
+            "-                className={`${nowPath === pathName[2] && \"text-accent \"}`}",
+            "+                className={isActive(pathName[2]) ? \"text-accent\" : \"\"}",
+            "               >",
+            "                 <button>면접</button>",
+            "                 {/* <Link to=\"/interview/select\">면접</Link> */}"
+          ]
+        }
+      ],
+      "userModified": false,
+      "replaceAll": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_019bXcvEV7dzsx2XLNzCtv4i",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci9825cU4gXNAggENnwDz",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01DKPbR6mJT7MwMeZaVbpmN9",
+          "name": "Edit",
+          "input": {
+            "replace_all": false,
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+            "old_string": "\"/interview\"];\n",
+            "new_string": "\"/interview\"];\n  const isActive = (path: string) =>\n    nowPath === path || nowPath.startsWith(path + \"/\");\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1838,
+        "cache_read_input_tokens": 21617,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1838
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "7e08597d-66bb-47bd-a6a4-1e156ee70146",
+    "timestamp": "2026-12-18T11:35:40.384Z",
+    "request_id": "req_011Ci9825ZFB4sPCEsYVSp7T",
+    "wire_tool_inputs": {
+      "toolu_01DKPbR6mJT7MwMeZaVbpmN9": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+        "old_string": "\"/interview\"];\n",
+        "new_string": "\"/interview\"];\n  const isActive = (path: string) =>\n    nowPath === path || nowPath.startsWith(path + \"/\");\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01DKPbR6mJT7MwMeZaVbpmN9",
+          "type": "tool_result",
+          "content": "The file /home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx has been updated successfully. (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "0211efc7-213b-4a90-805a-bddc0f1b128c",
+    "timestamp": "2026-12-18T11:35:40.394Z",
+    "tool_use_result": {
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+      "oldString": "\"/interview\"];\n",
+      "newString": "\"/interview\"];\n  const isActive = (path: string) =>\n    nowPath === path || nowPath.startsWith(path + \"/\");\n",
+      "originalFile": "import { useGetToken } from \"@/hooks/tokenHook\";\nimport { useAuthStore } from \"@/store/userStore\";\nimport { useEffect, useState } from \"react\";\nimport { Link, useLocation } from \"react-router\";\n\ninterface HeaderProps {\n  isMinimize?: boolean;\n}\n\nfunction Header({ isMinimize = false }: HeaderProps) {\n  const [scrolled, setScrolled] = useState(false);\n  const { isLoggedIn, userName } = useAuthStore();\n  const [token, setToken] = useState<number | undefined>();\n  const location = useLocation();\n  const nowPath = location.pathname;\n  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n\n  useEffect(() => {\n    const handleScroll = () => {\n      const isScrolled = window.scrollY >= 10;\n      if (isScrolled !== scrolled) {\n        setScrolled(isScrolled);\n      }\n    };\n\n    window.addEventListener(\"scroll\", handleScroll);\n\n    return () => {\n      window.removeEventListener(\"scroll\", handleScroll);\n    };\n  }, [scrolled]);\n\n  console.log(location);\n\n  const tokenData = useGetToken(isLoggedIn && isMinimize);\n\n  useEffect(() => {\n    if (tokenData.data?.token) {\n      setToken(tokenData.data.token);\n    }\n  }, [tokenData.data?.token]);\n\n  return (\n    <>\n      <header\n        className={`${\n          scrolled && \"bg-white\"\n        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n      >\n        <Link to=\"/\">\n          <div className=\"font-bold text-2xl ml-5\">\n            <span>HELLO</span>\n            <span className=\"text-primary\">JOB</span>\n          </div>\n        </Link>\n        {isMinimize ? (\n          isLoggedIn ? (\n            <div>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage/account\"\n              >\n                토큰:{\" \"}\n                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n              </Link>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage\"\n              >\n                {userName}님 정보\n              </Link>\n            </div>\n          ) : (\n            <Link\n              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n              to=\"/login\"\n            >\n              로그인\n            </Link>\n          )\n        ) : (\n          <div className=\"flex\">\n            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n              {/* <li>\n                <Link to=\"/resume\">인적사항</Link>\n              </li> */}\n              <li className={isActive(pathName[0]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li className={isActive(pathName[1]) ? \"text-accent\" : \"\"}>\n                <Link to=\"/cover-letter\">자기소개서</Link>\n              </li>\n              <li\n                onClick={() => {\n                  alert(\"ai 모의면접은 2차 배포때 오픈됩니다!\");\n                }}\n                className={isActive(pathName[2]) ? \"text-accent\" : \"\"}\n              >\n                <button>면접</button>\n                {/* <Link to=\"/interview/select\">면접</Link> */}\n              </li>\n            </ul>\n            <span>\n              {isLoggedIn ? (\n                <Link\n                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/mypage\"\n                >\n                  {userName}님 정보\n                </Link>\n              ) : (\n                <Link\n                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/login\"\n                >\n                  로그인\n                </Link>\n              )}\n            </span>\n          </div>\n        )}\n      </header>\n    </>\n  );\n}\n\nexport default Header;\n",
+      "structuredPatch": [
+        {
+          "oldStart": 14,
+          "oldLines": 6,
+          "newStart": 14,
+          "newLines": 8,
+          "lines": [
+            "   const location = useLocation();",
+            "   const nowPath = location.pathname;",
+            "   const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];",
+            "+  const isActive = (path: string) =>",
+            "+    nowPath === path || nowPath.startsWith(path + \"/\");",
+            " ",
+            "   useEffect(() => {",
+            "     const handleScroll = () => {"
+          ]
+        }
+      ],
+      "userModified": false,
+      "replaceAll": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01DKPbR6mJT7MwMeZaVbpmN9",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci9825cU4gXNAggENnwDz",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01X2ipYerXAExff5pupvB4cy",
+          "name": "Write",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/solve.md",
+            "content": "## 원인\n`frontend/src/components/Common/Header.tsx`에서 메뉴 강조 판정이 메뉴마다 달랐습니다. 기업·직무 분석과 면접은 경로가 정확히 같을 때만 강조해서 하위 페이지에서는 강조되지 않았습니다. 자기소개서는 `a || (b && \"text-accent\")` 식이라 경로가 정확히 `/cover-letter`이면 클래스가 `\"true\"`가 되어 강조되지 않았고, 그 밖의 경로에서는 `\"false\"`가 클래스로 들어갔습니다.\n\n## 수정\n`Header.tsx`에 `isActive(path)` 헬퍼를 추가했습니다. 경로가 `path`와 같거나 `path/`로 시작하면 true입니다. 세 메뉴 `li`의 className을 모두 `isActive(...) ? \"text-accent\" : \"\"`로 바꿨습니다.\n\n## 승인 기준\n- 각 메뉴 페이지와 하위 페이지(`/cover-letter/...` 등)에서 해당 메뉴만 강조됩니다. 접두 비교를 `path/` 기준으로 해서 다른 메뉴가 같이 강조되지 않습니다.\n- 해당하지 않는 메뉴는 빈 클래스가 되어 기본 색(`text-text-disabled`)을 유지합니다.\n- 빌드와 실행은 하지 않았습니다.\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1838,
+        "cache_read_input_tokens": 21617,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1838
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "194f9f80-1319-4031-94b8-92ea3e04aa33",
+    "timestamp": "2026-12-18T11:35:43.850Z",
+    "request_id": "req_011Ci9825ZFB4sPCEsYVSp7T",
+    "wire_tool_inputs": {
+      "toolu_01X2ipYerXAExff5pupvB4cy": {
+        "file_path": "/home/runner/work/_temp/cbm/solve.md",
+        "content": "## 원인\n`frontend/src/components/Common/Header.tsx`에서 메뉴 강조 판정이 메뉴마다 달랐습니다. 기업·직무 분석과 면접은 경로가 정확히 같을 때만 강조해서 하위 페이지에서는 강조되지 않았습니다. 자기소개서는 `a || (b && \"text-accent\")` 식이라 경로가 정확히 `/cover-letter`이면 클래스가 `\"true\"`가 되어 강조되지 않았고, 그 밖의 경로에서는 `\"false\"`가 클래스로 들어갔습니다.\n\n## 수정\n`Header.tsx`에 `isActive(path)` 헬퍼를 추가했습니다. 경로가 `path`와 같거나 `path/`로 시작하면 true입니다. 세 메뉴 `li`의 className을 모두 `isActive(...) ? \"text-accent\" : \"\"`로 바꿨습니다.\n\n## 승인 기준\n- 각 메뉴 페이지와 하위 페이지(`/cover-letter/...` 등)에서 해당 메뉴만 강조됩니다. 접두 비교를 `path/` 기준으로 해서 다른 메뉴가 같이 강조되지 않습니다.\n- 해당하지 않는 메뉴는 빈 클래스가 되어 기본 색(`text-text-disabled`)을 유지합니다.\n- 빌드와 실행은 하지 않았습니다.\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01X2ipYerXAExff5pupvB4cy",
+          "type": "tool_result",
+          "content": "File created successfully at: /home/runner/work/_temp/cbm/solve.md (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "c2b59d89-b738-49f1-a1ab-579e1881ff9a",
+    "timestamp": "2026-12-18T11:35:43.860Z",
+    "tool_use_result": {
+      "type": "create",
+      "filePath": "/home/runner/work/_temp/cbm/solve.md",
+      "content": "## 원인\n`frontend/src/components/Common/Header.tsx`에서 메뉴 강조 판정이 메뉴마다 달랐습니다. 기업·직무 분석과 면접은 경로가 정확히 같을 때만 강조해서 하위 페이지에서는 강조되지 않았습니다. 자기소개서는 `a || (b && \"text-accent\")` 식이라 경로가 정확히 `/cover-letter`이면 클래스가 `\"true\"`가 되어 강조되지 않았고, 그 밖의 경로에서는 `\"false\"`가 클래스로 들어갔습니다.\n\n## 수정\n`Header.tsx`에 `isActive(path)` 헬퍼를 추가했습니다. 경로가 `path`와 같거나 `path/`로 시작하면 true입니다. 세 메뉴 `li`의 className을 모두 `isActive(...) ? \"text-accent\" : \"\"`로 바꿨습니다.\n\n## 승인 기준\n- 각 메뉴 페이지와 하위 페이지(`/cover-letter/...` 등)에서 해당 메뉴만 강조됩니다. 접두 비교를 `path/` 기준으로 해서 다른 메뉴가 같이 강조되지 않습니다.\n- 해당하지 않는 메뉴는 빈 클래스가 되어 기본 색(`text-text-disabled`)을 유지합니다.\n- 빌드와 실행은 하지 않았습니다.\n",
+      "structuredPatch": [],
+      "originalFile": null,
+      "userModified": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01X2ipYerXAExff5pupvB4cy",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci982g5eDD3H43xbdZbvM",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "헤더 메뉴 강조를 고쳤습니다. 빌드와 실행은 하지 않았고, 화면에서 확인한 것도 아닙니다.\n\n**원인:** `frontend/src/components/Common/Header.tsx`에서 메뉴마다 강조 판정 방식이 달랐습니다.\n- 기업·직무 분석과 면접은 경로가 정확히 같을 때만 강조해서, 하위 페이지에서는 강조되지 않았습니다.\n- 자기소개서는 `a || (b && \"text-accent\")` 식이라, 경로가 정확히 `/cover-letter`이면 클래스가 `\"true\"`가 되어 강조되지 않았습니다. 다른 경로에서는 `\"false\"`가 클래스로 들어갔습니다.\n\n**수정:** `isActive(path)` 헬퍼를 추가했습니다. 경로가 `path`와 같거나 `path/`로 시작하면 true입니다. 세 메뉴의 className은 모두 `isActive(...) ? \"text-accent\" : \"\"`로 바꿨습니다.\n\n**승인 기준**\n- **해당 메뉴만 강조:** 각 메뉴 페이지와 하위 페이지에서 그 메뉴만 강조됩니다. 접두 비교를 `path/` 기준으로 해서 다른 메뉴가 같이 강조되지 않습니다.\n- **나머지는 기본 색:** 강조되지 않는 메뉴는 빈 클래스가 되어 기본 색(`text-text-disabled`)을 유지합니다.\n\n원인과 수정 내용은 `/home/runner/work/_temp/cbm/solve.md`에 적어 두었습니다. 커밋과 push는 하지 않았습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1695,
+        "cache_read_input_tokens": 23455,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1695
+        },
+        "output_tokens": 606,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "uuid": "1b83b13d-e15d-453e-a909-7a8f69b9e487",
+    "timestamp": "2026-12-18T11:35:47.783Z",
+    "request_id": "req_011Ci982ftjFwY1vaFgYCabn"
+  },
+  {
+    "duration_api_ms": 16240,
+    "stop_reason": "end_turn",
+    "session_id": "19eb6d8c-2a8c-4b53-8a08-348385a01edd",
+    "total_cost_usd": 0.0720383,
+    "usage": {
+      "input_tokens": 10,
+      "cache_creation_input_tokens": 9772,
+      "cache_read_input_tokens": 102738,
+      "output_tokens": 2250,
+      "output_tokens_details": {
+        "thinking_tokens": 60
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 9772,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 606,
+          "cache_read_input_tokens": 23455,
+          "cache_creation_input_tokens": 1695,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 1695
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 24,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0001565,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-sonnet-5-5": {
+        "inputTokens": 10,
+        "outputTokens": 2250,
+        "cacheReadInputTokens": 102738,
+        "cacheCreationInputTokens": 9772,
+        "webSearchRequests": 0,
+        "costUSD": 0.0718818,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 60,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 9772,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 8,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "헤더 메뉴 강조를 고쳤습니다. 빌드와 실행은 하지 않았고, 화면에서 확인한 것도 아닙니다.\n\n**원인:** `frontend/src/components/Common/Header.tsx`에서 메뉴마다 강조 판정 방식이 달랐습니다.\n- 기업·직무 분석과 면접은 경로가 정확히 같을 때만 강조해서, 하위 페이지에서는 강조되지 않았습니다.\n- 자기소개서는 `a || (b && \"text-accent\")` 식이라, 경로가 정확히 `/cover-letter`이면 클래스가 `\"true\"`가 되어 강조되지 않았습니다. 다른 경로에서는 `\"false\"`가 클래스로 들어갔습니다.\n\n**수정:** `isActive(path)` 헬퍼를 추가했습니다. 경로가 `path`와 같거나 `path/`로 시작하면 true입니다. 세 메뉴의 className은 모두 `isActive(...) ? \"text-accent\" : \"\"`로 바꿨습니다.\n\n**승인 기준**\n- **해당 메뉴만 강조:** 각 메뉴 페이지와 하위 페이지에서 그 메뉴만 강조됩니다. 접두 비교를 `path/` 기준으로 해서 다른 메뉴가 같이 강조되지 않습니다.\n- **나머지는 기본 색:** 강조되지 않는 메뉴는 빈 클래스가 되어 기본 색(`text-text-disabled`)을 유지합니다.\n\n원인과 수정 내용은 `/home/runner/work/_temp/cbm/solve.md`에 적어 두었습니다. 커밋과 push는 하지 않았습니다.",
+    "ttft_ms": 1647,
+    "type": "result",
+    "duration_ms": 16157,
+    "uuid": "d6882299-5758-4664-bcf8-826ab40bc253",
+    "ttft_stream_ms": 1416,
+    "time_to_request_ms": 367,
+    "first_content_frame_ms": 1416,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "model_usage_since_last_result": {
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 24,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0001565,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-sonnet-5-5": {
+        "inputTokens": 10,
+        "outputTokens": 2250,
+        "cacheReadInputTokens": 102738,
+        "cacheCreationInputTokens": 9772,
+        "webSearchRequests": 0,
+        "costUSD": 0.0718818,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 60,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 9772,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "written_at": "2026-12-18T11:35:47.792Z"
+  }
+]
