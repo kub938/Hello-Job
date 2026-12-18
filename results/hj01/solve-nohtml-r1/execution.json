@@ -1,0 +1,1067 @@
+[
+  {
+    "type": "system",
+    "subtype": "init",
+    "cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "tools": [
+      "Task",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DesignSync",
+      "Edit",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "PushNotification",
+      "Read",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SendMessage",
+      "Skill",
+      "TaskStop",
+      "ToolSearch",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Write"
+    ],
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "permissionMode": "auto",
+    "slash_commands": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring",
+      "advisor",
+      "agents",
+      "auto-mode-setup",
+      "autocompact",
+      "clear",
+      "color",
+      "compact",
+      "config",
+      "output-style",
+      "context",
+      "effort",
+      "fast",
+      "focus",
+      "heapdump",
+      "init",
+      "mcp",
+      "import",
+      "model",
+      "__remote-workflow",
+      "workflow-launch-exec",
+      "reload-plugins",
+      "reload-skills",
+      "rename",
+      "ultrareview",
+      "security-review",
+      "usage",
+      "insights",
+      "recap",
+      "skill-doctor",
+      "goal",
+      "design-consent",
+      "design-revoke",
+      "list-agents",
+      "team-onboarding"
+    ],
+    "terminal_slash_commands": [
+      "doctor",
+      "color",
+      "focus",
+      "reload-plugins"
+    ],
+    "apiKeySource": "none",
+    "claude_code_version": "2.1.345",
+    "output_style": "default",
+    "agents": [
+      "claude",
+      "claude-code-guide",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "skills": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-telemetry",
+        "path": "builtin",
+        "source": "cc-plugin-telemetry@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "capabilities": [
+      "interrupt_receipt_v1",
+      "interrupt_cancel_queued_v1",
+      "interrupt_send_now_v1",
+      "interrupt_requeue_taken_v1",
+      "msg_lifecycle_v1",
+      "request_marker_lists_v1",
+      "ask_user_question_unanswered_v1",
+      "lifecycle_wakeup_source_v1",
+      "sdk_mcp_tools_list_changed",
+      "sdk_mcp_manifests",
+      "mcp_read_resource_v1",
+      "mcp_tool_ui_meta_v1",
+      "ui_surface_v1",
+      "mcp_call_result_not_for_model_v1",
+      "mcp_call_soft_error_result_v1",
+      "mcp_call_check_permissions_v1",
+      "voice_call_talk_line_v1",
+      "withdrawn_files_note_v2",
+      "withdrawn_tools_v1",
+      "file_attachments_keep_existing_v1",
+      "ui_pane_widget_v1",
+      "reload_plugins_refuse_if_busy_v1",
+      "get_usage_detached_v1",
+      "rewind_replaces_restart_v1",
+      "draft_activity_no_model_request_v1",
+      "lifecycle_idle_v1",
+      "comment_images_v1"
+    ],
+    "analytics_disabled": false,
+    "product_feedback_disabled": false,
+    "served_by_anthropic": true,
+    "uuid": "281f7853-0db7-48f5-a964-904e5a8b539f",
+    "sandbox_enabled": false,
+    "memory_paths": {
+      "auto": "/home/runner/.claude/projects/-home-runner-work-Hello-Job-Hello-Job/memory/"
+    },
+    "original_cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "additional_directories": [
+      "/home/runner/work/_temp"
+    ],
+    "messaging_socket_path": "/run/user/1001/cc-socks/2718.sock",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "per_turn_effort_active": true,
+    "ultrathink_available": false,
+    "ultrathink_typed_raises": false,
+    "view_mode": "default",
+    "written_at": "2026-12-18T11:35:29.351Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981dGhTTe557z2nWoyk",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01KC2CPtqhgaawrb4uvboHGT",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/issue.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5449,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5449
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "13914a3f-7366-4972-8ab8-9402a3b9a9de",
+    "timestamp": "2026-12-18T11:35:31.233Z",
+    "request_id": "req_011Ci981dCUprJCRnYdNL8L5",
+    "wire_tool_inputs": {
+      "toolu_01KC2CPtqhgaawrb4uvboHGT": {
+        "file_path": "/home/runner/work/_temp/cbm/issue.md"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01KC2CPtqhgaawrb4uvboHGT",
+          "type": "tool_result",
+          "content": "1\t제목: 면접 화면에 들어가면 페이지가 맨 위가 아니라 중간부터 보여요\n2\t\n3\t## 문제\n4\t다른 페이지에서 스크롤을 내린 상태로 면접 화면에 들어가면, 면접 화면이 이전 페이지의 스크롤 위치에서 시작해요. 매번 위로 다시 올려야 해요.\n5\t\n6\t## 원하는 동작\n7\t면접 화면에 들어오면 항상 맨 위부터 보여요.\n8\t\n9\t## 승인 기준\n10\t- [ ] 다른 페이지에서 아래로 스크롤한 뒤 면접 화면으로 이동하면 화면 맨 위가 보인다\n11\t- [ ] 면접 화면 안의 기존 동작(영상, 질문 진행)은 그대로다\n12\t\n13\t## 고려한 해결 방안 및 대안\n14\t원인 파악 전이라 정하지 않았어요. 면접 화면에서만 처리할지, 페이지 이동 전체에서 공통으로 처리할지 분석 결과를 보고 정할게요.\n15\t\n16\t## 추가 컨텍스트\n17\t모의 면접 흐름은 질문 선택 → 준비 → 면접 진행 화면 순서예요.\n18\t\n19\t> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj01` 브랜치\n20\t\n21\t\n22\t---\n23\t_Generated by [Claude Code](https://claude.ai/code)_\n24\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "5404f46a-2982-4bd0-be69-88881fc381aa",
+    "timestamp": "2026-12-18T11:35:31.246Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/_temp/cbm/issue.md",
+        "content": "제목: 면접 화면에 들어가면 페이지가 맨 위가 아니라 중간부터 보여요\n\n## 문제\n다른 페이지에서 스크롤을 내린 상태로 면접 화면에 들어가면, 면접 화면이 이전 페이지의 스크롤 위치에서 시작해요. 매번 위로 다시 올려야 해요.\n\n## 원하는 동작\n면접 화면에 들어오면 항상 맨 위부터 보여요.\n\n## 승인 기준\n- [ ] 다른 페이지에서 아래로 스크롤한 뒤 면접 화면으로 이동하면 화면 맨 위가 보인다\n- [ ] 면접 화면 안의 기존 동작(영상, 질문 진행)은 그대로다\n\n## 고려한 해결 방안 및 대안\n원인 파악 전이라 정하지 않았어요. 면접 화면에서만 처리할지, 페이지 이동 전체에서 공통으로 처리할지 분석 결과를 보고 정할게요.\n\n## 추가 컨텍스트\n모의 면접 흐름은 질문 선택 → 준비 → 면접 진행 화면 순서예요.\n\n> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj01` 브랜치\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+        "numLines": 24,
+        "startLine": 1,
+        "totalLines": 24
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01KC2CPtqhgaawrb4uvboHGT",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.66,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "f62bca12-d49c-424e-a143-3a8376f5a378",
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "written_at": "2026-12-18T11:35:31.248Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981jy2JsWeaJVQ4mNzP",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Dgpj8NtQ7HYbTm7VKa1DGQ",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job; git ls-files | grep -v -E 'assets|\\.(png|svg|jpg)$' | head -100; grep -rn \"scrollTo\\|ScrollToTop\" src | head"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 602,
+        "cache_read_input_tokens": 20827,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 602
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "17bc92d0-0bce-4c0e-9ea0-496d4838a0d2",
+    "timestamp": "2026-12-18T11:35:32.555Z",
+    "request_id": "req_011Ci981juJfUkUPoF682Z6B",
+    "wire_tool_inputs": {
+      "toolu_01Dgpj8NtQ7HYbTm7VKa1DGQ": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job; git ls-files | grep -v -E 'assets|\\.(png|svg|jpg)$' | head -100; grep -rn \"scrollTo\\|ScrollToTop\" src | head"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Dgpj8NtQ7HYbTm7VKa1DGQ",
+          "type": "tool_result",
+          "content": "README.md\nai/.env.sample\nai/.gitignore\nai/README.md\nai/app/__init__.py\nai/app/api/__init__.py\nai/app/core/__init__.py\nai/app/schemas/__init__.py\nai/app/services/__init__.py\nai/main.py\nai/requirements.txt\nbackend/.gitattributes\nbackend/.gitignore\nbackend/HELP.md\nbackend/build.gradle\nbackend/gradle/wrapper/gradle-wrapper.jar\nbackend/gradle/wrapper/gradle-wrapper.properties\nbackend/gradlew\nbackend/gradlew.bat\nbackend/settings.gradle\nbackend/src/main/java/com/ssafy/hellojob/HelloJobApplication.java\nbackend/src/main/resources/application-db.yml\nbackend/src/main/resources/application.yml\nbackend/src/test/java/com/ssafy/hellojob/HelloJobApplicationTests.java\nfrontend/.env.sample\nfrontend/.gitignore\nfrontend/README.md\nfrontend/components.json\nfrontend/docs/design-system.md\nfrontend/eslint.config.js\nfrontend/index.html\nfrontend/package-lock.json\nfrontend/package.json\nfrontend/public/fonts/LINESeedSansKR-Regular.woff2\nfrontend/public/fonts/NEXONLv1GothicLight.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-Bold.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-ExtraBold.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-Medium.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-Regular.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-SemiBold.subset.woff2\nfrontend/public/robots.txt\nfrontend/src/App.tsx\nfrontend/src/api/api.ts\nfrontend/src/api/companyApi.ts\nfrontend/src/api/corporateReport.ts\nfrontend/src/api/coverLetterApi.ts\nfrontend/src/api/experienceApi.ts\nfrontend/src/api/instance.ts\nfrontend/src/api/interviewApi.ts\nfrontend/src/api/jobRoleAnalysisApi.ts\nfrontend/src/api/mypageApi.ts\nfrontend/src/api/projectApi.ts\nfrontend/src/api/scheduleApi.ts\nfrontend/src/api/userAuth.ts\nfrontend/src/components/Avatar.tsx\nfrontend/src/components/Button.tsx\nfrontend/src/components/Common/DetailModal.tsx\nfrontend/src/components/Common/FormInput.tsx\nfrontend/src/components/Common/Header.tsx\nfrontend/src/components/Common/Select.tsx\nfrontend/src/components/CompanyCard.tsx\nfrontend/src/components/Error/ErrorPage.tsx\nfrontend/src/components/Error/RenderErrorHandler.tsx\nfrontend/src/components/Error/RouterErrorHandler.tsx\nfrontend/src/components/GradientCard.tsx\nfrontend/src/components/Loading/Loading.tsx\nfrontend/src/components/Modal.tsx\nfrontend/src/components/WaveAnimation.tsx\nfrontend/src/components/layouts/BlankLayout.tsx\nfrontend/src/components/layouts/DefaultLayout.tsx\nfrontend/src/components/layouts/MainLayout.tsx\nfrontend/src/components/layouts/StandardLayout.tsx\nfrontend/src/components/ui/input.tsx\nfrontend/src/components/ui/sonner.tsx\nfrontend/src/hooks/companyAnalysis.ts\nfrontend/src/hooks/companyHooks.ts\nfrontend/src/hooks/coverLetterHooks.ts\nfrontend/src/hooks/experienceHooks.ts\nfrontend/src/hooks/interviewHooks.ts\nfrontend/src/hooks/interviewResultHook.ts\nfrontend/src/hooks/jobRoleAnalysisHook.ts\nfrontend/src/hooks/mypageHooks.ts\nfrontend/src/hooks/projectHooks.ts\nfrontend/src/hooks/researchParseHook.ts\nfrontend/src/hooks/scheduleHooks.ts\nfrontend/src/hooks/sse.ts\nfrontend/src/hooks/stepValidationHook.ts\nfrontend/src/hooks/timeParser.ts\nfrontend/src/hooks/tokenHook.ts\nfrontend/src/index.css\nfrontend/src/lib/utils.ts\nfrontend/src/main.tsx\nfrontend/src/pages/CorporateResearch/CorporateResearch.tsx\nfrontend/src/pages/CorporateResearch/components/AnalysisSummary.tsx\nfrontend/src/pages/CorporateResearch/components/CorporateReportCard.tsx\nfrontend/src/pages/CorporateResearch/components/CreateCorporate.tsx\nfrontend/src/pages/CorporateResearch/components/NewsInformation.tsx\nfrontend/src/pages/CorporateResearch/components/PublicInformation.tsx\nfrontend/src/pages/CorporateResearch/components/ReadCorporate.tsx\nfrontend/src/pages/CorporateResearch/components/SWOTAnalysis.tsx\ngrep: src: No such file or directory",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "028a990c-8516-422a-b1bb-a11afdce5f4f",
+    "timestamp": "2026-12-18T11:35:32.989Z",
+    "tool_use_result": {
+      "stdout": "README.md\nai/.env.sample\nai/.gitignore\nai/README.md\nai/app/__init__.py\nai/app/api/__init__.py\nai/app/core/__init__.py\nai/app/schemas/__init__.py\nai/app/services/__init__.py\nai/main.py\nai/requirements.txt\nbackend/.gitattributes\nbackend/.gitignore\nbackend/HELP.md\nbackend/build.gradle\nbackend/gradle/wrapper/gradle-wrapper.jar\nbackend/gradle/wrapper/gradle-wrapper.properties\nbackend/gradlew\nbackend/gradlew.bat\nbackend/settings.gradle\nbackend/src/main/java/com/ssafy/hellojob/HelloJobApplication.java\nbackend/src/main/resources/application-db.yml\nbackend/src/main/resources/application.yml\nbackend/src/test/java/com/ssafy/hellojob/HelloJobApplicationTests.java\nfrontend/.env.sample\nfrontend/.gitignore\nfrontend/README.md\nfrontend/components.json\nfrontend/docs/design-system.md\nfrontend/eslint.config.js\nfrontend/index.html\nfrontend/package-lock.json\nfrontend/package.json\nfrontend/public/fonts/LINESeedSansKR-Regular.woff2\nfrontend/public/fonts/NEXONLv1GothicLight.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-Bold.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-ExtraBold.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-Medium.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-Regular.subset.woff2\nfrontend/public/fonts/woff2-subset/Pretendard-SemiBold.subset.woff2\nfrontend/public/robots.txt\nfrontend/src/App.tsx\nfrontend/src/api/api.ts\nfrontend/src/api/companyApi.ts\nfrontend/src/api/corporateReport.ts\nfrontend/src/api/coverLetterApi.ts\nfrontend/src/api/experienceApi.ts\nfrontend/src/api/instance.ts\nfrontend/src/api/interviewApi.ts\nfrontend/src/api/jobRoleAnalysisApi.ts\nfrontend/src/api/mypageApi.ts\nfrontend/src/api/projectApi.ts\nfrontend/src/api/scheduleApi.ts\nfrontend/src/api/userAuth.ts\nfrontend/src/components/Avatar.tsx\nfrontend/src/components/Button.tsx\nfrontend/src/components/Common/DetailModal.tsx\nfrontend/src/components/Common/FormInput.tsx\nfrontend/src/components/Common/Header.tsx\nfrontend/src/components/Common/Select.tsx\nfrontend/src/components/CompanyCard.tsx\nfrontend/src/components/Error/ErrorPage.tsx\nfrontend/src/components/Error/RenderErrorHandler.tsx\nfrontend/src/components/Error/RouterErrorHandler.tsx\nfrontend/src/components/GradientCard.tsx\nfrontend/src/components/Loading/Loading.tsx\nfrontend/src/components/Modal.tsx\nfrontend/src/components/WaveAnimation.tsx\nfrontend/src/components/layouts/BlankLayout.tsx\nfrontend/src/components/layouts/DefaultLayout.tsx\nfrontend/src/components/layouts/MainLayout.tsx\nfrontend/src/components/layouts/StandardLayout.tsx\nfrontend/src/components/ui/input.tsx\nfrontend/src/components/ui/sonner.tsx\nfrontend/src/hooks/companyAnalysis.ts\nfrontend/src/hooks/companyHooks.ts\nfrontend/src/hooks/coverLetterHooks.ts\nfrontend/src/hooks/experienceHooks.ts\nfrontend/src/hooks/interviewHooks.ts\nfrontend/src/hooks/interviewResultHook.ts\nfrontend/src/hooks/jobRoleAnalysisHook.ts\nfrontend/src/hooks/mypageHooks.ts\nfrontend/src/hooks/projectHooks.ts\nfrontend/src/hooks/researchParseHook.ts\nfrontend/src/hooks/scheduleHooks.ts\nfrontend/src/hooks/sse.ts\nfrontend/src/hooks/stepValidationHook.ts\nfrontend/src/hooks/timeParser.ts\nfrontend/src/hooks/tokenHook.ts\nfrontend/src/index.css\nfrontend/src/lib/utils.ts\nfrontend/src/main.tsx\nfrontend/src/pages/CorporateResearch/CorporateResearch.tsx\nfrontend/src/pages/CorporateResearch/components/AnalysisSummary.tsx\nfrontend/src/pages/CorporateResearch/components/CorporateReportCard.tsx\nfrontend/src/pages/CorporateResearch/components/CreateCorporate.tsx\nfrontend/src/pages/CorporateResearch/components/NewsInformation.tsx\nfrontend/src/pages/CorporateResearch/components/PublicInformation.tsx\nfrontend/src/pages/CorporateResearch/components/ReadCorporate.tsx\nfrontend/src/pages/CorporateResearch/components/SWOTAnalysis.tsx\ngrep: src: No such file or directory",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Dgpj8NtQ7HYbTm7VKa1DGQ",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981sP1oezuXkx5QtE8i",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01TeCWYMXwVxuaXJtLcZbeNT",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src; grep -rn \"scrollTo\\|ScrollToTop\" . | head; ls pages/Interview* ; cat components/layouts/*.tsx; grep -n -i \"interview\" App.tsx main.tsx"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 2006,
+        "cache_read_input_tokens": 21429,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 2006
+        },
+        "output_tokens": 20,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "bed7993b-9c23-4095-92ac-3f5419e4d653",
+    "timestamp": "2026-12-18T11:35:34.403Z",
+    "request_id": "req_011Ci981sJ4KNgAU7Y5PDhQc",
+    "wire_tool_inputs": {
+      "toolu_01TeCWYMXwVxuaXJtLcZbeNT": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src; grep -rn \"scrollTo\\|ScrollToTop\" . | head; ls pages/Interview* ; cat components/layouts/*.tsx; grep -n -i \"interview\" App.tsx main.tsx"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01TeCWYMXwVxuaXJtLcZbeNT",
+          "type": "tool_result",
+          "content": "./pages/CoverLetter/CoverLetter.tsx:97:        chatContainer.scrollTo({\ncomponents\nhooks\npages\nutil\nimport { Outlet } from \"react-router\";\n\nfunction BlankLayout() {\n  return <Outlet />;\n}\n\nexport default BlankLayout;\nimport { Outlet } from \"react-router\";\nimport Header from \"../Common/Header\";\n\nfunction DefaultLayout() {\n  return (\n    <>\n      <Header />\n      <main className=\"grow max-w-screen-xl mx-auto w-full\">\n        <Outlet />\n      </main>\n    </>\n  );\n}\n\nexport default DefaultLayout;\nimport { Outlet } from \"react-router\";\n\nfunction MainLayout() {\n  return (\n    <main className=\"grow max-w-screen-xl mx-auto w-full\">\n      <Outlet />\n    </main>\n  );\n}\n\nexport default MainLayout;\nimport { Outlet } from \"react-router\";\nimport Header from \"../Common/Header\";\n\nfunction StandardLayout() {\n  return (\n    <>\n      <Header />\n      <main className=\"grow mx-auto w-full\">\n        <Outlet />\n      </main>\n    </>\n  );\n}\n\nexport default StandardLayout;",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "025fa6c5-595b-474e-aaac-6649bfc3fb18",
+    "timestamp": "2026-12-18T11:35:34.586Z",
+    "tool_use_result": {
+      "stdout": "./pages/CoverLetter/CoverLetter.tsx:97:        chatContainer.scrollTo({\ncomponents\nhooks\npages\nutil\nimport { Outlet } from \"react-router\";\n\nfunction BlankLayout() {\n  return <Outlet />;\n}\n\nexport default BlankLayout;\nimport { Outlet } from \"react-router\";\nimport Header from \"../Common/Header\";\n\nfunction DefaultLayout() {\n  return (\n    <>\n      <Header />\n      <main className=\"grow max-w-screen-xl mx-auto w-full\">\n        <Outlet />\n      </main>\n    </>\n  );\n}\n\nexport default DefaultLayout;\nimport { Outlet } from \"react-router\";\n\nfunction MainLayout() {\n  return (\n    <main className=\"grow max-w-screen-xl mx-auto w-full\">\n      <Outlet />\n    </main>\n  );\n}\n\nexport default MainLayout;\nimport { Outlet } from \"react-router\";\nimport Header from \"../Common/Header\";\n\nfunction StandardLayout() {\n  return (\n    <>\n      <Header />\n      <main className=\"grow mx-auto w-full\">\n        <Outlet />\n      </main>\n    </>\n  );\n}\n\nexport default StandardLayout;",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "returnCodeInterpretation": "No matches found",
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01TeCWYMXwVxuaXJtLcZbeNT",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci981zBntugkFcymkHYKb",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Jod2oFt8epX4QoFA31sHvn",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src; ls pages/Interview*/*; grep -rn -i \"interview\" --include=*.tsx -l . | head -20; grep -rn \"ScrollRestoration\" . | head"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 536,
+        "cache_read_input_tokens": 23435,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 536
+        },
+        "output_tokens": 20,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "21cf5400-6e81-4099-9a5d-993bd080d850",
+    "timestamp": "2026-12-18T11:35:35.904Z",
+    "request_id": "req_011Ci981z7L4pN8VPHL6s4Xa",
+    "wire_tool_inputs": {
+      "toolu_01Jod2oFt8epX4QoFA31sHvn": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src; ls pages/Interview*/*; grep -rn -i \"interview\" --include=*.tsx -l . | head -20; grep -rn \"ScrollRestoration\" . | head"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Jod2oFt8epX4QoFA31sHvn",
+          "type": "tool_result",
+          "content": "pages/Interview/components:\nCategorySelectModal.tsx\nCategorySelectModalLayout.tsx\nCoverLetterSelectionPanel.tsx\nCreateCoverLetterQuestionModal.tsx\nInterviewCompleteModal.tsx\nInterviewPreparationModal.tsx\nQuestionItem.tsx\nTimer.tsx\nVideoDisplay.tsx\n\npages/Interview/hooks:\ncameraStream.ts\nuseAudioStream.ts\n\npages/Interview/pages:\nCoverLetterQuestionPage.tsx\nInterviewLayoutPage.tsx\nPracticeInterviewPage.tsx\nPreparePage.tsx\nResultList.tsx\nResultPage.tsx\nSelectQuestionPage.tsx\nTypeSelectPage.tsx\n\npages/Interview/util:\nvalidRouteCategory.ts\n./components/Common/Header.tsx\n./routes/routes.tsx\n./pages/Interview/components/CategorySelectModal.tsx\n./pages/Interview/components/InterviewPreparationModal.tsx\n./pages/Interview/components/CategorySelectModalLayout.tsx\n./pages/Interview/components/CreateCoverLetterQuestionModal.tsx\n./pages/Interview/components/InterviewCompleteModal.tsx\n./pages/Interview/pages/SelectQuestionPage.tsx\n./pages/Interview/pages/TypeSelectPage.tsx\n./pages/Interview/pages/PracticeInterviewPage.tsx\n./pages/Interview/pages/PreparePage.tsx\n./pages/Interview/pages/CoverLetterQuestionPage.tsx\n./pages/Interview/pages/InterviewLayoutPage.tsx\n./pages/Home/Home.tsx\n./pages/Mypage/Mypage.tsx\n./pages/Mypage/components/MyInterviewDetail.tsx\n./pages/Mypage/components/InterviewVideos.tsx",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "88132f0e-187e-4a9c-8b59-ee33c594500e",
+    "timestamp": "2026-12-18T11:35:36.050Z",
+    "tool_use_result": {
+      "stdout": "pages/Interview/components:\nCategorySelectModal.tsx\nCategorySelectModalLayout.tsx\nCoverLetterSelectionPanel.tsx\nCreateCoverLetterQuestionModal.tsx\nInterviewCompleteModal.tsx\nInterviewPreparationModal.tsx\nQuestionItem.tsx\nTimer.tsx\nVideoDisplay.tsx\n\npages/Interview/hooks:\ncameraStream.ts\nuseAudioStream.ts\n\npages/Interview/pages:\nCoverLetterQuestionPage.tsx\nInterviewLayoutPage.tsx\nPracticeInterviewPage.tsx\nPreparePage.tsx\nResultList.tsx\nResultPage.tsx\nSelectQuestionPage.tsx\nTypeSelectPage.tsx\n\npages/Interview/util:\nvalidRouteCategory.ts\n./components/Common/Header.tsx\n./routes/routes.tsx\n./pages/Interview/components/CategorySelectModal.tsx\n./pages/Interview/components/InterviewPreparationModal.tsx\n./pages/Interview/components/CategorySelectModalLayout.tsx\n./pages/Interview/components/CreateCoverLetterQuestionModal.tsx\n./pages/Interview/components/InterviewCompleteModal.tsx\n./pages/Interview/pages/SelectQuestionPage.tsx\n./pages/Interview/pages/TypeSelectPage.tsx\n./pages/Interview/pages/PracticeInterviewPage.tsx\n./pages/Interview/pages/PreparePage.tsx\n./pages/Interview/pages/CoverLetterQuestionPage.tsx\n./pages/Interview/pages/InterviewLayoutPage.tsx\n./pages/Home/Home.tsx\n./pages/Mypage/Mypage.tsx\n./pages/Mypage/components/MyInterviewDetail.tsx\n./pages/Mypage/components/InterviewVideos.tsx",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Jod2oFt8epX4QoFA31sHvn",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci9826S5ou5vuAfoU5yEB",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_012zXowMyn8ZMmfyijEZCuZ9",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages; cat InterviewLayoutPage.tsx; head -30 PracticeInterviewPage.tsx"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 892,
+        "cache_read_input_tokens": 23971,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 892
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "02d48d1f-9f51-4249-81f5-2df626762301",
+    "timestamp": "2026-12-18T11:35:37.321Z",
+    "request_id": "req_011Ci9826MsFJFC23vgHR51F",
+    "wire_tool_inputs": {
+      "toolu_012zXowMyn8ZMmfyijEZCuZ9": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages; cat InterviewLayoutPage.tsx; head -30 PracticeInterviewPage.tsx"
+      }
+    }
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.67,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "eafee42a-9f9e-46b0-b288-cdfb70a8559f",
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "written_at": "2026-12-18T11:35:37.535Z"
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_012zXowMyn8ZMmfyijEZCuZ9",
+          "type": "tool_result",
+          "content": "import { Outlet } from \"react-router\";\n\nfunction InterviewLayoutPage() {\n  return (\n    <div className=\"w-full h-full my-5\">\n      <Outlet />\n    </div>\n  );\n}\n\nexport default InterviewLayoutPage;\nimport Interviewer from \"../../../assets/interview/Interviewer.webp\";\nimport VideoDisplay from \"../components/VideoDisplay\";\nimport { useCameraDeviceStore, useAudioDeviceStore } from \"@/store/deviceStore\";\nimport { useState, useRef } from \"react\";\nimport { useCameraStream } from \"../hooks/cameraStream\";\nimport { useAudioStream } from \"../hooks/useAudioStream\";\nimport { Button } from \"@/components/Button\";\nimport { toast } from \"sonner\";\nimport { useCompleteQuestion } from \"@/hooks/interviewHooks\";\nimport { useLocation } from \"react-router\";\nimport { StartInterviewResponse } from \"@/types/interviewApiTypes\";\nimport Timer from \"../components/Timer\";\nimport InterviewPreparationModal from \"../components/InterviewPreparationModal\";\nimport InterviewCompleteModal from \"../components/InterviewCompleteModal\";\nimport { useInterviewStore } from \"@/store/interviewStore\";\n\nfunction PracticeInterviewPage() {\n  const [isAnswerStarted, setIsAnswerStarted] = useState(false);\n  const [_, setRecordedBlob] = useState<Blob | null>(null);\n  const [nowQuestionNumber, setNowQuestionNumber] = useState(0);\n  const [isOpenCompleteModal, setIsOpenCompleteModal] = useState(false);\n  const { selectInterviewType } = useInterviewStore();\n  const location = useLocation();\n  //interview Data\n  const interviewData: StartInterviewResponse = location.state;\n  const questions = interviewData.questionList;\n\n  // 비디오 녹화 관련 상태 및 참조 추가\n  const [isRecording, setIsRecording] = useState<boolean>(false);\n  const mediaRecorderRef = useRef<MediaRecorder | null>(null);",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "a6b53a10-4596-45b9-b356-09f464bfd46a",
+    "timestamp": "2026-12-18T11:35:37.576Z",
+    "tool_use_result": {
+      "stdout": "import { Outlet } from \"react-router\";\n\nfunction InterviewLayoutPage() {\n  return (\n    <div className=\"w-full h-full my-5\">\n      <Outlet />\n    </div>\n  );\n}\n\nexport default InterviewLayoutPage;\nimport Interviewer from \"../../../assets/interview/Interviewer.webp\";\nimport VideoDisplay from \"../components/VideoDisplay\";\nimport { useCameraDeviceStore, useAudioDeviceStore } from \"@/store/deviceStore\";\nimport { useState, useRef } from \"react\";\nimport { useCameraStream } from \"../hooks/cameraStream\";\nimport { useAudioStream } from \"../hooks/useAudioStream\";\nimport { Button } from \"@/components/Button\";\nimport { toast } from \"sonner\";\nimport { useCompleteQuestion } from \"@/hooks/interviewHooks\";\nimport { useLocation } from \"react-router\";\nimport { StartInterviewResponse } from \"@/types/interviewApiTypes\";\nimport Timer from \"../components/Timer\";\nimport InterviewPreparationModal from \"../components/InterviewPreparationModal\";\nimport InterviewCompleteModal from \"../components/InterviewCompleteModal\";\nimport { useInterviewStore } from \"@/store/interviewStore\";\n\nfunction PracticeInterviewPage() {\n  const [isAnswerStarted, setIsAnswerStarted] = useState(false);\n  const [_, setRecordedBlob] = useState<Blob | null>(null);\n  const [nowQuestionNumber, setNowQuestionNumber] = useState(0);\n  const [isOpenCompleteModal, setIsOpenCompleteModal] = useState(false);\n  const { selectInterviewType } = useInterviewStore();\n  const location = useLocation();\n  //interview Data\n  const interviewData: StartInterviewResponse = location.state;\n  const questions = interviewData.questionList;\n\n  // 비디오 녹화 관련 상태 및 참조 추가\n  const [isRecording, setIsRecording] = useState<boolean>(false);\n  const mediaRecorderRef = useRef<MediaRecorder | null>(null);",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_012zXowMyn8ZMmfyijEZCuZ9",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci982Cwzej9C1kuagTpXF",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAQStwUKEAgkGAI4AUIIdGhpbmtpbmcSDO4CBiKpML7u1peYmxoMhkapCK0HYz1TrdpbIjAU9PCYQrUam+bBzL9nMo9b8Z+CtGjtweFBAabYdpsmIaffEYusoax01k2p/5cZiwIq1ASfDHuTygjKet64urpWmlfbIaMz3zxv2J/3l0xC1v/sYJDxvQvdiJjCvLiTq/9Y4oCD/plDIYAbBLdaMI1dY21L8Y8KMPbDUyoOYlULPOZatFE3w5ckIHKSQo5rC1z3o9Ktl4ssJzf2I1HK6g7OskA7P5HrBGylN+RFX8Eg21nYzD9BEKorar/KxWwDq0udqdqlfJcs1zPgxVOr+P4p815r0m8v3ENRm+YQe/ONSao0qzfHje3DzvQT3g48M1+eQfYFy0MMoK2INpqPvCSU4DTDUrmacrw8J7F3UA15rR+xjR322/41tBrFY4zqhEEvLVolgoaIe7TKMd71d8fyRau8fUxexY4owox7eYkvCb/1Cb0A6MQIXyPjGLY2V1+m0GnknZBKIE+e5AFyqvULtVky+ezjNLRvDfDIDTbD6ayYPZh+GDZuxD5SULQo4tc6/Cb5+w6PwDUaLBZ4vsXPQfhVIV+ZYRSDuKSSQt4LQElRpaT+VIUWI2V/ncqeZHYOfMuOeiD4khf74IqL9MtJaZtuY/2oMce6NFu1vsKaaChe0b+AaBsvMyKEo87zjOuIHZ0CYUBxBFt4sE58vAKRdVGiHx3qjgOnRtGL46x1SLctVU8VTZE+KJsASbfkXDEkn+D7x2Z99czidseiaBADiRvi/vNUITAGDfHOfKGnB4wFLGIxXlSR17pS0ZUIA0jk+xy5kgLsTmNlgpnaoDfeIK4Elyug1u5MC4YvcsWF580bjG8juZC+wqRyaUjIC4PM/qJMj71/iHLoQRNojlzLs3eyomtUvBgB"
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 950,
+        "cache_read_input_tokens": 24863,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 950
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "35e8be65-cb44-483b-be00-4629c782d539",
+    "timestamp": "2026-12-18T11:35:38.994Z",
+    "request_id": "req_011Ci982CsHMa6CXrB32AzcK",
+    "thinking_duration_ms": 535,
+    "thinking_display": "updates"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci982Cwzej9C1kuagTpXF",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "면접 레이아웃(`InterviewLayoutPage`)에 경로가 바뀔 때마다 맨 위로 스크롤하는 처리를 넣겠습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 950,
+        "cache_read_input_tokens": 24863,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 950
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "33ef1ada-d38f-463d-b6bb-ceef9fb64334",
+    "timestamp": "2026-12-18T11:35:38.996Z",
+    "request_id": "req_011Ci982CsHMa6CXrB32AzcK"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci982Cwzej9C1kuagTpXF",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01X2n5XgqfE63THfN339g1cc",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages; cat > InterviewLayoutPage.tsx <<'EOF'\nimport { useEffect } from \"react\";\nimport { Outlet, useLocation } from \"react-router\";\n\nfunction InterviewLayoutPage() {\n  const { pathname } = useLocation();\n\n  useEffect(() => {\n    window.scrollTo(0, 0);\n  }, [pathname]);\n\n  return (\n    <div className=\"w-full h-full my-5\">\n      <Outlet />\n    </div>\n  );\n}\n\nexport default InterviewLayoutPage;\nEOF\ncat > /home/runner/work/_temp/cbm/solve.md <<'EOF'\n## 원인\nSPA 라우팅은 페이지 이동 시 스크롤을 초기화하지 않고, 앱 어디에도 scrollTo/ScrollRestoration 처리가 없어 이전 페이지의 스크롤 위치가 면접 화면에 그대로 남음.\n\n## 수정\n- `frontend/src/pages/Interview/pages/InterviewLayoutPage.tsx`: `useLocation`의 `pathname`이 바뀔 때마다 `window.scrollTo(0, 0)`을 실행하는 `useEffect` 추가. 면접 하위 라우트(질문 선택 → 준비 → 진행) 전체에 적용됨.\n\n## 승인 기준\n- 스크롤한 상태로 면접 화면에 진입하면 레이아웃이 마운트되며 맨 위로 이동함.\n- 영상/질문 진행 로직은 건드리지 않았고 스크롤 이펙트만 추가해 기존 동작은 동일함. (면접 진행 중 질문 전환은 state 변경이라 pathname이 바뀌지 않아 영향 없음.)\n- 전체 공통 처리 대신 면접 화면 한정으로 최소 수정함.\nEOF"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 950,
+        "cache_read_input_tokens": 24863,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 950
+        },
+        "output_tokens": 3,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "a127c6f9-a5bb-4c57-a97f-6bbad746eff8",
+    "timestamp": "2026-12-18T11:35:42.997Z",
+    "request_id": "req_011Ci982CsHMa6CXrB32AzcK",
+    "wire_tool_inputs": {
+      "toolu_01X2n5XgqfE63THfN339g1cc": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend/src/pages/Interview/pages; cat > InterviewLayoutPage.tsx <<'EOF'\nimport { useEffect } from \"react\";\nimport { Outlet, useLocation } from \"react-router\";\n\nfunction InterviewLayoutPage() {\n  const { pathname } = useLocation();\n\n  useEffect(() => {\n    window.scrollTo(0, 0);\n  }, [pathname]);\n\n  return (\n    <div className=\"w-full h-full my-5\">\n      <Outlet />\n    </div>\n  );\n}\n\nexport default InterviewLayoutPage;\nEOF\ncat > /home/runner/work/_temp/cbm/solve.md <<'EOF'\n## 원인\nSPA 라우팅은 페이지 이동 시 스크롤을 초기화하지 않고, 앱 어디에도 scrollTo/ScrollRestoration 처리가 없어 이전 페이지의 스크롤 위치가 면접 화면에 그대로 남음.\n\n## 수정\n- `frontend/src/pages/Interview/pages/InterviewLayoutPage.tsx`: `useLocation`의 `pathname`이 바뀔 때마다 `window.scrollTo(0, 0)`을 실행하는 `useEffect` 추가. 면접 하위 라우트(질문 선택 → 준비 → 진행) 전체에 적용됨.\n\n## 승인 기준\n- 스크롤한 상태로 면접 화면에 진입하면 레이아웃이 마운트되며 맨 위로 이동함.\n- 영상/질문 진행 로직은 건드리지 않았고 스크롤 이펙트만 추가해 기존 동작은 동일함. (면접 진행 중 질문 전환은 state 변경이라 pathname이 바뀌지 않아 영향 없음.)\n- 전체 공통 처리 대신 면접 화면 한정으로 최소 수정함.\nEOF"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01X2n5XgqfE63THfN339g1cc",
+          "type": "tool_result",
+          "content": "(Bash completed with no output)",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "6f31d1a5-3dc3-47cc-a875-aa03bcfaae84",
+    "timestamp": "2026-12-18T11:35:43.155Z",
+    "tool_use_result": {
+      "stdout": "",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01X2n5XgqfE63THfN339g1cc",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "mode"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci982ctQebDq8KAbfHxeF",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "면접 화면에 들어가면 맨 위부터 보이도록 고쳤습니다. 앱을 실행하거나 빌드하지는 않았고 스크롤 동작도 직접 확인하지 못했습니다.\n\n**원인:** 페이지를 이동해도 스크롤 위치가 초기화되지 않습니다. 앱 어디에도 스크롤 초기화 처리가 없어서, 이전 페이지의 스크롤 위치가 면접 화면에 그대로 남았습니다.\n\n**수정:** `frontend/src/pages/Interview/pages/InterviewLayoutPage.tsx`에서 경로(`pathname`)가 바뀔 때마다 `window.scrollTo(0, 0)`을 실행하게 했습니다. 이 레이아웃이 질문 선택 → 준비 → 면접 진행 화면을 모두 감싸므로 세 화면에 다 적용됩니다.\n\n이슈에서 정하지 못했던 범위는 면접 화면에서만 처리하는 쪽으로 했습니다. 영상이나 질문 진행 코드는 건드리지 않았습니다. 면접 진행 중 질문이 바뀌는 건 경로가 아니라 상태 변경이라 영향이 없습니다.\n\n원인, 수정 내용, 승인 기준 충족 여부는 `/home/runner/work/_temp/cbm/solve.md`에 적었습니다. 커밋과 push는 하지 않았습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 830,
+        "cache_read_input_tokens": 25813,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 830
+        },
+        "output_tokens": 512,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "uuid": "dac7549c-e7c6-4b44-8245-ba5d293f6ecc",
+    "timestamp": "2026-12-18T11:35:46.797Z",
+    "request_id": "req_011Ci982ckDiN29o8YuNceid"
+  },
+  {
+    "duration_api_ms": 19560,
+    "stop_reason": "end_turn",
+    "session_id": "a01bc3aa-d13f-42a0-a70e-6a7d0af43dcc",
+    "total_cost_usd": 0.0803431,
+    "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 11265,
+      "cache_read_input_tokens": 155716,
+      "output_tokens": 1924,
+      "output_tokens_details": {
+        "thinking_tokens": 38
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 11265,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 512,
+          "cache_read_input_tokens": 25813,
+          "cache_creation_input_tokens": 830,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 830
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 14,
+        "outputTokens": 1924,
+        "cacheReadInputTokens": 155716,
+        "cacheCreationInputTokens": 11265,
+        "webSearchRequests": 0,
+        "costUSD": 0.0798996,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 38,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 11265,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 598,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0004435,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 571,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 7,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "면접 화면에 들어가면 맨 위부터 보이도록 고쳤습니다. 앱을 실행하거나 빌드하지는 않았고 스크롤 동작도 직접 확인하지 못했습니다.\n\n**원인:** 페이지를 이동해도 스크롤 위치가 초기화되지 않습니다. 앱 어디에도 스크롤 초기화 처리가 없어서, 이전 페이지의 스크롤 위치가 면접 화면에 그대로 남았습니다.\n\n**수정:** `frontend/src/pages/Interview/pages/InterviewLayoutPage.tsx`에서 경로(`pathname`)가 바뀔 때마다 `window.scrollTo(0, 0)`을 실행하게 했습니다. 이 레이아웃이 질문 선택 → 준비 → 면접 진행 화면을 모두 감싸므로 세 화면에 다 적용됩니다.\n\n이슈에서 정하지 못했던 범위는 면접 화면에서만 처리하는 쪽으로 했습니다. 영상이나 질문 진행 코드는 건드리지 않았습니다. 면접 진행 중 질문이 바뀌는 건 경로가 아니라 상태 변경이라 영향이 없습니다.\n\n원인, 수정 내용, 승인 기준 충족 여부는 `/home/runner/work/_temp/cbm/solve.md`에 적었습니다. 커밋과 push는 하지 않았습니다.",
+    "ttft_ms": 1916,
+    "type": "result",
+    "duration_ms": 17491,
+    "uuid": "7ea82953-5c65-489a-867e-deb82809aeb5",
+    "ttft_stream_ms": 1686,
+    "time_to_request_ms": 359,
+    "first_content_frame_ms": 1686,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "model_usage_since_last_result": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 14,
+        "outputTokens": 1924,
+        "cacheReadInputTokens": 155716,
+        "cacheCreationInputTokens": 11265,
+        "webSearchRequests": 0,
+        "costUSD": 0.0798996,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 38,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 11265,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 598,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0004435,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 571,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "written_at": "2026-12-18T11:35:46.809Z"
+  }
+]
