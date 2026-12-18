@@ -83,7 +83,7 @@ function ReportList({ nowStep }: ReportListProps) {
       }));
     }
   };
-  if (!data) return;
+  if (data === undefined) return;
   const reports = adaptData(data, nowStep);
 
   //handler 함수
@@ -230,6 +230,11 @@ function ReportList({ nowStep }: ReportListProps) {
               </div>
             );
           })}
+        {reports && reports.length === 0 && (
+          <div className="col-span-full text-center text-sm text-gray-500">
+            데이터가 없습니다
+          </div>
+        )}
         <div
           onClick={
             nowStep === 1 ? handleAddCompanyModalOpen : handleAddJobModalOpen
