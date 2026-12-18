@@ -2,9 +2,11 @@ name: Codebase Map Experiment
 
 # 과거 버그 10건으로 '분석 방식별' 정확도 · 토큰 · 시간과 'HTML 유무별' 해결 성과를 재는 실험 워크플로
 #
-#   phase=readme   : V1용 아키텍처 · 모듈 README를 cases.json 의 readme_snapshot 시점 코드로 한 번 만든다
+#   phase=readme   : V1용 아키텍처 · 모듈 README 를 만든다
+#                    case_id=_stale → readme_snapshot(2025-05-09) 시점 한 번 (갱신 안 한 README)
+#                    case_id=hjXX   → 그 케이스의 수정 직전 시점 (머지마다 갱신한 최신 README 를 가정)
 #   phase=analyze  : case/<id> (수정 직전 코드)에서 이슈 설명 HTML 을 만든다
-#                    variant v0 = 기본 / v1 = + README / v2 = + 정적 분석(import 그래프)
+#                    variant v0 = 기본 / v1s = + 낡은 README(_stale) / v1f = + 최신 README(케이스 시점) / v2 = + 정적 분석(import 그래프)
 #   phase=solve    : case/<id> 에서 Claude 가 이슈를 고친다. variant nohtml = 이슈만 / html = 이슈 + v0 분석 HTML
 #
 # 수정 직전 커밋만 depth 1 로 받으므로 실제 수정 커밋은 작업 폴더에 없다.
@@ -15,13 +17,13 @@ on:
   workflow_dispatch:
     inputs:
       case_id:
-        description: "케이스 id (예: hj01). readme 단계는 아무 값이나"
+        description: "케이스 id (예: hj01). readme 단계에서 _stale 이면 2025-05-09 시점 README"
         required: true
       phase:
         description: "readme | analyze | solve"
         required: true
       variant:
-        description: "analyze: v0 | v1 | v2 / solve: nohtml | html / readme: v1"
+        description: "analyze: v0 | v1s | v1f | v2 / solve: nohtml | html / readme: v1"
         required: true
       rep:
         description: "반복 번호 (1, 2 ...)"
@@ -65,8 +67,11 @@ jobs:
           cp -r _tool/.claude "$T/.claude"
           cp -r _tool/.github/codebase-map "$T/codebase-map"
           CASES="$T/codebase-map/experiment/cases.json"
-          if [ "$PHASE" = "readme" ]; then
+          if [ "$PHASE" = "readme" ] && [ "$CASE" = "_stale" ]; then
             SHA="$(jq -r .readme_snapshot "$CASES")"; ISSUE=""
+          elif [ "$PHASE" = "readme" ]; then
+            SHA="$(jq -r --arg id "$CASE" '.cases[] | select(.id == $id) | .base' "$CASES")"; ISSUE=""
+            [ -n "$SHA" ] || { echo "케이스 없음: $CASE"; exit 1; }
           else
             jq -e --arg id "$CASE" '.cases[] | select(.id == $id)' "$CASES" > "$RUNNER_TEMP/case.json"
             SHA="$(jq -r .base "$RUNNER_TEMP/case.json")"
@@ -92,12 +97,13 @@ jobs:
           mkdir -p .claude/skills docs/issues
           cp -r "$RUNNER_TEMP/tool/.claude/skills/issue-explainer" .claude/skills/
           CTX_NOTE=""
-          if [ "$PHASE" = "analyze" ] && [ "$VARIANT" = "v1" ]; then
-            # V1: 미리 만든 README 를 넣는다 (readme_snapshot 시점에 한 번 생성 → 이후 시점 케이스에서는 낡은 문서가 됨)
+          if [ "$PHASE" = "analyze" ] && { [ "$VARIANT" = "v1s" ] || [ "$VARIANT" = "v1f" ]; }; then
+            # V1s: 2025-05-09 에 한 번 만든 README (갱신 안 함) / V1f: 이 케이스 시점에 만든 README (항상 최신 가정)
+            SRC="_stale"; [ "$VARIANT" = "v1f" ] && SRC="$CASE"
             git fetch -q origin exp-results
             mkdir -p .claude/context
-            git archive origin/exp-results context/readme | tar -x -C "$RUNNER_TEMP"
-            cp -r "$RUNNER_TEMP/context/readme" .claude/context/readme
+            git archive origin/exp-results "context/readme/$SRC" | tar -x -C "$RUNNER_TEMP"
+            cp -r "$RUNNER_TEMP/context/readme/$SRC" .claude/context/readme
             CTX_NOTE="코드를 탐색하기 전에 .claude/context/readme/ 의 아키텍처 · 모듈 README 를 먼저 읽고 활용하세요. 단, README 는 과거 시점에 작성돼 현재 코드와 다를 수 있으니 중요한 내용은 코드로 확인하세요."
           fi
           if [ "$PHASE" = "analyze" ] && [ "$VARIANT" = "v2" ]; then
@@ -243,7 +249,7 @@ jobs:
         run: |
           set -euo pipefail
           D="results/${CASE}/${PHASE}-${VARIANT}-r${REP}"
-          [ "$PHASE" = "readme" ] && D="results/_readme/${VARIANT}-r${REP}"
+          [ "$PHASE" = "readme" ] && D="results/_readme/${CASE}-r${REP}"
           W="$RUNNER_TEMP/results"
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -255,7 +261,7 @@ jobs:
           rm -rf "$W/$D" && mkdir -p "$W/$D" && cp -r "$RUNNER_TEMP/out/." "$W/$D/"
           # readme 단계 결과는 V1 에서 쓰도록 context/readme 에도 둔다
           if [ "$PHASE" = "readme" ] && [ -d "$RUNNER_TEMP/out/context/readme" ]; then
-            rm -rf "$W/context/readme" && mkdir -p "$W/context" && cp -r "$RUNNER_TEMP/out/context/readme" "$W/context/readme"
+            rm -rf "$W/context/readme/$CASE" && mkdir -p "$W/context/readme" && cp -r "$RUNNER_TEMP/out/context/readme" "$W/context/readme/$CASE"
           fi
           cd "$W" && git add -A && git commit -q -m "exp: ${D} (run ${{ github.run_id }})" || exit 0
           for i in 1 2 3 4 5 6 7 8; do
