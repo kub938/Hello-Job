@@ -1,0 +1,166 @@
+name: Claude Issue Explainer
+
+# 이슈에 분석 대상 라벨(config.json 의 trigger_labels, 기본 bug · Improvement)이 붙으면
+#  - 이슈를 만들 때 라벨을 같이 붙여도 GitHub가 labeled 이벤트를 보내므로 labeled 하나로 두 경우를 다 잡는다
+#  - 이미 설명 문서가 있으면 건너뛴다 (라벨을 뗐다 다시 붙이거나 bug · Improvement 를 같이 붙여도 한 번만 실행)
+#  - 'explain' 라벨이나 수동 실행은 문서가 있어도 다시 만든다
+#  1) Claude가 issue-explainer 스킬로 설명 HTML(docs/issues/)과 예측 파일 목록(manifest)을 만든다
+#  2) HTML에 측정용 블록(열람 기록 · 피드백 투표)을 넣고 manifest를 측정 저장소로 보낸다
+#  3) 문서 전용 브랜치(config.json 의 docs_branch, 기본 issue-docs)에 커밋 → GitHub Pages(main /docs)로 서비스 → 이슈에 Pages 링크와 요약 댓글
+# 커밋 · push · 댓글은 Claude가 아니라 워크플로가 한다 (측정 블록이 빠지지 않게 하기 위해)
+# 문서를 master 가 아닌 별도 브랜치에 두는 이유: master 는 규칙(required check 'build')으로 직접 push 가 막혀 있고,
+# 분석 문서가 코드 히스토리에 쌓이지 않게 하기 위해. GitHub Pages 는 이 브랜치의 /docs 를 서비스한다.
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "이미 있는 이슈에 수동 실행할 때 이슈 번호"
+        required: true
+
+concurrency:
+  group: claude-issue-explainer-${{ github.event.issue.number || inputs.issue_number }}
+  # 같은 이슈에 라벨이 연달아 붙으면 앞 실행을 취소하지 않고 기다린다 → 뒤 실행은 중복 검사에서 건너뜀
+  cancel-in-progress: false
+
+jobs:
+  explain:
+    # 라벨이 붙었을 때와 수동 실행했을 때만. 어떤 라벨인지는 아래 '실행 여부 판단' 단계에서 본다
+    if: github.event_name == 'workflow_dispatch' || github.event.action == 'labeled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+      id-token: write
+    env:
+      ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      CODEBASE_MAP_SINK_URL: ${{ secrets.CODEBASE_MAP_SINK_URL }}
+      CODEBASE_MAP_TOKEN: ${{ secrets.CODEBASE_MAP_TOKEN }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+
+      - name: 실행 여부 판단
+        id: gate
+        env:
+          ADDED_LABEL: ${{ github.event.label.name }}
+        run: |
+          CONFIG=.github/codebase-map/config.json
+          LABEL="$(echo "$ADDED_LABEL" | tr '[:upper:]' '[:lower:]')"
+          RERUN="$(jq -r '.rerun_label // "explain"' "$CONFIG" | tr '[:upper:]' '[:lower:]')"
+
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || [ "$LABEL" = "$RERUN" ]; then
+            echo "수동 실행 또는 '$RERUN' 라벨 → 문서가 있어도 다시 생성"
+            echo "run=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+
+          if ! jq -e --arg l "$LABEL" '(.trigger_labels // ["bug"]) | map(ascii_downcase) | index($l)' "$CONFIG" > /dev/null; then
+            echo "'$ADDED_LABEL' 라벨은 분석 대상이 아님 → 건너뜀"
+            echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+
+          DOCS_BRANCH="$(jq -r '.docs_branch // "issue-docs"' "$CONFIG")"
+          if git fetch -q origin "$DOCS_BRANCH" 2>/dev/null && \
+             git ls-tree --name-only "origin/$DOCS_BRANCH" docs/issues/ | grep -q "^docs/issues/${ISSUE_NUMBER}-.*\.html$"; then
+            echo "이슈 #${ISSUE_NUMBER} 설명 문서가 이미 있음 → 건너뜀 (다시 만들려면 '$RERUN' 라벨)"
+            echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+
+          echo "'$ADDED_LABEL' 라벨 → 분석 실행"
+          echo "run=true" >> "$GITHUB_OUTPUT"
+
+      - name: 작업 폴더 준비
+        if: steps.gate.outputs.run == 'true'
+        run: mkdir -p "$RUNNER_TEMP/cbm"
+
+      - name: Generate issue explanation
+        if: steps.gate.outputs.run == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: |
+            REPO: ${{ github.repository }}
+            ISSUE NUMBER: ${{ env.ISSUE_NUMBER }}
+
+            .claude/skills/issue-explainer/SKILL.md 스킬을 사용해서
+            이슈 #${{ env.ISSUE_NUMBER }}에 대한 설명 HTML을 docs/issues/ 에 생성하세요.
+            스킬의 1~5단계만 합니다. 6단계(커밋, push, 이슈 댓글)는 하지 마세요. 워크플로가 대신 합니다.
+
+            대신 아래 두 파일을 Write 도구로 추가로 만드세요.
+
+            1) ${{ runner.temp }}/cbm/manifest.json
+               { "files": ["src/...", "..."] }
+               - 이 이슈를 해결하려면 수정해야 할 가능성이 높은 파일을 관련도 높은 순서로, 최대 15개
+               - 저장소 루트 기준 상대 경로, 실제로 존재하는 파일만
+               - "읽어볼 만한 파일"이 아니라 "고칠 곳"을 앞에 둔다
+
+            2) ${{ runner.temp }}/cbm/comment.md
+               스킬 6단계의 댓글 형식 그대로 쓰되, 문서 링크 줄만 아래처럼 바꾼다.
+               **[이슈 설명 문서 열기](__DOC_LINK__)**
+               > 브라우저에서 바로 열려요. 다 보셨으면 오른쪽 아래 버튼으로 도움이 됐는지 알려 주세요.
+               (__DOC_LINK__ 는 그대로 두세요. 워크플로가 GitHub Pages 주소로 바꿉니다.)
+               코드 위치 링크는 스킬 규칙대로 커밋 SHA 기반 GitHub 링크를 씁니다.
+          claude_args: |
+            --allowedTools "Read,Write,Edit,Glob,Grep,Bash(gh issue view:*),Bash(gh repo view:*),Bash(git rev-parse:*),Bash(git log:*),Bash(mkdir:*),Bash(git status:*)"
+            --add-dir ${{ runner.temp }}/cbm
+
+      - name: 측정 블록 삽입 · manifest 전송
+        if: steps.gate.outputs.run == 'true'
+        id: doc
+        run: |
+          KEY="$(jq -r .issue_key_prefix .github/codebase-map/config.json)${ISSUE_NUMBER}"
+          DOC="$(ls -t docs/issues/${ISSUE_NUMBER}-*.html 2>/dev/null | head -1)"
+          if [ -z "$DOC" ]; then echo "Claude가 docs/issues/${ISSUE_NUMBER}-*.html 을 만들지 못함"; exit 1; fi
+          python .github/codebase-map/inject_snippet.py "$KEY" "$DOC" "$RUNNER_TEMP/cbm/manifest.json" "$DOC"
+          echo "path=$DOC" >> "$GITHUB_OUTPUT"
+          echo "### $KEY → $DOC" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: 문서 브랜치에 커밋 · push
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          BR="$(jq -r '.docs_branch // "issue-docs"' .github/codebase-map/config.json)"
+          DOC="${{ steps.doc.outputs.path }}"
+          SITE="$RUNNER_TEMP/site"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 문서 브랜치를 별도 폴더(worktree)로 연다. 없으면 코드 없이 문서만 담는 빈 브랜치로 만든다
+          if git fetch -q origin "$BR" 2>/dev/null; then
+            git worktree add -q -B "$BR" "$SITE" "origin/$BR"
+          else
+            git worktree add -q --orphan -b "$BR" "$SITE"
+          fi
+          mkdir -p "$SITE/docs/issues"
+          cp "$DOC" "$SITE/$DOC"
+          touch "$SITE/docs/.nojekyll"   # Pages 의 Jekyll 처리 건너뛰기
+          cd "$SITE"
+          git add -A docs
+          git commit -q -m "docs: explain issue #${ISSUE_NUMBER}" || { echo "변경 없음"; exit 0; }
+          # 동시에 여러 이슈가 올라와도 push 충돌이 나지 않게 재시도
+          for attempt in 1 2 3 4 5 6; do
+            if git push -q origin "HEAD:$BR"; then exit 0; fi
+            git pull -q --rebase origin "$BR"
+            sleep $((attempt * 3 + RANDOM % 5))
+          done
+          echo "push 실패" && exit 1
+
+      - name: 이슈에 Pages 링크 댓글
+        if: steps.gate.outputs.run == 'true'
+        run: |
+          BASE="$(jq -r .pages_base_url .github/codebase-map/config.json)"
+          DOC="${{ steps.doc.outputs.path }}"
+          URL="${BASE}/${DOC#docs/}"
+          if [ -s "$RUNNER_TEMP/cbm/comment.md" ]; then
+            sed "s#__DOC_LINK__#${URL}#g" "$RUNNER_TEMP/cbm/comment.md" > "$RUNNER_TEMP/cbm/comment.final.md"
+          else
+            printf '## 📄 이슈 설명 문서\n\n**[이슈 설명 문서 열기](%s)**\n' "$URL" > "$RUNNER_TEMP/cbm/comment.final.md"
+          fi
+          printf '\n_(Pages 반영까지 1~2분 걸릴 수 있어요)_\n' >> "$RUNNER_TEMP/cbm/comment.final.md"
+          gh issue comment "$ISSUE_NUMBER" --body-file "$RUNNER_TEMP/cbm/comment.final.md"

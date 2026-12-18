@@ -1,9 +1,12 @@
 name: Frontend CI
 
+# master 규칙(ruleset 'frontend')이 'build' 체크 통과를 요구하므로,
+# 모든 PR에서 이 job이 실행되어 결과를 보고해야 한다.
+# (예전처럼 paths 필터를 걸면 frontend/ 를 건드리지 않은 PR은 'build'가 영원히 대기 상태로 남아 머지할 수 없다)
+# frontend/ 변경이 없으면 설치 · 빌드를 건너뛰고 바로 성공 처리한다.
+
 on:
   pull_request:
-    paths:
-      - "frontend/**"
     branches: ["master", "develop"]
 
 jobs:
@@ -15,8 +18,22 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: frontend 변경 여부 확인
+        id: changes
+        working-directory: .
+        run: |
+          if git diff --name-only "${{ github.event.pull_request.base.sha }}" HEAD | grep -q '^frontend/'; then
+            echo "frontend=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "frontend/ 변경 없음 → 빌드 생략"
+            echo "frontend=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Setup Node.js
+        if: steps.changes.outputs.frontend == 'true'
         uses: actions/setup-node@v4
         with:
           node-version: 24.9.0
@@ -24,7 +41,9 @@ jobs:
           cache-dependency-path: frontend/package-lock.json
 
       - name: Install dependencies
+        if: steps.changes.outputs.frontend == 'true'
         run: npm ci
 
       - name: Build frontend
+        if: steps.changes.outputs.frontend == 'true'
         run: npm run build
