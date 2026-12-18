@@ -90,7 +90,7 @@ function Header({ isMinimize = false }: HeaderProps) {
 
               <li
                 className={`${
-                  nowPath === pathName[1] || nowPath.includes("/cover-letter")
+                  nowPath === pathName[1] || nowPath.startsWith("/cover-letter/")
                     ? "text-accent"
                     : ""
                 }`}
@@ -99,7 +99,7 @@ function Header({ isMinimize = false }: HeaderProps) {
               </li>
               <li
                 className={`${
-                  nowPath === pathName[2] || nowPath.includes("/interview")
+                  nowPath === pathName[2] || nowPath.startsWith("/interview/")
                     ? "text-accent"
                     : ""
                 }`}
