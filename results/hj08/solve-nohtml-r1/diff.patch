@@ -1,0 +1,21 @@
+diff --git a/frontend/index.html b/frontend/index.html
+index 235dd1c..1d49764 100644
+--- a/frontend/index.html
++++ b/frontend/index.html
+@@ -5,14 +5,14 @@
+     <link rel="icon" type="image/svg+xml" href="/favicon/favicon-96x96.png" />
+     <link
+       rel="preload"
+-      href="/fonts/Pretendard-Bold.subset.woff2"
++      href="/fonts/woff2-subset/Pretendard-Bold.subset.woff2"
+       as="font"
+       type="font/woff2"
+       crossorigin
+     />
+     <link
+       rel="preload"
+-      href="/fonts/Pretendard-Regular.subset.woff2"
++      href="/fonts/woff2-subset/Pretendard-Regular.subset.woff2"
+       as="font"
+       type="font/woff2"
+       crossorigin

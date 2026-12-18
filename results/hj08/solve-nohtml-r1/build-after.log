@@ -1,0 +1,5 @@
+
+> fe@0.0.0 build
+> tsc -b && vite build
+
+vite.config.ts(7,23): error TS2307: Cannot find module 'vite-plugin-react-inspector' or its corresponding type declarations.

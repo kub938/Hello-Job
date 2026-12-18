@@ -1,0 +1,1274 @@
+[
+  {
+    "type": "system",
+    "subtype": "init",
+    "cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "tools": [
+      "Task",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DesignSync",
+      "Edit",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "PushNotification",
+      "Read",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SendMessage",
+      "Skill",
+      "TaskStop",
+      "ToolSearch",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Write"
+    ],
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "permissionMode": "auto",
+    "slash_commands": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring",
+      "advisor",
+      "agents",
+      "auto-mode-setup",
+      "autocompact",
+      "clear",
+      "color",
+      "compact",
+      "config",
+      "output-style",
+      "context",
+      "effort",
+      "fast",
+      "focus",
+      "heapdump",
+      "init",
+      "mcp",
+      "import",
+      "model",
+      "__remote-workflow",
+      "workflow-launch-exec",
+      "reload-plugins",
+      "reload-skills",
+      "rename",
+      "ultrareview",
+      "security-review",
+      "usage",
+      "insights",
+      "recap",
+      "skill-doctor",
+      "goal",
+      "design-consent",
+      "design-revoke",
+      "list-agents",
+      "team-onboarding"
+    ],
+    "terminal_slash_commands": [
+      "doctor",
+      "color",
+      "focus",
+      "reload-plugins"
+    ],
+    "apiKeySource": "none",
+    "claude_code_version": "2.1.345",
+    "output_style": "default",
+    "agents": [
+      "claude",
+      "claude-code-guide",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "skills": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-telemetry",
+        "path": "builtin",
+        "source": "cc-plugin-telemetry@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "capabilities": [
+      "interrupt_receipt_v1",
+      "interrupt_cancel_queued_v1",
+      "interrupt_send_now_v1",
+      "interrupt_requeue_taken_v1",
+      "msg_lifecycle_v1",
+      "request_marker_lists_v1",
+      "ask_user_question_unanswered_v1",
+      "lifecycle_wakeup_source_v1",
+      "sdk_mcp_tools_list_changed",
+      "sdk_mcp_manifests",
+      "mcp_read_resource_v1",
+      "mcp_tool_ui_meta_v1",
+      "ui_surface_v1",
+      "mcp_call_result_not_for_model_v1",
+      "mcp_call_soft_error_result_v1",
+      "mcp_call_check_permissions_v1",
+      "voice_call_talk_line_v1",
+      "withdrawn_files_note_v2",
+      "withdrawn_tools_v1",
+      "file_attachments_keep_existing_v1",
+      "ui_pane_widget_v1",
+      "reload_plugins_refuse_if_busy_v1",
+      "get_usage_detached_v1",
+      "rewind_replaces_restart_v1",
+      "draft_activity_no_model_request_v1",
+      "lifecycle_idle_v1",
+      "comment_images_v1"
+    ],
+    "analytics_disabled": false,
+    "product_feedback_disabled": false,
+    "served_by_anthropic": true,
+    "uuid": "b5193091-3fd6-481d-94f3-9eb313603f8c",
+    "sandbox_enabled": false,
+    "memory_paths": {
+      "auto": "/home/runner/.claude/projects/-home-runner-work-Hello-Job-Hello-Job/memory/"
+    },
+    "original_cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "additional_directories": [
+      "/home/runner/work/_temp"
+    ],
+    "messaging_socket_path": "/run/user/1001/cc-socks/2643.sock",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "per_turn_effort_active": true,
+    "ultrathink_available": false,
+    "ultrathink_typed_raises": false,
+    "view_mode": "default",
+    "written_at": "2026-12-18T11:37:46.576Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98Bmc2aYwpLjYo3jVWo",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01FUxawFM6Z7hLsqBuw3mqor",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/issue.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5450,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5450
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "d0031288-3026-4b5b-a1f4-6696f5060a26",
+    "timestamp": "2026-12-18T11:37:48.565Z",
+    "request_id": "req_011Ci98BmYZB1TiawEJk5USo",
+    "wire_tool_inputs": {
+      "toolu_01FUxawFM6Z7hLsqBuw3mqor": {
+        "file_path": "/home/runner/work/_temp/cbm/issue.md"
+      }
+    }
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.7,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.28,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "82c905ae-2471-4d1f-8f59-c3050e32b40c",
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "written_at": "2026-12-18T11:37:48.573Z"
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01FUxawFM6Z7hLsqBuw3mqor",
+          "type": "tool_result",
+          "content": "1\t제목: 같은 폰트 파일이 중복으로 로드돼요\n2\t\n3\t## 문제\n4\t첫 화면 로딩 때 네트워크 탭을 보면 같은 웹폰트 요청이 두 번 나가요. 로딩 성능 측정에서도 폰트가 중복으로 잡혀요.\n5\t\n6\t## 원하는 동작\n7\t같은 폰트는 한 번만 받아져요.\n8\t\n9\t## 승인 기준\n10\t- [ ] 첫 로딩 시 폰트 파일별 요청이 한 번씩만 나간다\n11\t- [ ] 화면 글꼴은 그대로 적용된다\n12\t\n13\t## 고려한 해결 방안 및 대안\n14\t원인 파악 전이라 정하지 않았어요.\n15\t\n16\t## 추가 컨텍스트\n17\t최근 폰트 로딩 최적화(preload, 서브셋) 작업을 했어요.\n18\t\n19\t> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj08` 브랜치\n20\t\n21\t\n22\t---\n23\t_Generated by [Claude Code](https://claude.ai/code)_\n24\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "d5f7a07e-7da7-4230-8ffb-a2f10ef53ac6",
+    "timestamp": "2026-12-18T11:37:48.580Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/_temp/cbm/issue.md",
+        "content": "제목: 같은 폰트 파일이 중복으로 로드돼요\n\n## 문제\n첫 화면 로딩 때 네트워크 탭을 보면 같은 웹폰트 요청이 두 번 나가요. 로딩 성능 측정에서도 폰트가 중복으로 잡혀요.\n\n## 원하는 동작\n같은 폰트는 한 번만 받아져요.\n\n## 승인 기준\n- [ ] 첫 로딩 시 폰트 파일별 요청이 한 번씩만 나간다\n- [ ] 화면 글꼴은 그대로 적용된다\n\n## 고려한 해결 방안 및 대안\n원인 파악 전이라 정하지 않았어요.\n\n## 추가 컨텍스트\n최근 폰트 로딩 최적화(preload, 서브셋) 작업을 했어요.\n\n> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj08` 브랜치\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+        "numLines": 24,
+        "startLine": 1,
+        "totalLines": 24
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01FUxawFM6Z7hLsqBuw3mqor",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98BsCNoEo8Nrg6vv9FH",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Q2WBprk5JKBrFxB8za26MX",
+          "name": "Grep",
+          "input": {
+            "pattern": "font|woff|pretendard",
+            "-i": true,
+            "glob": "*.{html,css,scss,ts,tsx,js,jsx,mjs}",
+            "output_mode": "content",
+            "head_limit": 60
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 484,
+        "cache_read_input_tokens": 20828,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 484
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "198b4953-0ad6-4fa1-a7ff-e3f7f4de9294",
+    "timestamp": "2026-12-18T11:37:50.279Z",
+    "request_id": "req_011Ci98Bs8ud3CFVsPjWdkDU",
+    "wire_tool_inputs": {
+      "toolu_01Q2WBprk5JKBrFxB8za26MX": {
+        "pattern": "font|woff|pretendard",
+        "-i": true,
+        "glob": "*.{html,css,scss,ts,tsx,js,jsx,mjs}",
+        "output_mode": "content",
+        "head_limit": 60
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Q2WBprk5JKBrFxB8za26MX",
+          "type": "tool_result",
+          "content": ".claude/skills/issue-explainer/assets/template.html:22:    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n.claude/skills/issue-explainer/assets/template.html:25:  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n.claude/skills/issue-explainer/assets/template.html:26:  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n.claude/skills/issue-explainer/assets/template.html:27:  h3 { font-size: 16px; margin: 0 0 6px; }\n.claude/skills/issue-explainer/assets/template.html:28:  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n.claude/skills/issue-explainer/assets/template.html:31:  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n.claude/skills/issue-explainer/assets/template.html:36:  dt { color: var(--muted); font-size: 13px; }\n.claude/skills/issue-explainer/assets/template.html:40:  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n.claude/skills/issue-explainer/assets/template.html:47:  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n.claude/skills/issue-explainer/assets/template.html:51:  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n.claude/skills/issue-explainer/assets/template.html:52:  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n.claude/skills/issue-explainer/assets/template.html:57:    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n.claude/skills/issue-explainer/assets/template.html:61:  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\nfrontend/index.html:8:      href=\"/fonts/Pretendard-Bold.subset.woff2\"\nfrontend/index.html:9:      as=\"font\"\nfrontend/index.html:10:      type=\"font/woff2\"\nfrontend/index.html:15:      href=\"/fonts/Pretendard-Regular.subset.woff2\"\nfrontend/index.html:16:      as=\"font\"\nfrontend/index.html:17:      type=\"font/woff2\"\nfrontend/src/components/Avatar.tsx:59:        \"inline-flex items-center justify-center rounded-full select-none font-semibold uppercase\",\nfrontend/src/components/Avatar.tsx:62:      style={{ width: size, height: size, fontSize: size * 0.5 }}\nfrontend/src/components/Button.tsx:8:  \"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 aria-invalid:border-destructive cursor-pointer\",\nfrontend/src/components/Common/FormInput.tsx:40:          <div className=\"text-foreground text-sm font-semibold mb-2\">\nfrontend/src/components/Common/Header.tsx:51:          <div className=\"font-bold text-2xl ml-5\">\nfrontend/src/components/Common/Header.tsx:83:            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\nfrontend/src/components/Common/Select.tsx:47:        <div className=\"text-foreground text-sm font-semibold mb-2\">\nfrontend/src/components/Common/Select.tsx:91:                          <div className=\"truncate text-sm font-medium\">\nfrontend/src/components/CompanyCard.tsx:10:      className={cn(\"text-lg font-bold text-[#2A2C35]\", className || \"\")}\nfrontend/src/components/Error/ErrorPage.tsx:29:          <div className=\"text-6xl font-bold text-center text-primary mb-6\">\nfrontend/src/components/Error/ErrorPage.tsx:34:        <h1 className=\"text-3xl font-bold text-gray-800\">{displayTitle}</h1>\nfrontend/src/components/Error/ErrorPage.tsx:49:            className=\"bg-primary text-white px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/Error/ErrorPage.tsx:57:              className=\"bg-primary text-white px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/Error/ErrorPage.tsx:67:            className=\"bg-white border border-gray-300 text-gray-700 px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/Error/ErrorPage.tsx:76:            className=\"bg-white border border-gray-300 text-gray-700 px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/GradientCard.tsx:100:          <h2 className=\"text-white text-xl font-bold pt-4 pb-4\">{corName}</h2>\nfrontend/src/components/GradientCard.tsx:104:              <p className=\"text-white font-semibold truncate\">{region}</p>\nfrontend/src/components/GradientCard.tsx:108:              <p className=\"text-white font-semibold\">{industryName}</p>\nfrontend/src/components/GradientCard.tsx:112:              <p className=\"text-white font-semibold\">{corSize}</p>\nfrontend/src/components/GradientCard.tsx:116:              <p className=\"text-white font-semibold\">{updatedAt}</p>\nfrontend/src/components/Modal.tsx:66:            <h2 className=\"text-xl font-bold text-foreground flex items-center\">\nfrontend/src/components/Modal.tsx:68:                <div className=\"text-red-500 bg-red-500/20 rounded-full w-7 h-7 flex items-center justify-center font-extrabold text-xl mr-2\">\nfrontend/src/components/Modal.tsx:72:                <div className=\"text-[#6F52E0] bg-[#6F52E0]/20 rounded-full w-7 h-7 flex items-center justify-center font-extrabold text-xl mr-2\">\nfrontend/src/components/ui/input.tsx:11:        \"file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input flex h-9 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 shadow-xs transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50\",\nfrontend/src/index.css:26:@font-face {\nfrontend/src/index.css:27:  font-family: \"LINESeedKR\";\nfrontend/src/index.css:28:  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\nfrontend/src/index.css:29:  font-weight: normal;\nfrontend/src/index.css:30:  font-style: normal;\nfrontend/src/index.css:31:  font-display: swap;\nfrontend/src/index.css:34:@font-face {\nfrontend/src/index.css:35:  font-family: \"NEXONLv1Gothic\";\nfrontend/src/index.css:36:  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\nfrontend/src/index.css:37:  font-weight: light;\nfrontend/src/index.css:38:  font-style: normal;\nfrontend/src/index.css:39:  font-display: swap;\nfrontend/src/index.css:42:@font-face {\nfrontend/src/index.css:43:  font-family: \"Pretendard\";\nfrontend/src/index.css:44:  font-weight: 700;\nfrontend/src/index.css:45:  font-display: swap;\nfrontend/src/index.css:46:  src: local(\"Pretendard Bold\"),\n\n[Showing results with pagination = limit: 60]"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "868ce2cb-88de-488e-85cf-49735bb17621",
+    "timestamp": "2026-12-18T11:37:50.301Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": ".claude/skills/issue-explainer/assets/template.html:22:    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n.claude/skills/issue-explainer/assets/template.html:25:  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n.claude/skills/issue-explainer/assets/template.html:26:  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n.claude/skills/issue-explainer/assets/template.html:27:  h3 { font-size: 16px; margin: 0 0 6px; }\n.claude/skills/issue-explainer/assets/template.html:28:  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n.claude/skills/issue-explainer/assets/template.html:31:  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n.claude/skills/issue-explainer/assets/template.html:36:  dt { color: var(--muted); font-size: 13px; }\n.claude/skills/issue-explainer/assets/template.html:40:  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n.claude/skills/issue-explainer/assets/template.html:47:  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n.claude/skills/issue-explainer/assets/template.html:51:  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n.claude/skills/issue-explainer/assets/template.html:52:  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n.claude/skills/issue-explainer/assets/template.html:57:    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n.claude/skills/issue-explainer/assets/template.html:61:  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\nfrontend/index.html:8:      href=\"/fonts/Pretendard-Bold.subset.woff2\"\nfrontend/index.html:9:      as=\"font\"\nfrontend/index.html:10:      type=\"font/woff2\"\nfrontend/index.html:15:      href=\"/fonts/Pretendard-Regular.subset.woff2\"\nfrontend/index.html:16:      as=\"font\"\nfrontend/index.html:17:      type=\"font/woff2\"\nfrontend/src/components/Avatar.tsx:59:        \"inline-flex items-center justify-center rounded-full select-none font-semibold uppercase\",\nfrontend/src/components/Avatar.tsx:62:      style={{ width: size, height: size, fontSize: size * 0.5 }}\nfrontend/src/components/Button.tsx:8:  \"inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium transition-all disabled:pointer-events-none disabled:opacity-50 [&_svg]:pointer-events-none [&_svg:not([class*='size-'])]:size-4 shrink-0 [&_svg]:shrink-0 outline-none focus-visible:border-ring focus-visible:ring-ring/50 focus-visible:ring-[3px] aria-invalid:ring-destructive/20 aria-invalid:border-destructive cursor-pointer\",\nfrontend/src/components/Common/FormInput.tsx:40:          <div className=\"text-foreground text-sm font-semibold mb-2\">\nfrontend/src/components/Common/Header.tsx:51:          <div className=\"font-bold text-2xl ml-5\">\nfrontend/src/components/Common/Header.tsx:83:            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\nfrontend/src/components/Common/Select.tsx:47:        <div className=\"text-foreground text-sm font-semibold mb-2\">\nfrontend/src/components/Common/Select.tsx:91:                          <div className=\"truncate text-sm font-medium\">\nfrontend/src/components/CompanyCard.tsx:10:      className={cn(\"text-lg font-bold text-[#2A2C35]\", className || \"\")}\nfrontend/src/components/Error/ErrorPage.tsx:29:          <div className=\"text-6xl font-bold text-center text-primary mb-6\">\nfrontend/src/components/Error/ErrorPage.tsx:34:        <h1 className=\"text-3xl font-bold text-gray-800\">{displayTitle}</h1>\nfrontend/src/components/Error/ErrorPage.tsx:49:            className=\"bg-primary text-white px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/Error/ErrorPage.tsx:57:              className=\"bg-primary text-white px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/Error/ErrorPage.tsx:67:            className=\"bg-white border border-gray-300 text-gray-700 px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/Error/ErrorPage.tsx:76:            className=\"bg-white border border-gray-300 text-gray-700 px-6 py-2 rounded-md font-medium\"\nfrontend/src/components/GradientCard.tsx:100:          <h2 className=\"text-white text-xl font-bold pt-4 pb-4\">{corName}</h2>\nfrontend/src/components/GradientCard.tsx:104:              <p className=\"text-white font-semibold truncate\">{region}</p>\nfrontend/src/components/GradientCard.tsx:108:              <p className=\"text-white font-semibold\">{industryName}</p>\nfrontend/src/components/GradientCard.tsx:112:              <p className=\"text-white font-semibold\">{corSize}</p>\nfrontend/src/components/GradientCard.tsx:116:              <p className=\"text-white font-semibold\">{updatedAt}</p>\nfrontend/src/components/Modal.tsx:66:            <h2 className=\"text-xl font-bold text-foreground flex items-center\">\nfrontend/src/components/Modal.tsx:68:                <div className=\"text-red-500 bg-red-500/20 rounded-full w-7 h-7 flex items-center justify-center font-extrabold text-xl mr-2\">\nfrontend/src/components/Modal.tsx:72:                <div className=\"text-[#6F52E0] bg-[#6F52E0]/20 rounded-full w-7 h-7 flex items-center justify-center font-extrabold text-xl mr-2\">\nfrontend/src/components/ui/input.tsx:11:        \"file:text-foreground placeholder:text-muted-foreground selection:bg-primary selection:text-primary-foreground dark:bg-input/30 border-input flex h-9 w-full min-w-0 rounded-md border bg-transparent px-3 py-1 shadow-xs transition-[color,box-shadow] outline-none file:inline-flex file:h-7 file:border-0 file:bg-transparent file:text-sm file:font-medium disabled:pointer-events-none disabled:cursor-not-allowed disabled:opacity-50\",\nfrontend/src/index.css:26:@font-face {\nfrontend/src/index.css:27:  font-family: \"LINESeedKR\";\nfrontend/src/index.css:28:  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\nfrontend/src/index.css:29:  font-weight: normal;\nfrontend/src/index.css:30:  font-style: normal;\nfrontend/src/index.css:31:  font-display: swap;\nfrontend/src/index.css:34:@font-face {\nfrontend/src/index.css:35:  font-family: \"NEXONLv1Gothic\";\nfrontend/src/index.css:36:  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\nfrontend/src/index.css:37:  font-weight: light;\nfrontend/src/index.css:38:  font-style: normal;\nfrontend/src/index.css:39:  font-display: swap;\nfrontend/src/index.css:42:@font-face {\nfrontend/src/index.css:43:  font-family: \"Pretendard\";\nfrontend/src/index.css:44:  font-weight: 700;\nfrontend/src/index.css:45:  font-display: swap;\nfrontend/src/index.css:46:  src: local(\"Pretendard Bold\"),",
+      "numLines": 60,
+      "totalLines": 309,
+      "appliedLimit": 60
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Q2WBprk5JKBrFxB8za26MX",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98BzWAXEteKkWRNtuAc",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01VpzT8Uu2gBawvK17JKUNd5",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3245,
+        "cache_read_input_tokens": 21312,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3245
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "bc3da170-6531-4bcb-a28b-9a676fc17b85",
+    "timestamp": "2026-12-18T11:37:51.345Z",
+    "request_id": "req_011Ci98BzShWQU4h5U3h1NYj",
+    "wire_tool_inputs": {
+      "toolu_01VpzT8Uu2gBawvK17JKUNd5": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01VpzT8Uu2gBawvK17JKUNd5",
+          "type": "tool_result",
+          "content": "1\t<!DOCTYPE html>\n2\t<html lang=\"kr\">\n3\t  <head>\n4\t    <meta charset=\"UTF-8\" />\n5\t    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />\n6\t    <link\n7\t      rel=\"preload\"\n8\t      href=\"/fonts/Pretendard-Bold.subset.woff2\"\n9\t      as=\"font\"\n10\t      type=\"font/woff2\"\n11\t      crossorigin\n12\t    />\n13\t    <link\n14\t      rel=\"preload\"\n15\t      href=\"/fonts/Pretendard-Regular.subset.woff2\"\n16\t      as=\"font\"\n17\t      type=\"font/woff2\"\n18\t      crossorigin\n19\t    />\n20\t    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n21\t    <meta\n22\t      name=\"description\"\n23\t      content=\"기업 분석부터 자기소개서 첨삭, 면접 대비까지! 취업에 필요한 모든 과정 전문가와 함께 준비하세요. 효과적인 전략으로 취업 성공을 앞당깁니다.\"\n24\t    />\n25\t    <title>Hello Job</title>\n26\t    <!-- Hotjar Tracking Code for Site 6401157 (name missing) -->\n27\t    <script>\n28\t      (function (h, o, t, j, a, r) {\n29\t        h.hj =\n30\t          h.hj ||\n31\t          function () {\n32\t            (h.hj.q = h.hj.q || []).push(arguments);\n33\t          };\n34\t        h._hjSettings = { hjid: 6401157, hjsv: 6 };\n35\t        a = o.getElementsByTagName(\"head\")[0];\n36\t        r = o.createElement(\"script\");\n37\t        r.async = 1;\n38\t        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;\n39\t        a.appendChild(r);\n40\t      })(window, document, \"https://static.hotjar.com/c/hotjar-\", \".js?sv=\");\n41\t    </script>\n42\t  </head>\n43\t  <body>\n44\t    <div id=\"root\"></div>\n45\t    <script type=\"module\" src=\"/src/main.tsx\"></script>\n46\t  </body>\n47\t</html>\n48\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "997e615e-cab4-44e0-a817-007f612a2287",
+    "timestamp": "2026-12-18T11:37:51.354Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+        "content": "<!DOCTYPE html>\n<html lang=\"kr\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />\n    <link\n      rel=\"preload\"\n      href=\"/fonts/Pretendard-Bold.subset.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link\n      rel=\"preload\"\n      href=\"/fonts/Pretendard-Regular.subset.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta\n      name=\"description\"\n      content=\"기업 분석부터 자기소개서 첨삭, 면접 대비까지! 취업에 필요한 모든 과정 전문가와 함께 준비하세요. 효과적인 전략으로 취업 성공을 앞당깁니다.\"\n    />\n    <title>Hello Job</title>\n    <!-- Hotjar Tracking Code for Site 6401157 (name missing) -->\n    <script>\n      (function (h, o, t, j, a, r) {\n        h.hj =\n          h.hj ||\n          function () {\n            (h.hj.q = h.hj.q || []).push(arguments);\n          };\n        h._hjSettings = { hjid: 6401157, hjsv: 6 };\n        a = o.getElementsByTagName(\"head\")[0];\n        r = o.createElement(\"script\");\n        r.async = 1;\n        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;\n        a.appendChild(r);\n      })(window, document, \"https://static.hotjar.com/c/hotjar-\", \".js?sv=\");\n    </script>\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script type=\"module\" src=\"/src/main.tsx\"></script>\n  </body>\n</html>\n",
+        "numLines": 48,
+        "startLine": 1,
+        "totalLines": 48
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01VpzT8Uu2gBawvK17JKUNd5",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98BzWAXEteKkWRNtuAc",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01TPKtFqZrK5FXib7rwuhvgR",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/index.css",
+            "limit": 80
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3245,
+        "cache_read_input_tokens": 21312,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3245
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "b7238a1c-bf74-4f0e-9bc3-d690fa9c5779",
+    "timestamp": "2026-12-18T11:37:51.750Z",
+    "request_id": "req_011Ci98BzShWQU4h5U3h1NYj",
+    "wire_tool_inputs": {
+      "toolu_01TPKtFqZrK5FXib7rwuhvgR": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/index.css",
+        "limit": 80
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01TPKtFqZrK5FXib7rwuhvgR",
+          "type": "tool_result",
+          "content": "1\t@import \"tailwindcss\";\n2\t@import \"tw-animate-css\";\n3\t@plugin \"@tailwindcss/typography\";\n4\t\n5\t@custom-variant dark (&: is(.dark *));\n6\t\n7\t/* 타이핑 애니메이션 스타일 */\n8\t.typing-demo {\n9\t  width: 320px;\n10\t  animation: typing1 1s steps(19), blink1 0.5s step-end 3 alternate forwards;\n11\t  white-space: nowrap;\n12\t  overflow: hidden;\n13\t  border-color: transparent;\n14\t}\n15\t.typing-demo-2 {\n16\t  width: 540px;\n17\t  animation: blink2 0.5s step-end infinite alternate,\n18\t    typing2 1s steps(22) forwards;\n19\t  animation-delay: 1.5s;\n20\t  white-space: nowrap;\n21\t  overflow: hidden;\n22\t  border-right: 3px solid;\n23\t  opacity: 0;\n24\t}\n25\t\n26\t@font-face {\n27\t  font-family: \"LINESeedKR\";\n28\t  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\n29\t  font-weight: normal;\n30\t  font-style: normal;\n31\t  font-display: swap;\n32\t}\n33\t\n34\t@font-face {\n35\t  font-family: \"NEXONLv1Gothic\";\n36\t  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\n37\t  font-weight: light;\n38\t  font-style: normal;\n39\t  font-display: swap;\n40\t}\n41\t\n42\t@font-face {\n43\t  font-family: \"Pretendard\";\n44\t  font-weight: 700;\n45\t  font-display: swap;\n46\t  src: local(\"Pretendard Bold\"),\n47\t    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n48\t}\n49\t\n50\t@font-face {\n51\t  font-family: \"Pretendard\";\n52\t  font-weight: 400;\n53\t  font-display: swap;\n54\t  src: local(\"Pretendard Regular\"),\n55\t    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n56\t}\n57\t\n58\t.font-pretendard {\n59\t  font-family: \"Pretendard\", sans-serif;\n60\t}\n61\t\n62\t.font-line {\n63\t  font-family: \"LINESeedKR\", sans-serif;\n64\t}\n65\t\n66\t.font-gothic {\n67\t  font-family: \"NEXONLv1Gothic\", sans-serif;\n68\t}\n69\t\n70\t@keyframes typing1 {\n71\t  from {\n72\t    width: 0;\n73\t  }\n74\t}\n75\t\n76\t@keyframes blink1 {\n77\t  50% {\n78\t    border-right: 3px solid;\n79\t  }\n80\t}"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "534846a8-1f3f-48be-8e0d-6a2f871f8be6",
+    "timestamp": "2026-12-18T11:37:51.758Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/index.css",
+        "content": "@import \"tailwindcss\";\n@import \"tw-animate-css\";\n@plugin \"@tailwindcss/typography\";\n\n@custom-variant dark (&: is(.dark *));\n\n/* 타이핑 애니메이션 스타일 */\n.typing-demo {\n  width: 320px;\n  animation: typing1 1s steps(19), blink1 0.5s step-end 3 alternate forwards;\n  white-space: nowrap;\n  overflow: hidden;\n  border-color: transparent;\n}\n.typing-demo-2 {\n  width: 540px;\n  animation: blink2 0.5s step-end infinite alternate,\n    typing2 1s steps(22) forwards;\n  animation-delay: 1.5s;\n  white-space: nowrap;\n  overflow: hidden;\n  border-right: 3px solid;\n  opacity: 0;\n}\n\n@font-face {\n  font-family: \"LINESeedKR\";\n  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\n  font-weight: normal;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"NEXONLv1Gothic\";\n  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\n  font-weight: light;\n  font-style: normal;\n  font-display: swap;\n}\n\n@font-face {\n  font-family: \"Pretendard\";\n  font-weight: 700;\n  font-display: swap;\n  src: local(\"Pretendard Bold\"),\n    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n}\n\n@font-face {\n  font-family: \"Pretendard\";\n  font-weight: 400;\n  font-display: swap;\n  src: local(\"Pretendard Regular\"),\n    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n}\n\n.font-pretendard {\n  font-family: \"Pretendard\", sans-serif;\n}\n\n.font-line {\n  font-family: \"LINESeedKR\", sans-serif;\n}\n\n.font-gothic {\n  font-family: \"NEXONLv1Gothic\", sans-serif;\n}\n\n@keyframes typing1 {\n  from {\n    width: 0;\n  }\n}\n\n@keyframes blink1 {\n  50% {\n    border-right: 3px solid;\n  }\n}",
+        "numLines": 80,
+        "startLine": 1,
+        "totalLines": 313
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01TPKtFqZrK5FXib7rwuhvgR",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98C6jxwuMbcdRpJz6JT",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "Preload paths differ from the CSS paths (`/fonts/` vs `/fonts/woff2-subset/`), so the preload doesn't match and the font is fetched twice. Check which files exist."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1956,
+        "cache_read_input_tokens": 24557,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1956
+        },
+        "output_tokens": 82,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "011782ec-70c8-47d9-b116-94ac628669dd",
+    "timestamp": "2026-12-18T11:37:52.951Z",
+    "request_id": "req_011Ci98C6fW6Arp4AyKMxaeq"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98C6jxwuMbcdRpJz6JT",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01QZuh9DkzcagfP9cp7a45zc",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend; find . -name \"Pretendard*\" -not -path \"./node_modules/*\""
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1956,
+        "cache_read_input_tokens": 24557,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1956
+        },
+        "output_tokens": 82,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "df2b92c0-864e-439f-b01c-ffca320cc229",
+    "timestamp": "2026-12-18T11:37:53.341Z",
+    "request_id": "req_011Ci98C6fW6Arp4AyKMxaeq",
+    "wire_tool_inputs": {
+      "toolu_01QZuh9DkzcagfP9cp7a45zc": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend; find . -name \"Pretendard*\" -not -path \"./node_modules/*\""
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01QZuh9DkzcagfP9cp7a45zc",
+          "type": "tool_result",
+          "content": "./public/fonts/woff2-subset/Pretendard-Bold.subset.woff2\n./public/fonts/woff2-subset/Pretendard-Regular.subset.woff2",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "4a481bb9-d6de-498c-83b7-27cd5536aa3d",
+    "timestamp": "2026-12-18T11:37:53.865Z",
+    "tool_use_result": {
+      "stdout": "./public/fonts/woff2-subset/Pretendard-Bold.subset.woff2\n./public/fonts/woff2-subset/Pretendard-Regular.subset.woff2",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01QZuh9DkzcagfP9cp7a45zc",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98CFngN2evBGYRPxRe5",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "The preload URLs point to files that don't exist, so I'll fix the paths."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 297,
+        "cache_read_input_tokens": 26513,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 297
+        },
+        "output_tokens": 47,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "8581c080-3020-4726-aa51-993b8d8025cf",
+    "timestamp": "2026-12-18T11:37:54.782Z",
+    "request_id": "req_011Ci98CFiiENEGQVoKFU1S7"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98CFngN2evBGYRPxRe5",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_018HXf24iR25nha4rqSHFs5F",
+          "name": "Edit",
+          "input": {
+            "replace_all": false,
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+            "old_string": "/fonts/Pretendard-Bold",
+            "new_string": "/fonts/woff2-subset/Pretendard-Bold"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 297,
+        "cache_read_input_tokens": 26513,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 297
+        },
+        "output_tokens": 47,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "f97df9c3-f7ab-478e-967b-37b71367643c",
+    "timestamp": "2026-12-18T11:37:55.452Z",
+    "request_id": "req_011Ci98CFiiENEGQVoKFU1S7",
+    "wire_tool_inputs": {
+      "toolu_018HXf24iR25nha4rqSHFs5F": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+        "old_string": "/fonts/Pretendard-Bold",
+        "new_string": "/fonts/woff2-subset/Pretendard-Bold"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_018HXf24iR25nha4rqSHFs5F",
+          "type": "tool_result",
+          "content": "The file /home/runner/work/Hello-Job/Hello-Job/frontend/index.html has been updated successfully. (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "2607bba6-480c-4e8f-9887-4aae7fc30709",
+    "timestamp": "2026-12-18T11:37:55.472Z",
+    "tool_use_result": {
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+      "oldString": "/fonts/Pretendard-Bold",
+      "newString": "/fonts/woff2-subset/Pretendard-Bold",
+      "originalFile": "<!DOCTYPE html>\n<html lang=\"kr\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />\n    <link\n      rel=\"preload\"\n      href=\"/fonts/Pretendard-Bold.subset.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link\n      rel=\"preload\"\n      href=\"/fonts/Pretendard-Regular.subset.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta\n      name=\"description\"\n      content=\"기업 분석부터 자기소개서 첨삭, 면접 대비까지! 취업에 필요한 모든 과정 전문가와 함께 준비하세요. 효과적인 전략으로 취업 성공을 앞당깁니다.\"\n    />\n    <title>Hello Job</title>\n    <!-- Hotjar Tracking Code for Site 6401157 (name missing) -->\n    <script>\n      (function (h, o, t, j, a, r) {\n        h.hj =\n          h.hj ||\n          function () {\n            (h.hj.q = h.hj.q || []).push(arguments);\n          };\n        h._hjSettings = { hjid: 6401157, hjsv: 6 };\n        a = o.getElementsByTagName(\"head\")[0];\n        r = o.createElement(\"script\");\n        r.async = 1;\n        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;\n        a.appendChild(r);\n      })(window, document, \"https://static.hotjar.com/c/hotjar-\", \".js?sv=\");\n    </script>\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script type=\"module\" src=\"/src/main.tsx\"></script>\n  </body>\n</html>\n",
+      "structuredPatch": [
+        {
+          "oldStart": 5,
+          "oldLines": 7,
+          "newStart": 5,
+          "newLines": 7,
+          "lines": [
+            "     <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />",
+            "     <link",
+            "       rel=\"preload\"",
+            "-      href=\"/fonts/Pretendard-Bold.subset.woff2\"",
+            "+      href=\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\"",
+            "       as=\"font\"",
+            "       type=\"font/woff2\"",
+            "       crossorigin"
+          ]
+        }
+      ],
+      "userModified": false,
+      "replaceAll": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_018HXf24iR25nha4rqSHFs5F",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98CFngN2evBGYRPxRe5",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01UdwACYFE2DzfPHcCYG4cXk",
+          "name": "Edit",
+          "input": {
+            "replace_all": false,
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+            "old_string": "/fonts/Pretendard-Regular",
+            "new_string": "/fonts/woff2-subset/Pretendard-Regular"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 297,
+        "cache_read_input_tokens": 26513,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 297
+        },
+        "output_tokens": 47,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "6c696b6a-236f-494a-94d9-dd96153570d2",
+    "timestamp": "2026-12-18T11:37:56.086Z",
+    "request_id": "req_011Ci98CFiiENEGQVoKFU1S7",
+    "wire_tool_inputs": {
+      "toolu_01UdwACYFE2DzfPHcCYG4cXk": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+        "old_string": "/fonts/Pretendard-Regular",
+        "new_string": "/fonts/woff2-subset/Pretendard-Regular"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01UdwACYFE2DzfPHcCYG4cXk",
+          "type": "tool_result",
+          "content": "The file /home/runner/work/Hello-Job/Hello-Job/frontend/index.html has been updated successfully. (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "8a1a7f7c-0ed7-43d2-a330-607460d62243",
+    "timestamp": "2026-12-18T11:37:56.094Z",
+    "tool_use_result": {
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/index.html",
+      "oldString": "/fonts/Pretendard-Regular",
+      "newString": "/fonts/woff2-subset/Pretendard-Regular",
+      "originalFile": "<!DOCTYPE html>\n<html lang=\"kr\">\n  <head>\n    <meta charset=\"UTF-8\" />\n    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />\n    <link\n      rel=\"preload\"\n      href=\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <link\n      rel=\"preload\"\n      href=\"/fonts/Pretendard-Regular.subset.woff2\"\n      as=\"font\"\n      type=\"font/woff2\"\n      crossorigin\n    />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <meta\n      name=\"description\"\n      content=\"기업 분석부터 자기소개서 첨삭, 면접 대비까지! 취업에 필요한 모든 과정 전문가와 함께 준비하세요. 효과적인 전략으로 취업 성공을 앞당깁니다.\"\n    />\n    <title>Hello Job</title>\n    <!-- Hotjar Tracking Code for Site 6401157 (name missing) -->\n    <script>\n      (function (h, o, t, j, a, r) {\n        h.hj =\n          h.hj ||\n          function () {\n            (h.hj.q = h.hj.q || []).push(arguments);\n          };\n        h._hjSettings = { hjid: 6401157, hjsv: 6 };\n        a = o.getElementsByTagName(\"head\")[0];\n        r = o.createElement(\"script\");\n        r.async = 1;\n        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;\n        a.appendChild(r);\n      })(window, document, \"https://static.hotjar.com/c/hotjar-\", \".js?sv=\");\n    </script>\n  </head>\n  <body>\n    <div id=\"root\"></div>\n    <script type=\"module\" src=\"/src/main.tsx\"></script>\n  </body>\n</html>\n",
+      "structuredPatch": [
+        {
+          "oldStart": 12,
+          "oldLines": 7,
+          "newStart": 12,
+          "newLines": 7,
+          "lines": [
+            "     />",
+            "     <link",
+            "       rel=\"preload\"",
+            "-      href=\"/fonts/Pretendard-Regular.subset.woff2\"",
+            "+      href=\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\"",
+            "       as=\"font\"",
+            "       type=\"font/woff2\"",
+            "       crossorigin"
+          ]
+        }
+      ],
+      "userModified": false,
+      "replaceAll": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01UdwACYFE2DzfPHcCYG4cXk",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98CFngN2evBGYRPxRe5",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Lxp5BFhv8aCjYTm5dbJmkq",
+          "name": "Write",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/solve.md",
+            "content": "## 원인\n`frontend/index.html`의 폰트 preload 경로(`/fonts/Pretendard-*.subset.woff2`)가 실제 파일 위치 및 `index.css`의 @font-face 경로(`/fonts/woff2-subset/...`)와 달랐습니다. 그래서 preload가 CSS 요청과 매칭되지 않아 요청이 두 번 나갔습니다. 해당 경로에는 파일도 없었습니다.\n\n## 수정\n- `frontend/index.html`: Bold/Regular preload href를 `/fonts/woff2-subset/Pretendard-*.subset.woff2` 로 변경했습니다.\n\n## 승인 기준\n- 폰트 요청 1회: preload URL이 @font-face URL과 같아졌고 `crossorigin`도 이미 있어서, 브라우저가 preload한 응답을 재사용합니다.\n- 글꼴 유지: CSS는 수정하지 않아 화면 글꼴은 그대로입니다.\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 297,
+        "cache_read_input_tokens": 26513,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 297
+        },
+        "output_tokens": 47,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "9bcfc974-ce69-49b2-a02e-717ffa89844f",
+    "timestamp": "2026-12-18T11:37:58.711Z",
+    "request_id": "req_011Ci98CFiiENEGQVoKFU1S7",
+    "wire_tool_inputs": {
+      "toolu_01Lxp5BFhv8aCjYTm5dbJmkq": {
+        "file_path": "/home/runner/work/_temp/cbm/solve.md",
+        "content": "## 원인\n`frontend/index.html`의 폰트 preload 경로(`/fonts/Pretendard-*.subset.woff2`)가 실제 파일 위치 및 `index.css`의 @font-face 경로(`/fonts/woff2-subset/...`)와 달랐습니다. 그래서 preload가 CSS 요청과 매칭되지 않아 요청이 두 번 나갔습니다. 해당 경로에는 파일도 없었습니다.\n\n## 수정\n- `frontend/index.html`: Bold/Regular preload href를 `/fonts/woff2-subset/Pretendard-*.subset.woff2` 로 변경했습니다.\n\n## 승인 기준\n- 폰트 요청 1회: preload URL이 @font-face URL과 같아졌고 `crossorigin`도 이미 있어서, 브라우저가 preload한 응답을 재사용합니다.\n- 글꼴 유지: CSS는 수정하지 않아 화면 글꼴은 그대로입니다.\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Lxp5BFhv8aCjYTm5dbJmkq",
+          "type": "tool_result",
+          "content": "File created successfully at: /home/runner/work/_temp/cbm/solve.md (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "59579748-d2d1-4e62-89d1-eb478d457cd5",
+    "timestamp": "2026-12-18T11:37:58.721Z",
+    "tool_use_result": {
+      "type": "create",
+      "filePath": "/home/runner/work/_temp/cbm/solve.md",
+      "content": "## 원인\n`frontend/index.html`의 폰트 preload 경로(`/fonts/Pretendard-*.subset.woff2`)가 실제 파일 위치 및 `index.css`의 @font-face 경로(`/fonts/woff2-subset/...`)와 달랐습니다. 그래서 preload가 CSS 요청과 매칭되지 않아 요청이 두 번 나갔습니다. 해당 경로에는 파일도 없었습니다.\n\n## 수정\n- `frontend/index.html`: Bold/Regular preload href를 `/fonts/woff2-subset/Pretendard-*.subset.woff2` 로 변경했습니다.\n\n## 승인 기준\n- 폰트 요청 1회: preload URL이 @font-face URL과 같아졌고 `crossorigin`도 이미 있어서, 브라우저가 preload한 응답을 재사용합니다.\n- 글꼴 유지: CSS는 수정하지 않아 화면 글꼴은 그대로입니다.\n",
+      "structuredPatch": [],
+      "originalFile": null,
+      "userModified": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Lxp5BFhv8aCjYTm5dbJmkq",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98Ccbpbqv2DHdG2mYwt",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "폰트 preload 경로가 틀려 있던 것이 원인이어서, `frontend/index.html`의 경로를 고쳤습니다. 브라우저에서 첫 로딩 네트워크 탭을 확인하거나 빌드·실행하지는 않았습니다.\n\n- **원인:** preload는 `/fonts/Pretendard-*.subset.woff2`를 가리켰습니다. 실제 파일과 `index.css`의 `@font-face`는 `/fonts/woff2-subset/` 아래에 있습니다. preload가 존재하지 않는 파일을 가리켜 CSS 요청과 맞지 않았고, 그래서 같은 폰트가 두 번 요청된 것으로 보입니다.\n- **수정:** Bold와 Regular preload의 `href`를 `/fonts/woff2-subset/Pretendard-*.subset.woff2`로 바꿨습니다.\n- **승인 기준:** preload URL이 `@font-face` URL과 같아졌고 `crossorigin`도 이미 있어서, 폰트 파일마다 요청이 한 번만 나가야 합니다. CSS는 건드리지 않아 화면 글꼴은 그대로입니다.\n\n원인·수정·승인 기준 설명은 `/home/runner/work/_temp/cbm/solve.md`에 썼습니다. 커밋과 push는 하지 않았습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1003,
+        "cache_read_input_tokens": 26810,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1003
+        },
+        "output_tokens": 485,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "uuid": "eb221530-c211-4a58-b29f-7c8e2e769818",
+    "timestamp": "2026-12-18T11:38:02.287Z",
+    "request_id": "req_011Ci98CcTe2kFaHEb4cCjJU"
+  },
+  {
+    "duration_api_ms": 17259,
+    "stop_reason": "end_turn",
+    "session_id": "7e39c5dc-49e2-4d9f-bc38-537c08f1e14c",
+    "total_cost_usd": 0.0824458,
+    "usage": {
+      "input_tokens": 12,
+      "cache_creation_input_tokens": 12435,
+      "cache_read_input_tokens": 135398,
+      "output_tokens": 1877,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 12435,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 485,
+          "cache_read_input_tokens": 26810,
+          "cache_creation_input_tokens": 1003,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 1003
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 12,
+        "outputTokens": 1877,
+        "cacheReadInputTokens": 135398,
+        "cacheCreationInputTokens": 12435,
+        "webSearchRequests": 0,
+        "costUSD": 0.0820738,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 12435,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 455,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.00037200000000000004,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 433,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 9,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "폰트 preload 경로가 틀려 있던 것이 원인이어서, `frontend/index.html`의 경로를 고쳤습니다. 브라우저에서 첫 로딩 네트워크 탭을 확인하거나 빌드·실행하지는 않았습니다.\n\n- **원인:** preload는 `/fonts/Pretendard-*.subset.woff2`를 가리켰습니다. 실제 파일과 `index.css`의 `@font-face`는 `/fonts/woff2-subset/` 아래에 있습니다. preload가 존재하지 않는 파일을 가리켜 CSS 요청과 맞지 않았고, 그래서 같은 폰트가 두 번 요청된 것으로 보입니다.\n- **수정:** Bold와 Regular preload의 `href`를 `/fonts/woff2-subset/Pretendard-*.subset.woff2`로 바꿨습니다.\n- **승인 기준:** preload URL이 `@font-face` URL과 같아졌고 `crossorigin`도 이미 있어서, 폰트 파일마다 요청이 한 번만 나가야 합니다. CSS는 건드리지 않아 화면 글꼴은 그대로입니다.\n\n원인·수정·승인 기준 설명은 `/home/runner/work/_temp/cbm/solve.md`에 썼습니다. 커밋과 push는 하지 않았습니다.",
+    "ttft_ms": 2020,
+    "type": "result",
+    "duration_ms": 15749,
+    "uuid": "7af590ef-83df-48dc-87e0-c61ce3292aa8",
+    "ttft_stream_ms": 1790,
+    "time_to_request_ms": 737,
+    "first_content_frame_ms": 1790,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "model_usage_since_last_result": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 12,
+        "outputTokens": 1877,
+        "cacheReadInputTokens": 135398,
+        "cacheCreationInputTokens": 12435,
+        "webSearchRequests": 0,
+        "costUSD": 0.0820738,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 0,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 12435,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1445,
+        "outputTokens": 455,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.00037200000000000004,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 433,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "written_at": "2026-12-18T11:38:02.295Z"
+  }
+]
