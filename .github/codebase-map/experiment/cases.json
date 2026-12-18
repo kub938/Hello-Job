@@ -1,0 +1,86 @@
+{
+  "_note": "실험 케이스. base 는 실제 수정 직전 커밋(case/<id> 브랜치), fix 는 실제로 고친 커밋(정답, 집계에만 사용). issue 는 실험용 이슈 번호.",
+  "readme_snapshot": "a10f9636aa7304ccc37afb6fccbfc7df88c0c989",
+  "cases": [
+    {
+      "id": "hj01",
+      "base": "9da03b70dc136509671869ae3d16ba275263e9c1",
+      "fix": [
+        "cb4760c5"
+      ],
+      "issue": 11
+    },
+    {
+      "id": "hj02",
+      "base": "5a757baed6341a876fc8645df68052d183bc99f4",
+      "fix": [
+        "82408288"
+      ],
+      "issue": 12
+    },
+    {
+      "id": "hj03",
+      "base": "3a357bb05b4122d700344991320dc8618d7f099e",
+      "fix": [
+        "b68cb365"
+      ],
+      "issue": 13
+    },
+    {
+      "id": "hj04",
+      "base": "b3f2173390e933c25557b4cc11239375305fdb53",
+      "fix": [
+        "869aa4ee"
+      ],
+      "issue": 14
+    },
+    {
+      "id": "hj05",
+      "base": "b68cb36510dad19348ca8a4458f0e0dab06efb5d",
+      "fix": [
+        "d9c5a279"
+      ],
+      "issue": 15
+    },
+    {
+      "id": "hj06",
+      "base": "cb8712cfe66b9247b9802aeca978ce7839e5b70a",
+      "fix": [
+        "999c830b"
+      ],
+      "issue": 16
+    },
+    {
+      "id": "hj07",
+      "base": "91bc03eabe5751dd611fd4b2e0108ae82ab92326",
+      "fix": [
+        "82a5965e"
+      ],
+      "issue": 17
+    },
+    {
+      "id": "hj08",
+      "base": "63dc4182f98b88613e530a557497b49bec2abe54",
+      "fix": [
+        "f1b58e8c"
+      ],
+      "issue": 18
+    },
+    {
+      "id": "hj09",
+      "base": "3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2",
+      "fix": [
+        "6aafbd2c"
+      ],
+      "issue": 19
+    },
+    {
+      "id": "hj10",
+      "base": "a10f9636aa7304ccc37afb6fccbfc7df88c0c989",
+      "fix": [
+        "66540c45"
+      ],
+      "issue": 20
+    }
+  ]
+}
