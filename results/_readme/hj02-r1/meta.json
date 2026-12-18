@@ -1,0 +1,15 @@
+{
+  "case": "hj02",
+  "phase": "readme",
+  "variant": "v1",
+  "rep": "1",
+  "base_sha": "5a757baed6341a876fc8645df68052d183bc99f4",
+  "run_id": "50287399808",
+  "workflow_seconds": 182,
+  "claude_outcome": "cancelled",
+  "build_before": "",
+  "build_after": "",
+  "branch": "",
+  "graph_seconds": "",
+  "graph_edges": ""
+}
