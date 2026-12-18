@@ -1,0 +1,1 @@
+{ "files": ["frontend/nginx.conf", "frontend/index.html", "frontend/src/api/instance.ts", "frontend/src/App.tsx", "frontend/src/hooks/sse.ts", "frontend/src/api/userAuth.ts", "frontend/src/style/fonts.css", "frontend/public/robots.txt", "frontend/vite.config.ts"] }

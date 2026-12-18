@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#hj09 Lighthouse 검사 시 404 에러가 콘솔에 찍혀요</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;
+    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;
+    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;
+      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;
+      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .card.hot { border-color: var(--hot); background: var(--hot-soft); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }
+  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }
+  .badge.role { color: var(--accent); background: var(--accent-soft); }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  dd ol, dd ul { margin: 0; padding-left: 20px; }
+  dd li + li { margin-top: 4px; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  pre code { background: none; padding: 0; display: block; }
+  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }
+  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }
+  .diagram { overflow-x: auto; }
+  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  .diagram svg text { fill: var(--text); font: 13px -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }
+  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .diagram .edge-label { fill: var(--muted); font-size: 11px; }
+  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }
+  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }
+  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }
+  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+  ol.flow li.hot { border-left-color: var(--hot); }
+  ol.flow li.hot::before { background: var(--hot); color: #fff; }
+  ul.files { padding-left: 18px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">
+    <span><a href="https://github.com/kub938/Hello-Job/issues">이슈 #hj09</a></span>
+    <span>작성 기준 커밋 <code>3cf4a97</code></span>
+    <span>2026-12-18</span>
+  </div>
+  <h1>Lighthouse 검사 시 404 에러가 콘솔에 찍혀요</h1>
+
+  <h2>이슈 요약</h2>
+  <div class="card">
+    <!-- 세 항목 모두 1~3문장. 수정안은 쓰지 않는다.
+         문제: 기대 동작과 실제 동작의 차이, 재현 조건 (이슈 본문 기준)
+         문제 원인: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 경로:라인 링크. 확인 못 한 부분은 추정 배지
+           원인이 하나면 문장, 여러 단계로 이어지면 <ol>, 독립 원인이 여러 개면 <ul>. 예:
+           <dd><ol><li>... <a href="...">경로:라인</a></li><li>...</li></ol></dd>
+         결과: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향 -->
+    <dl>
+      <dt>문제</dt><dd>배포 사이트를 Lighthouse로 검사하면 콘솔에 404 에러가 남아 Best Practices 점수가 깎인다. 어떤 요청이 404인지는 이슈에 적혀 있지 않다.</dd>
+      <dt>문제 원인</dt><dd><ul>
+<li>nginx는 존재하지 않는 경로에 <code>error_page 404 =200 /index.html</code>을 적용해 정적 404를 200으로 바꾼다. 그래서 <code>/assets</code>·이미지 요청은 보통 콘솔 404가 안 난다. <a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/nginx.conf#L16-L38"><code>nginx.conf:16-38</code></a></li>
+<li>코드에서 참조하는 <code>/favicon/*.png</code>, <code>/fonts/*</code>는 모두 <code>public/</code>에 있어 누락 파일은 찾지 못했다. <a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/index.html#L4-L4"><code>index.html:4-4</code></a> <a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/style/fonts.css#L3-L46"><code>src/style/fonts.css:3-46</code></a></li>
+<li>앱 시작 시 <code>/api/v1/auth/login</code>, 로그인 상태에서는 SSE <code>https://k12b105.p.ssafy.io/sse/subscribe</code>를 호출한다. 서버가 404를 돌려주거나 axios 인터셉터가 <code>console.error</code>를 남기면 Lighthouse에 잡힌다. <a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/App.tsx#L20-L30"><code>src/App.tsx:20-30</code></a> <a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/hooks/sse.ts#L20-L28"><code>src/hooks/sse.ts:20-28</code></a> <span class="badge guess">추정</span></li>
+<li>Hotjar 외부 스크립트(<code>static.hotjar.com</code>)가 내부적으로 요청하는 리소스가 404일 가능성. <a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/index.html#L11-L23"><code>index.html:11-23</code></a> <span class="badge guess">추정</span></li>
+</ul></dd>
+      <dt>결과</dt><dd>Lighthouse Best Practices의 "브라우저 콘솔에 기록된 오류" 항목이 감점되어 점수가 낮아진다. 사용자 기능에는 영향이 없다.</dd>
+    </dl>
+  </div>
+
+  <h2>연관 모듈 지도</h2>
+  <div class="card diagram">
+    <svg viewBox="0 0 760 230" role="img" aria-label="모듈 관계도">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+<g class="node"><rect x="10" y="85" width="130" height="50" rx="8"/><text x="75" y="115" text-anchor="middle">index.html</text></g>
+<path class="edge" d="M140,110 L190,110" marker-end="url(#arrow)"/>
+<g class="node"><rect x="190" y="85" width="130" height="50" rx="8"/><text x="255" y="115" text-anchor="middle">main.tsx</text></g>
+<path class="edge" d="M320,110 L370,110" marker-end="url(#arrow)"/>
+<g class="node"><rect x="370" y="85" width="130" height="50" rx="8"/><text x="435" y="115" text-anchor="middle">App.tsx</text></g>
+<path class="edge" d="M500,95 L560,45" marker-end="url(#arrow)"/>
+<g class="node hot"><rect x="560" y="20" width="190" height="50" rx="8"/><text x="655" y="50" text-anchor="middle">api/instance.ts (authApi)</text></g>
+<path class="edge" d="M500,125 L560,175" marker-end="url(#arrow)"/>
+<g class="node hot"><rect x="560" y="150" width="190" height="50" rx="8"/><text x="655" y="180" text-anchor="middle">hooks/sse.ts</text></g>
+<g class="node hot"><rect x="10" y="170" width="170" height="50" rx="8"/><text x="95" y="200" text-anchor="middle">nginx.conf (404 처리)</text></g>
+<path class="edge" d="M75,135 L75,170" marker-end="url(#arrow)"/>
+</svg>
+    <!--
+    <svg viewBox="0 0 720 200" role="img" aria-label="모듈 관계도">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <g class="node"><rect x="20" y="70" width="150" height="50" rx="8"/><text x="95" y="100" text-anchor="middle">main.tsx</text></g>
+      <path class="edge" d="M170,95 L270,95" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="220" y="88" text-anchor="middle">render</text>
+      <g class="node hot"><rect x="270" y="70" width="150" height="50" rx="8"/><text x="345" y="100" text-anchor="middle">App.tsx</text></g>
+    </svg>
+    -->
+    <div class="legend"><span class="swatch"></span>빨간색 칸 = 이슈 발생 지점</div>
+  </div>
+
+  <h2>동작 흐름</h2>
+  <div class="card">
+    <ol class="flow">
+<li>Lighthouse가 배포 URL을 로드 → nginx가 <code>index.html</code> 응답</li>
+<li>브라우저가 favicon, 폰트, JS 번들, Hotjar 스크립트를 요청</li>
+<li><code>main.tsx</code>가 라우터를 렌더하고 <code>App</code>이 마운트됨</li>
+<li><code>App</code>의 <code>useEffect</code>가 <code>GET /api/v1/auth/login</code> 호출 (비로그인이면 401 → refresh 시도)</li>
+<li class="hot">이 단계들 중 어느 한 요청이 404 → 콘솔에 오류 기록 <span class="badge hot">증상 발생</span> <span class="badge guess">추정: 어느 요청인지 미확인</span></li>
+</ol>
+    <!--
+    <ol class="flow">
+      <li>사용자가 입력창에 글자를 입력한다 → <code>onChange</code></li>
+      <li class="hot">... 여기서 기대와 다르게 동작 <span class="badge hot">증상 발생</span></li>
+    </ol>
+    -->
+  </div>
+
+  <h2>모듈별 상세 동작</h2>
+  <div class="card hot"><h3><code>frontend/nginx.conf</code> <span class="badge role">서버 설정</span> <span class="badge hot">이슈 후보</span></h3><dl><dt>역할</dt><dd>정적 파일 서빙, SPA 폴백</dd><dt>동작</dt><dd><code>/assets/</code>와 확장자 기반 location은 <code>=404</code>. 그 외는 <code>try_files</code>로 index.html. 전역 <code>error_page 404 =200 /index.html</code></dd><dt>이슈 관계</dt><dd>location 안의 <code>try_files ... =404</code>는 error_page의 영향을 받아 200으로 바뀌는 것으로 보이나 실제 응답은 미확인 <span class="badge guess">추정</span></dd></dl><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/nginx.conf#L10-L38"><code>nginx.conf:10-38</code></a></div>
+<div class="card"><h3><code>frontend/index.html</code> <span class="badge role">진입 HTML</span></h3><dl><dt>역할</dt><dd>favicon, Hotjar 외부 스크립트, <code>main.tsx</code> 로드</dd><dt>이슈 관계</dt><dd>참조 파일(<code>/favicon/favicon-96x96.png</code>)은 public에 존재함. Hotjar 쪽 요청은 추정 후보 <span class="badge guess">추정</span></dd></dl><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/index.html#L4-L23"><code>index.html:4-23</code></a></div>
+<div class="card hot"><h3><code>frontend/src/App.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 후보</span></h3><dl><dt>역할</dt><dd>루트 레이아웃, 로그인 확인, SSE 연결 트리거</dd><dt>동작</dt><dd>마운트 시 <code>userAuthApi.getLoginUserInfo()</code> 호출, 성공/실패로 <code>isLoggedIn</code> 설정</dd><dt>이슈 관계</dt><dd>Lighthouse 로드 때 항상 실행되는 API 호출. 응답 코드가 404인지는 미확인 <span class="badge guess">추정</span></dd></dl><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/App.tsx#L20-L32"><code>src/App.tsx:20-32</code></a></div>
+<div class="card hot"><h3><code>frontend/src/api/instance.ts</code> <span class="badge role">API 클라이언트</span> <span class="badge hot">이슈 후보</span></h3><dl><dt>역할</dt><dd>axios 인스턴스와 응답 인터셉터</dd><dt>동작</dt><dd>401은 refresh 재시도, 404·기타 오류는 <code>console.error</code> 출력</dd><dt>이슈 관계</dt><dd>Lighthouse는 console.error도 콘솔 오류로 집계한다. 401 처리 경로에서도 console.error가 남는다.</dd></dl><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/api/instance.ts#L100-L170"><code>src/api/instance.ts:100-170</code></a></div>
+<div class="card"><h3><code>frontend/src/hooks/sse.ts</code> <span class="badge role">훅</span></h3><dl><dt>역할</dt><dd>로그인 시 <code>EventSource</code>로 SSE 구독</dd><dt>이슈 관계</dt><dd>Lighthouse는 비로그인이라 실행되지 않을 가능성이 높다.</dd></dl><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/hooks/sse.ts#L14-L28"><code>src/hooks/sse.ts:14-28</code></a></div>
+<div class="card"><h3><code>frontend/src/style/fonts.css, public/</code> <span class="badge role">정적 자산</span></h3><dl><dt>역할</dt><dd><code>/fonts/*</code> woff2 로드</dd><dt>이슈 관계</dt><dd>참조 파일이 모두 public에 존재함을 확인함</dd></dl><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/style/fonts.css#L1-L46"><code>src/style/fonts.css:1-46</code></a></div>
+  <!--
+  <div class="card hot">
+    <h3><code>src/App.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>...</dd>
+      <dt>입력</dt><dd>props / 이벤트 / 인자</dd>
+      <dt>동작</dt><dd>상태 변경, effect, 비동기 호출 등 내부 처리</dd>
+      <dt>출력</dt><dd>렌더 결과 / 반환값 / 부수효과</dd>
+      <dt>이슈 관계</dt><dd>... <span class="badge guess">추정</span></dd>
+    </dl>
+    <pre><code><span class="ln">14</span>useEffect(() =&gt; {
+<span class="hl"><span class="ln">15</span>  fetch(url)</span>
+<span class="ln">16</span>}, [])</code></pre>
+    <a href="https://github.com/OWNER/REPO/blob/SHA/src/App.tsx#L14-L16">src/App.tsx:14-16</a>
+  </div>
+  -->
+
+  <h2>추가로 확인할 점</h2>
+  <!-- 코드만으로 확인하지 못한 것, 재현 환경 의존 요소, 열린 질문. 없으면 섹션 삭제. -->
+  <ul>
+    <li>먼저 Lighthouse 결과나 DevTools Network 탭에서 상태 코드가 404인 요청의 URL을 확인해야 한다. 코드만으로는 특정할 수 없었다.</li>
+  </ul>
+
+  <h2>참고 파일</h2>
+  <ul class="files">
+    <li><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/nginx.conf"><code>frontend/nginx.conf</code></a> — 404 처리</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/index.html"><code>frontend/index.html</code></a> — 정적 참조·Hotjar</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/App.tsx"><code>frontend/src/App.tsx</code></a> — 시작 시 API 호출</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/3cf4a971e6d7b4f55aa0d591ab25590ecbf110f2/frontend/src/api/instance.ts"><code>frontend/src/api/instance.ts</code></a> — 오류 로깅</li>
+  </ul>
+
+  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>
+</main>
+</body>
+</html>
