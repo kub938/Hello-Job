@@ -1,0 +1,2 @@
+frontend/src/components/Error/ErrorPage.tsx
+frontend/src/components/Error/RenderErrorHandler.tsx
