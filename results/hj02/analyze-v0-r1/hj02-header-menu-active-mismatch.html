@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#hj02 헤더 메뉴의 현재 페이지 표시(글자색)가 실제 페이지와 달라요</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;
+    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;
+    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;
+      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;
+      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .card.hot { border-color: var(--hot); background: var(--hot-soft); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }
+  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }
+  .badge.role { color: var(--accent); background: var(--accent-soft); }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  dd ol, dd ul { margin: 0; padding-left: 20px; }
+  dd li + li { margin-top: 4px; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  pre code { background: none; padding: 0; display: block; }
+  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }
+  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }
+  .diagram { overflow-x: auto; }
+  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  .diagram svg text { fill: var(--text); font: 13px -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }
+  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .diagram .edge-label { fill: var(--muted); font-size: 11px; }
+  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }
+  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }
+  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }
+  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+  ol.flow li.hot { border-left-color: var(--hot); }
+  ol.flow li.hot::before { background: var(--hot); color: #fff; }
+  ul.files { padding-left: 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid var(--border); padding: 6px 10px; text-align: left; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">
+    <span>이슈 #hj02 (<code>case/hj02</code>)</span>
+    <span>작성 기준 커밋 <code>5a757ba</code></span>
+    <span>2026-12-18</span>
+  </div>
+  <h1>헤더 메뉴의 현재 페이지 표시(글자색)가 실제 페이지와 달라요</h1>
+
+  <h2>이슈 요약</h2>
+  <div class="card">
+    <dl>
+      <dt>문제</dt><dd>헤더에서 지금 보는 페이지의 메뉴만 강조(<code>text-accent</code>)돼야 하는데, 하위 페이지에서 강조가 빠지거나 <code>/cover-letter</code> 자체에서는 강조되지 않고, 다른 메뉴가 강조되기도 한다.</dd>
+      <dt>문제 원인</dt>
+      <dd>
+        <p style="margin:0 0 6px">세 메뉴가 각자 다른 방식으로 경로를 비교하고, 그 방식이 모두 어긋나 있다.</p>
+        <ul>
+          <li>기업/직무분석: <code>===</code> 정확 일치만 비교해 <code>/job-research/:id</code>, <code>/corporate-research/:id</code> 에서는 강조되지 않는다. <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/Common/Header.tsx#L87-L88">Header.tsx:87-88</a></li>
+          <li>자기소개서: <code>A || (B &amp;&amp; "text-accent ")</code> 의 연산자 우선순위 문제. 정확히 <code>/cover-letter</code> 이면 <code>A</code>가 <code>true</code>라 클래스가 문자열 <code>"true"</code>가 되어 강조가 안 되고, <code>includes("cover-letter")</code> 는 <code>/interview/cover-letter</code>, <code>/mypage/cover-letter-list</code> 까지 잡아 잘못 강조한다. <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/Common/Header.tsx#L91-L98">Header.tsx:91-98</a></li>
+          <li>면접: <code>=== "/interview"</code> 정확 일치만 비교해 <code>/interview/select</code> 등 하위 경로에서는 강조되지 않는다. <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/Common/Header.tsx#L99-L107">Header.tsx:99-107</a></li>
+          <li>공통: 조건이 거짓이면 클래스가 문자열 <code>"false"</code>로 들어간다(동작에는 무해하나 지저분함). <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/Common/Header.tsx#L16">Header.tsx:16</a></li>
+        </ul>
+      </dd>
+      <dt>결과</dt><dd>사용자가 자기소개서 첫 화면·분석 상세·면접 하위 화면에 있어도 현재 위치 표시가 없거나 엉뚱한 메뉴(예: 면접 자기소개서 선택 화면에서 "자기소개서")가 강조돼 내비게이션 단서가 틀린다.</dd>
+    </dl>
+  </div>
+
+  <h2>연관 모듈 지도</h2>
+  <div class="card diagram">
+    <svg viewBox="0 0 760 230" role="img" aria-label="모듈 관계도">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <g class="node"><rect x="10" y="20" width="150" height="46" rx="8"/><text x="85" y="48" text-anchor="middle">routes.tsx</text></g>
+      <g class="node"><rect x="10" y="150" width="150" height="46" rx="8"/><text x="85" y="178" text-anchor="middle">Home.tsx</text></g>
+      <g class="node"><rect x="230" y="20" width="170" height="46" rx="8"/><text x="315" y="48" text-anchor="middle">DefaultLayout.tsx</text></g>
+      <g class="node"><rect x="230" y="85" width="170" height="46" rx="8"/><text x="315" y="113" text-anchor="middle">StandardLayout.tsx</text></g>
+      <g class="node hot"><rect x="480" y="85" width="170" height="60" rx="8"/><text x="565" y="112" text-anchor="middle">Header.tsx</text><text x="565" y="131" text-anchor="middle" font-size="11">nowPath 비교</text></g>
+      <g class="node"><rect x="480" y="175" width="170" height="46" rx="8"/><text x="565" y="203" text-anchor="middle">react-router useLocation</text></g>
+      <path class="edge" d="M160,43 L230,43" marker-end="url(#arrow)"/>
+      <path class="edge" d="M85,66 L85,100 L230,108" marker-end="url(#arrow)"/>
+      <path class="edge" d="M400,43 L540,43 L540,85" marker-end="url(#arrow)"/>
+      <path class="edge" d="M400,108 L480,112" marker-end="url(#arrow)"/>
+      <path class="edge" d="M160,173 L440,173 L440,125 L480,120" marker-end="url(#arrow)"/>
+      <path class="edge" d="M565,175 L565,145" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="195" y="38" text-anchor="middle">layout</text>
+      <text class="edge-label" x="610" y="165">pathname</text>
+    </svg>
+    <div class="legend"><span class="swatch"></span>빨간색 칸 = 이슈 발생 지점</div>
+  </div>
+
+  <h2>동작 흐름</h2>
+  <div class="card">
+    <ol class="flow">
+      <li>사용자가 <code>/cover-letter</code> 로 이동한다 → <code>routes.tsx</code> 에서 <code>DefaultLayout</code> 아래 <code>CoverLetterAnalysis</code> 렌더.</li>
+      <li><code>DefaultLayout</code> 이 <code>Header</code> 를 렌더하고, <code>Header</code> 는 <code>useLocation().pathname</code> 을 <code>nowPath</code> 로 읽는다.</li>
+      <li class="hot">자기소개서 <code>li</code>: <code>nowPath === "/cover-letter"</code> 가 <code>true</code> → 템플릿 결과 <code>"true"</code>, <code>text-accent</code> 없음 <span class="badge hot">증상: 강조 안 됨</span></li>
+      <li>사용자가 면접 → 자기소개서 선택(<code>/interview/cover-letter</code>)으로 이동한다.</li>
+      <li class="hot"><code>includes("cover-letter")</code> 가 <code>true</code> → "자기소개서"가 강조된다. 면접 <code>li</code> 는 정확 일치가 아니라 강조 안 됨 <span class="badge hot">증상: 엉뚱한 메뉴 강조</span></li>
+      <li class="hot"><code>/corporate-research/:id</code> 로 이동하면 기업/직무분석도 정확 일치 실패로 강조 안 됨 <span class="badge hot">증상</span></li>
+    </ol>
+  </div>
+
+  <h2>모듈별 상세 동작</h2>
+
+  <div class="card hot">
+    <h3><code>frontend/src/components/Common/Header.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>상단 헤더. 로고, 세 개의 메뉴, 로그인/내 정보 버튼을 그린다. <code>isMinimize</code> 가 true면 메뉴 없이 토큰·정보 버튼만 보여준다(홈).</dd>
+      <dt>입력</dt><dd>props <code>isMinimize</code>, <code>useLocation().pathname</code>, 로그인 스토어 상태.</dd>
+      <dt>동작</dt><dd>렌더 때마다 <code>nowPath</code> 를 <code>pathName</code> 배열과 비교해 <code>li</code> 의 <code>className</code> 문자열을 템플릿 리터럴로 만든다. 상태 없이 렌더마다 계산된다.</dd>
+      <dt>출력</dt><dd>메뉴 <code>li</code> 3개. 기본색은 <code>text-text-disabled</code>(부모 <code>ul</code>), 강조는 <code>text-accent</code>.</dd>
+      <dt>이슈 관계</dt><dd>세 메뉴의 비교 방식이 서로 달라 위 원인이 생긴다. 면접 메뉴는 <code>Link</code> 없이 <code>alert</code> 만 띄우는 버튼이라 이동 자체는 일어나지 않지만, URL 직접 입력·다른 경로로 <code>/interview/*</code> 에 들어오면 같은 문제가 생긴다.</dd>
+    </dl>
+    <pre><code><span class="ln">16</span>const pathName = ["/corporate-search", "/cover-letter", "/interview"];
+<span class="ln">87</span>&lt;li className={`${nowPath === pathName[0] &amp;&amp; "text-accent "}`}&gt;
+<span class="hl"><span class="ln">92</span>className={`${</span>
+<span class="hl"><span class="ln">93</span>  nowPath === pathName[1] ||</span>
+<span class="hl"><span class="ln">94</span>  (nowPath.includes("cover-letter") &amp;&amp; "text-accent ")</span>
+<span class="ln">95</span>}`}
+<span class="hl"><span class="ln">103</span>className={`${nowPath === pathName[2] &amp;&amp; "text-accent "}`}</span></code></pre>
+    <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/Common/Header.tsx#L87-L107">Header.tsx:87-107</a>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/routes/routes.tsx</code> <span class="badge role">라우터</span></h3>
+    <dl>
+      <dt>역할</dt><dd>URL → 페이지 매핑. 어떤 경로들이 각 메뉴의 "하위 페이지"인지 정의한다.</dd>
+      <dt>동작</dt><dd><code>cover-letter</code>(+ <code>select-job</code> 등), <code>corporate-search</code>, <code>job-research/:id</code>, <code>corporate-research/:id</code>, <code>interview</code> 와 그 하위(<code>result</code>, <code>select</code>, <code>cover-letter</code>, <code>:category</code> 등)가 <code>DefaultLayout</code> 아래에 있고, <code>cover-letter/:id</code> 는 <code>StandardLayout</code> 아래에 있다.</dd>
+      <dt>이슈 관계</dt><dd>하위 경로가 접두사 규칙(<code>/interview/…</code>)만으로 묶이지 않는다. <code>/interview/cover-letter</code> 는 면접 소속인데 문자열에 <code>cover-letter</code> 가 들어 있고, <code>job-research</code>·<code>corporate-research</code> 는 <code>corporate-search</code> 접두사를 공유하지 않는다. 또 <code>/mypage/cover-letter-list</code> 도 <code>includes</code> 에 걸린다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/routes/routes.tsx#L70-L150">routes.tsx:70-150</a>
+  </div>
+
+  <div class="card">
+    <h3><code>DefaultLayout.tsx</code> / <code>StandardLayout.tsx</code> <span class="badge role">레이아웃</span></h3>
+    <dl>
+      <dt>역할</dt><dd>두 레이아웃 모두 <code>&lt;Header /&gt;</code> 를 (props 없이) 렌더한다. <code>Home.tsx</code> 는 <code>isMinimize</code> 로 따로 렌더한다.</dd>
+      <dt>이슈 관계</dt><dd>경로 정보를 Header에 넘기지 않으므로 Header가 직접 <code>useLocation</code> 으로 판단한다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/layouts/DefaultLayout.tsx#L7">DefaultLayout.tsx:7</a>
+  </div>
+
+  <h2>추가로 확인할 점</h2>
+  <ul>
+    <li><code>/mypage/*</code>, <code>/cover-letter/:id</code> 에서 어느 메뉴를 강조해야 하는지는 이슈에 명시되지 않았다(<code>/cover-letter/:id</code> 는 자기소개서 하위로 보는 것이 자연스러움 <span class="badge guess">추정</span>).</li>
+    <li><code>text-accent</code> 와 <code>text-text-disabled</code> 의 실제 색 대비는 <code>index.css</code> 의 테마 변수 값에 의존하며 이번에 렌더로 확인하지 않았다.</li>
+    <li><code>Header.tsx:33</code> 의 <code>console.log(location)</code> 는 렌더마다 출력되는 디버그 코드다.</li>
+  </ul>
+
+  <h2>참고 파일</h2>
+  <ul class="files">
+    <li><a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/Common/Header.tsx"><code>frontend/src/components/Common/Header.tsx</code></a> — 메뉴 강조 로직</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/routes/routes.tsx"><code>frontend/src/routes/routes.tsx</code></a> — 경로 구조</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/layouts/DefaultLayout.tsx"><code>frontend/src/components/layouts/DefaultLayout.tsx</code></a> — Header 렌더</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/components/layouts/StandardLayout.tsx"><code>frontend/src/components/layouts/StandardLayout.tsx</code></a> — Header 렌더</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/5a757baed6341a876fc8645df68052d183bc99f4/frontend/src/pages/Home/Home.tsx"><code>frontend/src/pages/Home/Home.tsx</code></a> — 최소화 Header 사용</li>
+  </ul>
+
+  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>
+</main>
+</body>
+</html>
