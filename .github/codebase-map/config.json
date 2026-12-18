@@ -11,6 +11,7 @@
   "rerun_label": "explain",
   "branch_issue_pattern": "(?:^|/)(?:issue-?)?(\\d+)(?:-|$)",
   "pages_base_url": "https://kub938.github.io/Hello-Job",
+  "docs_branch": "issue-docs",
   "module_depth": 0,
   "ignore_patterns": [
     "**/*.jpg",

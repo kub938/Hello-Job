@@ -6,8 +6,10 @@ name: Claude Issue Explainer
 #  - 'explain' 라벨이나 수동 실행은 문서가 있어도 다시 만든다
 #  1) Claude가 issue-explainer 스킬로 설명 HTML(docs/issues/)과 예측 파일 목록(manifest)을 만든다
 #  2) HTML에 측정용 블록(열람 기록 · 피드백 투표)을 넣고 manifest를 측정 저장소로 보낸다
-#  3) main에 커밋 → GitHub Pages(main /docs)로 서비스 → 이슈에 Pages 링크와 요약 댓글
+#  3) 문서 전용 브랜치(config.json 의 docs_branch, 기본 issue-docs)에 커밋 → GitHub Pages(main /docs)로 서비스 → 이슈에 Pages 링크와 요약 댓글
 # 커밋 · push · 댓글은 Claude가 아니라 워크플로가 한다 (측정 블록이 빠지지 않게 하기 위해)
+# 문서를 master 가 아닌 별도 브랜치에 두는 이유: master 는 규칙(required check 'build')으로 직접 push 가 막혀 있고,
+# 분석 문서가 코드 히스토리에 쌓이지 않게 하기 위해. GitHub Pages 는 이 브랜치의 /docs 를 서비스한다.
 
 on:
   issues:
@@ -63,7 +65,9 @@ jobs:
             echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
 
-          if ls docs/issues/${ISSUE_NUMBER}-*.html > /dev/null 2>&1; then
+          DOCS_BRANCH="$(jq -r '.docs_branch // "issue-docs"' "$CONFIG")"
+          if git fetch -q origin "$DOCS_BRANCH" 2>/dev/null && \
+             git ls-tree --name-only "origin/$DOCS_BRANCH" docs/issues/ | grep -q "^docs/issues/${ISSUE_NUMBER}-.*\.html$"; then
             echo "이슈 #${ISSUE_NUMBER} 설명 문서가 이미 있음 → 건너뜀 (다시 만들려면 '$RERUN' 라벨)"
             echo "run=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
@@ -119,18 +123,31 @@ jobs:
           echo "path=$DOC" >> "$GITHUB_OUTPUT"
           echo "### $KEY → $DOC" >> "$GITHUB_STEP_SUMMARY"
 
-      - name: main에 커밋 · push
+      - name: 문서 브랜치에 커밋 · push
         if: steps.gate.outputs.run == 'true'
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add "${{ steps.doc.outputs.path }}"
-          git commit -m "docs: explain issue #${ISSUE_NUMBER}" || { echo "변경 없음"; exit 0; }
+          BR="$(jq -r '.docs_branch // "issue-docs"' .github/codebase-map/config.json)"
+          DOC="${{ steps.doc.outputs.path }}"
+          SITE="$RUNNER_TEMP/site"
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # 문서 브랜치를 별도 폴더(worktree)로 연다. 없으면 코드 없이 문서만 담는 빈 브랜치로 만든다
+          if git fetch -q origin "$BR" 2>/dev/null; then
+            git worktree add -q -B "$BR" "$SITE" "origin/$BR"
+          else
+            git worktree add -q --orphan -b "$BR" "$SITE"
+          fi
+          mkdir -p "$SITE/docs/issues"
+          cp "$DOC" "$SITE/$DOC"
+          touch "$SITE/docs/.nojekyll"   # Pages 의 Jekyll 처리 건너뛰기
+          cd "$SITE"
+          git add -A docs
+          git commit -q -m "docs: explain issue #${ISSUE_NUMBER}" || { echo "변경 없음"; exit 0; }
           # 동시에 여러 이슈가 올라와도 push 충돌이 나지 않게 재시도
-          for attempt in 1 2 3 4 5; do
-            if git push origin HEAD:${{ github.event.repository.default_branch }}; then exit 0; fi
-            git pull --rebase origin ${{ github.event.repository.default_branch }}
-            sleep $((attempt * 3))
+          for attempt in 1 2 3 4 5 6; do
+            if git push -q origin "HEAD:$BR"; then exit 0; fi
+            git pull -q --rebase origin "$BR"
+            sleep $((attempt * 3 + RANDOM % 5))
           done
           echo "push 실패" && exit 1
 
