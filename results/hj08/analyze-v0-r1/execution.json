@@ -1,0 +1,1534 @@
+[
+  {
+    "type": "system",
+    "subtype": "init",
+    "cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "tools": [
+      "Task",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DesignSync",
+      "Edit",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "PushNotification",
+      "Read",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SendMessage",
+      "Skill",
+      "TaskStop",
+      "ToolSearch",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Write"
+    ],
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "permissionMode": "auto",
+    "slash_commands": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring",
+      "advisor",
+      "agents",
+      "auto-mode-setup",
+      "autocompact",
+      "clear",
+      "color",
+      "compact",
+      "config",
+      "output-style",
+      "context",
+      "effort",
+      "fast",
+      "focus",
+      "heapdump",
+      "init",
+      "mcp",
+      "import",
+      "model",
+      "__remote-workflow",
+      "workflow-launch-exec",
+      "reload-plugins",
+      "reload-skills",
+      "rename",
+      "ultrareview",
+      "security-review",
+      "usage",
+      "insights",
+      "recap",
+      "skill-doctor",
+      "goal",
+      "design-consent",
+      "design-revoke",
+      "list-agents",
+      "team-onboarding"
+    ],
+    "terminal_slash_commands": [
+      "doctor",
+      "color",
+      "focus",
+      "reload-plugins"
+    ],
+    "apiKeySource": "none",
+    "claude_code_version": "2.1.345",
+    "output_style": "default",
+    "agents": [
+      "claude",
+      "claude-code-guide",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "skills": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-telemetry",
+        "path": "builtin",
+        "source": "cc-plugin-telemetry@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "capabilities": [
+      "interrupt_receipt_v1",
+      "interrupt_cancel_queued_v1",
+      "interrupt_send_now_v1",
+      "interrupt_requeue_taken_v1",
+      "msg_lifecycle_v1",
+      "request_marker_lists_v1",
+      "ask_user_question_unanswered_v1",
+      "lifecycle_wakeup_source_v1",
+      "sdk_mcp_tools_list_changed",
+      "sdk_mcp_manifests",
+      "mcp_read_resource_v1",
+      "mcp_tool_ui_meta_v1",
+      "ui_surface_v1",
+      "mcp_call_result_not_for_model_v1",
+      "mcp_call_soft_error_result_v1",
+      "mcp_call_check_permissions_v1",
+      "voice_call_talk_line_v1",
+      "withdrawn_files_note_v2",
+      "withdrawn_tools_v1",
+      "file_attachments_keep_existing_v1",
+      "ui_pane_widget_v1",
+      "reload_plugins_refuse_if_busy_v1",
+      "get_usage_detached_v1",
+      "rewind_replaces_restart_v1",
+      "draft_activity_no_model_request_v1",
+      "lifecycle_idle_v1",
+      "comment_images_v1"
+    ],
+    "analytics_disabled": false,
+    "product_feedback_disabled": false,
+    "served_by_anthropic": true,
+    "uuid": "ff29314f-ccfe-4273-82bc-4659848be2b6",
+    "sandbox_enabled": false,
+    "memory_paths": {
+      "auto": "/home/runner/.claude/projects/-home-runner-work-Hello-Job-Hello-Job/memory/"
+    },
+    "original_cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "additional_directories": [
+      "/home/runner/work/_temp"
+    ],
+    "messaging_socket_path": "/run/user/1001/cc-socks/2592.sock",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "per_turn_effort_active": true,
+    "ultrathink_available": false,
+    "ultrathink_typed_raises": false,
+    "view_mode": "default",
+    "written_at": "2026-12-18T11:34:39.170Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97wwg7ysGjAEKtEM4RQ",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Qi6LsaJCyh55XZKWPd9nhe",
+          "name": "Skill",
+          "input": {
+            "skill": "issue-explainer"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5632,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5632
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "9dc5dc33-6aae-4303-bc8e-687f62f2e6bc",
+    "timestamp": "2026-12-18T11:34:40.868Z",
+    "request_id": "req_011Ci97wwc9oQxEKC4XGe8Nx",
+    "wire_tool_inputs": {
+      "toolu_01Qi6LsaJCyh55XZKWPd9nhe": {
+        "skill": "issue-explainer"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "tool_use_id": "toolu_01Qi6LsaJCyh55XZKWPd9nhe",
+          "content": "Launching skill: issue-explainer"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "57115a67-9e33-4110-9e9f-929467dffac7",
+    "timestamp": "2026-12-18T11:34:40.877Z",
+    "tool_use_result": {
+      "success": true,
+      "commandName": "issue-explainer"
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Qi6LsaJCyh55XZKWPd9nhe",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config"
+        }
+      }
+    ]
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "type": "text",
+          "text": "Base directory for this skill: /home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer\n\n# Issue Explainer\n\n이슈를 처음 보는 개발자가 이 문서 하나만 읽고 \"어떤 코드가 관련돼 있고, 지금 그 코드가 어떻게 동작하며, 이슈가 그 흐름의 어디에서 생기는지\"를 파악할 수 있게 만드는 것이 목표다. 수정 방법을 제안하는 문서가 아니라 **현재 동작을 설명하는 문서**다. 원인 추정은 해도 되지만 코드를 고치지는 않는다.\n\n## 1. 이슈 읽기\n\n- 이슈 번호가 주어지면: `gh issue view <번호> --json number,title,body,labels,comments,url`\n- 본문만 주어지면 그 텍스트를 쓰고, 번호가 없으면 파일명에 `local`을 쓴다.\n- 이슈에서 검색 단서를 뽑는다: 화면 문구, 컴포넌트·함수·변수 이름, 파일 경로, 에러 메시지, URL/라우트, 재현 단계에 나오는 사용자 동작.\n\n## 2. 연관 모듈 찾기\n\n단서로 코드베이스를 검색(Grep/Glob)하고, 찾은 지점에서 **양방향으로 추적**한다.\n\n- 위로: 이 코드를 누가 import/렌더/호출하는가 → 진입점(`index.html`, `main.tsx`, 라우터 등)까지\n- 아래로: 이 코드가 의존하는 훅, 유틸, API 호출, 스타일, 외부 라이브러리\n\n추측으로 관계를 그리지 않는다. 문서에 넣는 모든 관계는 실제로 파일을 읽어서 확인한 것이어야 한다 — 이 문서를 믿고 디버깅을 시작할 사람이 있기 때문이다. 확인하지 못한 연결은 \"추정\"으로 명시한다.\n\n범위는 이슈를 이해하는 데 필요한 만큼만. 보통 3~8개 모듈이면 충분하고, 관련 없는 파일까지 나열하면 오히려 읽는 사람이 핵심을 놓친다.\n\n## 3. 동작 이해하기\n\n모듈마다 다음을 파악한다.\n\n- **역할**: 한두 문장. 이 모듈이 없으면 무엇이 안 되는가.\n- **핵심 코드**: 이슈와 관련된 함수/컴포넌트/훅과 그 위치(`경로:라인`).\n- **동작 방식**: 입력(props, 인자, 이벤트) → 내부 처리(상태 변경, effect, 비동기 호출) → 출력(렌더 결과, 반환값, 부수효과). React라면 언제 렌더되고 어떤 상태가 언제 바뀌는지가 핵심이다.\n- **이슈와의 관계**: 이 모듈이 이슈의 증상에 어떻게 관여하는지.\n\n그 다음 모듈들을 엮어 **시나리오 하나를 시간 순서로** 따라간다. 이슈의 재현 단계가 있으면 그걸 그대로 쓴다 (예: 사용자가 입력 → onChange → setState → 리렌더 → effect는 실행되지 않음 → 목록 그대로). 증상이 발생하는 단계를 표시한다.\n\n## 4. HTML 작성\n\n`assets/template.html`을 읽고 그 구조와 스타일을 그대로 써서 채운다. 템플릿의 `{{...}}` 자리표시자와 주석 처리된 예시 블록을 실제 내용으로 바꾸고, 쓰지 않는 예시는 지운다.\n\n섹션은 반드시 이 순서로 쓴다. 섹션을 더하거나 순서를 바꾸지 않는다.\n\n1. **이슈 요약** — 아래 세 항목을 이 순서로. 각 1~3문장.\n   - **문제**: 기대 동작과 실제 동작의 차이, 재현 조건\n   - **문제 원인**: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 `경로:라인` 링크. 확인 못 한 부분은 `추정` 배지\n     - 원인이 하나면 1~2문장으로 쓴다.\n     - 원인이 **여러 단계로 이어지면**(A 때문에 B, B 때문에 C) 번호 목록(`<ol>`)으로 순서대로 쓴다.\n     - 서로 **독립인 원인이 여러 개면** 글머리 목록(`<ul>`, `-`)으로 나눠 쓴다.\n     - 단계가 있으면서 원인도 여러 개면 번호 목록 안에 `-` 하위 목록을 쓴다.\n     - 목록 항목 하나에는 한 가지 내용만, 한 줄 안팎으로. 코드 링크는 해당 항목 끝에 붙인다.\n   - **결과**: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향\n2. **연관 모듈 지도** — 인라인 SVG 관계도. 이슈가 발생하는 모듈은 빨간 칸(`node hot`). 카드 오른쪽 아래에 \"빨간색 칸 = 이슈 발생 지점\" 범례(템플릿의 `.legend`)를 지우지 않는다.\n3. **동작 흐름** — 재현 시나리오를 시간 순서로, 증상 단계 표시\n4. **모듈별 상세 동작** — 모듈마다 카드 하나 (역할, 입력, 동작, 출력, 이슈 관계, 핵심 코드)\n5. **추가로 확인할 점** — 없으면 섹션 삭제\n6. **참고 파일**\n\n예전 문서에 있던 \"이슈 발생 지점\" 섹션은 쓰지 않는다. 그 내용은 이슈 요약의 \"문제 원인\"에 넣는다.\n\n- 파일 하나로 완결되게 만든다: CSS는 인라인, 외부 스크립트·폰트·CDN 없음. 비공개 레포나 오프라인에서도 열려야 하기 때문이다.\n- 모듈 관계도는 인라인 SVG로 직접 그린다 (박스 + 화살표, 이슈 지점은 강조색). 모듈이 많지 않으니 좌→우 또는 위→아래 단순 배치면 된다.\n- 코드 인용은 핵심 몇 줄만(대략 15줄 이하), 원본 라인 번호와 함께. HTML 특수문자(`<`, `>`, `&`)는 반드시 이스케이프한다.\n- 코드 위치는 GitHub 링크로 건다: `https://github.com/<owner>/<repo>/blob/<commit-sha>/<path>#L<start>-L<end>`. 저장소는 `gh repo view --json nameWithOwner -q .nameWithOwner`, 커밋은 `git rev-parse HEAD`로 얻는다. 브랜치 이름 대신 SHA를 쓰는 이유는 코드가 바뀌어도 링크가 문서 작성 시점을 가리키게 하기 위해서다.\n- 문서는 한국어로 쓰고, 코드 식별자는 원문 그대로 둔다.\n- 확인한 사실과 추정을 구분한다. 추정에는 템플릿의 `추정` 배지를 붙인다.\n\n## 5. 저장\n\n- 경로: `docs/issues/<이슈번호>-<slug>.html` (slug는 이슈 제목을 영문 소문자-하이픈으로 요약, 40자 이내. 예: `docs/issues/12-search-list-not-updating.html`)\n- 같은 이슈의 파일이 이미 있으면 덮어써서 갱신한다.\n\n## 6. 이슈에 붙이기\n\n이슈 번호가 있으면 문서를 이슈에 연결해야 작업이 끝난다. 이슈를 보는 사람은 레포의 `docs/` 폴더를 뒤지지 않기 때문이다. GitHub API로는 이슈에 파일을 첨부할 수 없으므로, 레포에 올린 파일의 링크와 핵심 내용을 댓글로 남긴다.\n\n1. 문서를 커밋하고 현재 브랜치로 push한다. 링크가 열리려면 파일이 원격에 있어야 한다.\n   `git add docs/issues/<파일> && git commit -m \"docs: explain issue #<번호>\" && git push origin HEAD`\n   다른 사람의 커밋이 먼저 올라가 push가 거절되면 `git pull --rebase` 후 다시 push한다.\n2. `gh issue comment <번호> --body-file <임시파일>`로 아래 형식의 댓글을 남긴다. 링크만 있으면 클릭해야 내용을 알 수 있으니, 댓글만 읽어도 핵심이 보이도록 요약을 함께 넣는다.\n\n```markdown\n## 📄 이슈 설명 문서\n\n**[docs/issues/<파일명>](https://github.com/<owner>/<repo>/blob/<커밋 SHA>/docs/issues/<파일명>)**\n> 브라우저에서 렌더링된 화면으로 보려면 파일을 내려받아 열어 주세요 (Raw → 저장).\n\n### 이슈 요약\n- **문제**: <한 문장>\n- **문제 원인**: <원인이 하나면 한두 문장. 여러 단계면 아래처럼 번호 목록, 독립 원인 여러 개면 `-` 목록>\n  1. <첫 단계> ([`경로:라인`](링크))\n  2. <다음 단계> ([`경로:라인`](링크))\n- **결과**: <한 문장>\n\n### 연관 모듈\n| 모듈 | 역할 | 이슈 관계 |\n|---|---|---|\n| `src/App.tsx` | ... | ... |\n\n<details><summary>동작 흐름</summary>\n\n1. ...\n2. ... ⚠️ 증상 발생\n\n</details>\n```\n\n링크는 push한 커밋의 SHA로 건다. 브랜치 이름으로 걸면 나중에 파일이 바뀌거나 브랜치가 지워질 때 링크가 깨지기 때문이다.\n\n이슈 번호 없이 본문만 받았다면 이 단계는 건너뛴다. 마지막으로 사용자에게 파일 경로와 댓글 링크를 알려준다.\n"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "31630285-c07c-43bd-80f5-3141144b2e5e",
+    "timestamp": "2026-12-18T11:34:40.876Z",
+    "isSynthetic": true
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97wwg7ysGjAEKtEM4RQ",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01G8h9xmC2ubH9LnRdvPqjqK",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/issue.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5632,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5632
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "63387200-2bd1-478f-bd56-5f1b2c1dcb46",
+    "timestamp": "2026-12-18T11:34:40.879Z",
+    "request_id": "req_011Ci97wwc9oQxEKC4XGe8Nx",
+    "wire_tool_inputs": {
+      "toolu_01G8h9xmC2ubH9LnRdvPqjqK": {
+        "file_path": "/home/runner/work/_temp/cbm/issue.md"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01G8h9xmC2ubH9LnRdvPqjqK",
+          "type": "tool_result",
+          "content": "1\t제목: 같은 폰트 파일이 중복으로 로드돼요\n2\t\n3\t## 문제\n4\t첫 화면 로딩 때 네트워크 탭을 보면 같은 웹폰트 요청이 두 번 나가요. 로딩 성능 측정에서도 폰트가 중복으로 잡혀요.\n5\t\n6\t## 원하는 동작\n7\t같은 폰트는 한 번만 받아져요.\n8\t\n9\t## 승인 기준\n10\t- [ ] 첫 로딩 시 폰트 파일별 요청이 한 번씩만 나간다\n11\t- [ ] 화면 글꼴은 그대로 적용된다\n12\t\n13\t## 고려한 해결 방안 및 대안\n14\t원인 파악 전이라 정하지 않았어요.\n15\t\n16\t## 추가 컨텍스트\n17\t최근 폰트 로딩 최적화(preload, 서브셋) 작업을 했어요.\n18\t\n19\t> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj08` 브랜치\n20\t\n21\t\n22\t---\n23\t_Generated by [Claude Code](https://claude.ai/code)_\n24\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "60dd5440-2690-4522-89d7-bdfac948da3d",
+    "timestamp": "2026-12-18T11:34:40.889Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/_temp/cbm/issue.md",
+        "content": "제목: 같은 폰트 파일이 중복으로 로드돼요\n\n## 문제\n첫 화면 로딩 때 네트워크 탭을 보면 같은 웹폰트 요청이 두 번 나가요. 로딩 성능 측정에서도 폰트가 중복으로 잡혀요.\n\n## 원하는 동작\n같은 폰트는 한 번만 받아져요.\n\n## 승인 기준\n- [ ] 첫 로딩 시 폰트 파일별 요청이 한 번씩만 나간다\n- [ ] 화면 글꼴은 그대로 적용된다\n\n## 고려한 해결 방안 및 대안\n원인 파악 전이라 정하지 않았어요.\n\n## 추가 컨텍스트\n최근 폰트 로딩 최적화(preload, 서브셋) 작업을 했어요.\n\n> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj08` 브랜치\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+        "numLines": 24,
+        "startLine": 1,
+        "totalLines": 24
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01G8h9xmC2ubH9LnRdvPqjqK",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.64,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "eb16e8b9-f6b9-4ac1-b403-665e9685a0f5",
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "written_at": "2026-12-18T11:34:41.396Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97x4qUjYwKXt7sC7ofR",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_012Qncdzo3wmcKMrgRG4htdq",
+          "name": "Grep",
+          "input": {
+            "pattern": "font|woff|preload",
+            "path": "/home/runner/work/Hello-Job/Hello-Job",
+            "-i": true,
+            "glob": "frontend/{index.html,src/**/*.{css,ts,tsx,html}, vite.config.*}",
+            "output_mode": "content",
+            "head_limit": 80
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 4281,
+        "cache_read_input_tokens": 21010,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4281
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "2d04a45b-c546-460c-bdbd-7bc2b13955d5",
+    "timestamp": "2026-12-18T11:34:43.664Z",
+    "request_id": "req_011Ci97x4kmLTokCxYivFgnh",
+    "wire_tool_inputs": {
+      "toolu_012Qncdzo3wmcKMrgRG4htdq": {
+        "pattern": "font|woff|preload",
+        "path": "/home/runner/work/Hello-Job/Hello-Job",
+        "-i": true,
+        "glob": "frontend/{index.html,src/**/*.{css,ts,tsx,html}, vite.config.*}",
+        "output_mode": "content",
+        "head_limit": 80
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "type": "tool_result",
+          "content": "Search failed — ripgrep rejected the pattern, glob, or file type without searching:\nrg: error parsing glob 'frontend/{index.html,src/**/*.{css,ts,tsx,html},': nested alternate groups are not allowed",
+          "is_error": true,
+          "tool_use_id": "toolu_012Qncdzo3wmcKMrgRG4htdq"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "aa683258-29d3-4ca3-ad0e-bdb05545c3ae",
+    "timestamp": "2026-12-18T11:34:43.680Z",
+    "tool_use_result": "Error: Search failed — ripgrep rejected the pattern, glob, or file type without searching:\nrg: error parsing glob 'frontend/{index.html,src/**/*.{css,ts,tsx,html},': nested alternate groups are not allowed",
+    "tool_result_meta": [
+      {
+        "id": "toolu_012Qncdzo3wmcKMrgRG4htdq",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97x4qUjYwKXt7sC7ofR",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_011m8vWBAuAQXUnQkKJ6khoM",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/assets/template.html"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 4,
+        "cache_creation_input_tokens": 4281,
+        "cache_read_input_tokens": 21010,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4281
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "e69f63b0-9467-405b-9623-9896a9d6dbe0",
+    "timestamp": "2026-12-18T11:34:43.966Z",
+    "request_id": "req_011Ci97x4kmLTokCxYivFgnh",
+    "wire_tool_inputs": {
+      "toolu_011m8vWBAuAQXUnQkKJ6khoM": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/assets/template.html"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_011m8vWBAuAQXUnQkKJ6khoM",
+          "type": "tool_result",
+          "content": "1\t<!doctype html>\n2\t<html lang=\"ko\">\n3\t<head>\n4\t<meta charset=\"utf-8\">\n5\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n6\t<title>#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}</title>\n7\t<style>\n8\t  :root {\n9\t    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n10\t    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n11\t    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n12\t  }\n13\t  @media (prefers-color-scheme: dark) {\n14\t    :root {\n15\t      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n16\t      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n17\t      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n18\t    }\n19\t  }\n20\t  * { box-sizing: border-box; }\n21\t  body { margin: 0; background: var(--bg); color: var(--text);\n22\t    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n23\t  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n24\t  a { color: var(--accent); }\n25\t  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n26\t  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n27\t  h3 { font-size: 16px; margin: 0 0 6px; }\n28\t  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n29\t  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n30\t  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n31\t  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n32\t  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n33\t  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n34\t  .badge.role { color: var(--accent); background: var(--accent-soft); }\n35\t  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n36\t  dt { color: var(--muted); font-size: 13px; }\n37\t  dd { margin: 0; }\n38\t  dd ol, dd ul { margin: 0; padding-left: 20px; }\n39\t  dd li + li { margin-top: 4px; }\n40\t  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n41\t  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n42\t  pre code { background: none; padding: 0; display: block; }\n43\t  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n44\t  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n45\t  .diagram { overflow-x: auto; }\n46\t  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n47\t  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n48\t  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n49\t  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n50\t  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n51\t  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n52\t  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n53\t  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n54\t  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n55\t  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n56\t  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n57\t    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n58\t  ol.flow li.hot { border-left-color: var(--hot); }\n59\t  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n60\t  ul.files { padding-left: 18px; }\n61\t  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n62\t  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n63\t</style>\n64\t</head>\n65\t<body>\n66\t<main>\n67\t  <div class=\"meta\">\n68\t    <span><a href=\"{{ISSUE_URL}}\">이슈 #{{ISSUE_NUMBER}}</a></span>\n69\t    <span>작성 기준 커밋 <code>{{COMMIT_SHORT}}</code></span>\n70\t    <span>{{DATE}}</span>\n71\t  </div>\n72\t  <h1>{{ISSUE_TITLE}}</h1>\n73\t\n74\t  <h2>이슈 요약</h2>\n75\t  <div class=\"card\">\n76\t    <!-- 세 항목 모두 1~3문장. 수정안은 쓰지 않는다.\n77\t         문제: 기대 동작과 실제 동작의 차이, 재현 조건 (이슈 본문 기준)\n78\t         문제 원인: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 경로:라인 링크. 확인 못 한 부분은 추정 배지\n79\t           원인이 하나면 문장, 여러 단계로 이어지면 <ol>, 독립 원인이 여러 개면 <ul>. 예:\n80\t           <dd><ol><li>... <a href=\"...\">경로:라인</a></li><li>...</li></ol></dd>\n81\t         결과: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향 -->\n82\t    <dl>\n83\t      <dt>문제</dt><dd>{{PROBLEM}}</dd>\n84\t      <dt>문제 원인</dt><dd>{{CAUSE}}</dd>\n85\t      <dt>결과</dt><dd>{{RESULT}}</dd>\n86\t    </dl>\n87\t  </div>\n88\t\n89\t  <h2>연관 모듈 지도</h2>\n90\t  <div class=\"card diagram\">\n91\t    <!-- 인라인 SVG로 모듈 관계도. 이슈 지점 노드에는 class=\"node hot\".\n92\t    <svg viewBox=\"0 0 720 200\" role=\"img\" aria-label=\"모듈 관계도\">\n93\t      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n94\t        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n95\t      <g class=\"node\"><rect x=\"20\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"100\" text-anchor=\"middle\">main.tsx</text></g>\n96\t      <path class=\"edge\" d=\"M170,95 L270,95\" marker-end=\"url(#arrow)\"/>\n97\t      <text class=\"edge-label\" x=\"220\" y=\"88\" text-anchor=\"middle\">render</text>\n98\t      <g class=\"node hot\"><rect x=\"270\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"100\" text-anchor=\"middle\">App.tsx</text></g>\n99\t    </svg>\n100\t    -->\n101\t    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n102\t  </div>\n103\t\n104\t  <h2>동작 흐름</h2>\n105\t  <div class=\"card\">\n106\t    <!-- 이슈 재현 시나리오를 시간 순서로. 증상이 발생하는 단계는 class=\"hot\".\n107\t    <ol class=\"flow\">\n108\t      <li>사용자가 입력창에 글자를 입력한다 → <code>onChange</code></li>\n109\t      <li class=\"hot\">... 여기서 기대와 다르게 동작 <span class=\"badge hot\">증상 발생</span></li>\n110\t    </ol>\n111\t    -->\n112\t  </div>\n113\t\n114\t  <h2>모듈별 상세 동작</h2>\n115\t  <!-- 모듈마다 카드 하나. 이슈 핵심 모듈은 class=\"card hot\".\n116\t  <div class=\"card hot\">\n117\t    <h3><code>src/App.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n118\t    <dl>\n119\t      <dt>역할</dt><dd>...</dd>\n120\t      <dt>입력</dt><dd>props / 이벤트 / 인자</dd>\n121\t      <dt>동작</dt><dd>상태 변경, effect, 비동기 호출 등 내부 처리</dd>\n122\t      <dt>출력</dt><dd>렌더 결과 / 반환값 / 부수효과</dd>\n123\t      <dt>이슈 관계</dt><dd>... <span class=\"badge guess\">추정</span></dd>\n124\t    </dl>\n125\t    <pre><code><span class=\"ln\">14</span>useEffect(() =&gt; {\n126\t<span class=\"hl\"><span class=\"ln\">15</span>  fetch(url)</span>\n127\t<span class=\"ln\">16</span>}, [])</code></pre>\n128\t    <a href=\"https://github.com/OWNER/REPO/blob/SHA/src/App.tsx#L14-L16\">src/App.tsx:14-16</a>\n129\t  </div>\n130\t  -->\n131\t\n132\t  <h2>추가로 확인할 점</h2>\n133\t  <!-- 코드만으로 확인하지 못한 것, 재현 환경 의존 요소, 열린 질문. 없으면 섹션 삭제. -->\n134\t  <ul>\n135\t    <li>{{OPEN_QUESTION}}</li>\n136\t  </ul>\n137\t\n138\t  <h2>참고 파일</h2>\n139\t  <ul class=\"files\">\n140\t    <li><a href=\"{{FILE_URL}}\"><code>{{FILE_PATH}}</code></a> — {{FILE_NOTE}}</li>\n141\t  </ul>\n142\t\n143\t  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n144\t</main>\n145\t</body>\n146\t</html>\n147\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "51cc3f6c-d152-4f08-a751-5d8ecfe042b2",
+    "timestamp": "2026-12-18T11:34:43.973Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/assets/template.html",
+        "content": "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}</title>\n<style>\n  :root {\n    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n  }\n  @media (prefers-color-scheme: dark) {\n    :root {\n      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n    }\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--bg); color: var(--text);\n    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n  a { color: var(--accent); }\n  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n  h3 { font-size: 16px; margin: 0 0 6px; }\n  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n  .badge.role { color: var(--accent); background: var(--accent-soft); }\n  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n  dt { color: var(--muted); font-size: 13px; }\n  dd { margin: 0; }\n  dd ol, dd ul { margin: 0; padding-left: 20px; }\n  dd li + li { margin-top: 4px; }\n  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n  pre code { background: none; padding: 0; display: block; }\n  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n  .diagram { overflow-x: auto; }\n  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n  ol.flow li.hot { border-left-color: var(--hot); }\n  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n  ul.files { padding-left: 18px; }\n  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n</style>\n</head>\n<body>\n<main>\n  <div class=\"meta\">\n    <span><a href=\"{{ISSUE_URL}}\">이슈 #{{ISSUE_NUMBER}}</a></span>\n    <span>작성 기준 커밋 <code>{{COMMIT_SHORT}}</code></span>\n    <span>{{DATE}}</span>\n  </div>\n  <h1>{{ISSUE_TITLE}}</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\">\n    <!-- 세 항목 모두 1~3문장. 수정안은 쓰지 않는다.\n         문제: 기대 동작과 실제 동작의 차이, 재현 조건 (이슈 본문 기준)\n         문제 원인: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 경로:라인 링크. 확인 못 한 부분은 추정 배지\n           원인이 하나면 문장, 여러 단계로 이어지면 <ol>, 독립 원인이 여러 개면 <ul>. 예:\n           <dd><ol><li>... <a href=\"...\">경로:라인</a></li><li>...</li></ol></dd>\n         결과: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향 -->\n    <dl>\n      <dt>문제</dt><dd>{{PROBLEM}}</dd>\n      <dt>문제 원인</dt><dd>{{CAUSE}}</dd>\n      <dt>결과</dt><dd>{{RESULT}}</dd>\n    </dl>\n  </div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <!-- 인라인 SVG로 모듈 관계도. 이슈 지점 노드에는 class=\"node hot\".\n    <svg viewBox=\"0 0 720 200\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node\"><rect x=\"20\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"100\" text-anchor=\"middle\">main.tsx</text></g>\n      <path class=\"edge\" d=\"M170,95 L270,95\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"220\" y=\"88\" text-anchor=\"middle\">render</text>\n      <g class=\"node hot\"><rect x=\"270\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"100\" text-anchor=\"middle\">App.tsx</text></g>\n    </svg>\n    -->\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\">\n    <!-- 이슈 재현 시나리오를 시간 순서로. 증상이 발생하는 단계는 class=\"hot\".\n    <ol class=\"flow\">\n      <li>사용자가 입력창에 글자를 입력한다 → <code>onChange</code></li>\n      <li class=\"hot\">... 여기서 기대와 다르게 동작 <span class=\"badge hot\">증상 발생</span></li>\n    </ol>\n    -->\n  </div>\n\n  <h2>모듈별 상세 동작</h2>\n  <!-- 모듈마다 카드 하나. 이슈 핵심 모듈은 class=\"card hot\".\n  <div class=\"card hot\">\n    <h3><code>src/App.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl>\n      <dt>역할</dt><dd>...</dd>\n      <dt>입력</dt><dd>props / 이벤트 / 인자</dd>\n      <dt>동작</dt><dd>상태 변경, effect, 비동기 호출 등 내부 처리</dd>\n      <dt>출력</dt><dd>렌더 결과 / 반환값 / 부수효과</dd>\n      <dt>이슈 관계</dt><dd>... <span class=\"badge guess\">추정</span></dd>\n    </dl>\n    <pre><code><span class=\"ln\">14</span>useEffect(() =&gt; {\n<span class=\"hl\"><span class=\"ln\">15</span>  fetch(url)</span>\n<span class=\"ln\">16</span>}, [])</code></pre>\n    <a href=\"https://github.com/OWNER/REPO/blob/SHA/src/App.tsx#L14-L16\">src/App.tsx:14-16</a>\n  </div>\n  -->\n\n  <h2>추가로 확인할 점</h2>\n  <!-- 코드만으로 확인하지 못한 것, 재현 환경 의존 요소, 열린 질문. 없으면 섹션 삭제. -->\n  <ul>\n    <li>{{OPEN_QUESTION}}</li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"{{FILE_URL}}\"><code>{{FILE_PATH}}</code></a> — {{FILE_NOTE}}</li>\n  </ul>\n\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n</main>\n</body>\n</html>\n",
+        "numLines": 147,
+        "startLine": 1,
+        "totalLines": 147
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_011m8vWBAuAQXUnQkKJ6khoM",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xFpXFExrQ1aSAA32H",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01NBQUr3x96cW2knVQQAZwtx",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job; ls; ls frontend; grep -rniE \"font|woff|preload\" frontend --include=* -I -l --exclude-dir=node_modules --exclude-dir=dist --exclude=package-lock.json --exclude=pnpm-lock.yaml | head -30"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4755,
+        "cache_read_input_tokens": 25291,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4755
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "201ebdab-6f96-4542-b20d-49a130d401f7",
+    "timestamp": "2026-12-18T11:34:45.199Z",
+    "request_id": "req_011Ci97xFkogMd6XcuMVitf9",
+    "wire_tool_inputs": {
+      "toolu_01NBQUr3x96cW2knVQQAZwtx": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job; ls; ls frontend; grep -rniE \"font|woff|preload\" frontend --include=* -I -l --exclude-dir=node_modules --exclude-dir=dist --exclude=package-lock.json --exclude=pnpm-lock.yaml | head -30"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01NBQUr3x96cW2knVQQAZwtx",
+          "type": "tool_result",
+          "content": "Jenkinsfile\nREADME.md\nai\nbackend\ndocker-compose.yml\ndocs\nexec\nfrontend\nnginx\nDockerfile\nREADME.md\ncomponents.json\ndocs\neslint.config.js\nindex.html\nnginx.conf\npackage-lock.json\npackage.json\npublic\nsrc\ntsconfig.app.json\ntsconfig.json\ntsconfig.node.json\nvercel.json\nvite.config.ts\nfrontend/index.html\nfrontend/src/components/CompanyCard.tsx\nfrontend/src/components/Avatar.tsx\nfrontend/src/components/GradientCard.tsx\nfrontend/src/components/Button.tsx\nfrontend/src/components/Common/FormInput.tsx\nfrontend/src/components/Common/Header.tsx\nfrontend/src/components/Common/Select.tsx\nfrontend/src/components/ui/input.tsx\nfrontend/src/components/Modal.tsx\nfrontend/src/components/Error/ErrorPage.tsx\nfrontend/src/index.css\nfrontend/src/pages/CorporateResearch/components/CreateCorporate.tsx\nfrontend/src/pages/CorporateResearch/components/CorporateReportCard.tsx\nfrontend/src/pages/CorporateResearch/components/AnalysisSummary.tsx\nfrontend/src/pages/CorporateResearch/components/ToggleInput.tsx\nfrontend/src/pages/CorporateResearch/components/PublicInformation.tsx\nfrontend/src/pages/CorporateResearch/components/SWOTCard.tsx\nfrontend/src/pages/CorporateResearch/components/SWOTAnalysis.tsx\nfrontend/src/pages/CorporateResearch/components/NewsInformation.tsx\nfrontend/src/pages/CorporateResearch/components/ReadCorporate.tsx\nfrontend/src/pages/CorporateResearch/CorporateResearch.tsx\nfrontend/src/pages/Interview/components/QuestionItem.tsx\nfrontend/src/pages/Interview/components/InterviewReview.tsx\nfrontend/src/pages/Interview/components/CategorySelectModal.tsx\nfrontend/src/pages/Interview/components/InterviewPreparationModal.tsx\nfrontend/src/pages/Interview/components/Timer.tsx\nfrontend/src/pages/Interview/components/CategorySelectModalLayout.tsx\nfrontend/src/pages/Interview/components/CoverLetterSelectionPanel.tsx\nfrontend/src/pages/Interview/components/CreateCoverLetterQuestionModal.tsx",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "a0ad6571-794e-42b7-aed6-f3f96201b5dc",
+    "timestamp": "2026-12-18T11:34:45.838Z",
+    "tool_use_result": {
+      "stdout": "Jenkinsfile\nREADME.md\nai\nbackend\ndocker-compose.yml\ndocs\nexec\nfrontend\nnginx\nDockerfile\nREADME.md\ncomponents.json\ndocs\neslint.config.js\nindex.html\nnginx.conf\npackage-lock.json\npackage.json\npublic\nsrc\ntsconfig.app.json\ntsconfig.json\ntsconfig.node.json\nvercel.json\nvite.config.ts\nfrontend/index.html\nfrontend/src/components/CompanyCard.tsx\nfrontend/src/components/Avatar.tsx\nfrontend/src/components/GradientCard.tsx\nfrontend/src/components/Button.tsx\nfrontend/src/components/Common/FormInput.tsx\nfrontend/src/components/Common/Header.tsx\nfrontend/src/components/Common/Select.tsx\nfrontend/src/components/ui/input.tsx\nfrontend/src/components/Modal.tsx\nfrontend/src/components/Error/ErrorPage.tsx\nfrontend/src/index.css\nfrontend/src/pages/CorporateResearch/components/CreateCorporate.tsx\nfrontend/src/pages/CorporateResearch/components/CorporateReportCard.tsx\nfrontend/src/pages/CorporateResearch/components/AnalysisSummary.tsx\nfrontend/src/pages/CorporateResearch/components/ToggleInput.tsx\nfrontend/src/pages/CorporateResearch/components/PublicInformation.tsx\nfrontend/src/pages/CorporateResearch/components/SWOTCard.tsx\nfrontend/src/pages/CorporateResearch/components/SWOTAnalysis.tsx\nfrontend/src/pages/CorporateResearch/components/NewsInformation.tsx\nfrontend/src/pages/CorporateResearch/components/ReadCorporate.tsx\nfrontend/src/pages/CorporateResearch/CorporateResearch.tsx\nfrontend/src/pages/Interview/components/QuestionItem.tsx\nfrontend/src/pages/Interview/components/InterviewReview.tsx\nfrontend/src/pages/Interview/components/CategorySelectModal.tsx\nfrontend/src/pages/Interview/components/InterviewPreparationModal.tsx\nfrontend/src/pages/Interview/components/Timer.tsx\nfrontend/src/pages/Interview/components/CategorySelectModalLayout.tsx\nfrontend/src/pages/Interview/components/CoverLetterSelectionPanel.tsx\nfrontend/src/pages/Interview/components/CreateCoverLetterQuestionModal.tsx",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01NBQUr3x96cW2knVQQAZwtx",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xPnzkeuJHdrbhxNNi",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01WYfE1P8QRWZ6t7vmw6pgpE",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend; cat -n index.html; grep -nE \"font|woff|import\" src/index.css | head -30; ls public public/fonts 2>/dev/null; cat -n vite.config.ts; grep -rn \"index.css\\|fontsource\\|font\" src/main.tsx package.json"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1036,
+        "cache_read_input_tokens": 30046,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1036
+        },
+        "output_tokens": 20,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "8bc00e47-c019-4300-adca-faff7263c1fc",
+    "timestamp": "2026-12-18T11:34:47.162Z",
+    "request_id": "req_011Ci97xPi38apWHeDoCLSZu",
+    "wire_tool_inputs": {
+      "toolu_01WYfE1P8QRWZ6t7vmw6pgpE": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend; cat -n index.html; grep -nE \"font|woff|import\" src/index.css | head -30; ls public public/fonts 2>/dev/null; cat -n vite.config.ts; grep -rn \"index.css\\|fontsource\\|font\" src/main.tsx package.json"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01WYfE1P8QRWZ6t7vmw6pgpE",
+          "type": "tool_result",
+          "content": "     1\t<!DOCTYPE html>\n     2\t<html lang=\"kr\">\n     3\t  <head>\n     4\t    <meta charset=\"UTF-8\" />\n     5\t    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />\n     6\t    <link\n     7\t      rel=\"preload\"\n     8\t      href=\"/fonts/Pretendard-Bold.subset.woff2\"\n     9\t      as=\"font\"\n    10\t      type=\"font/woff2\"\n    11\t      crossorigin\n    12\t    />\n    13\t    <link\n    14\t      rel=\"preload\"\n    15\t      href=\"/fonts/Pretendard-Regular.subset.woff2\"\n    16\t      as=\"font\"\n    17\t      type=\"font/woff2\"\n    18\t      crossorigin\n    19\t    />\n    20\t    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    21\t    <meta\n    22\t      name=\"description\"\n    23\t      content=\"기업 분석부터 자기소개서 첨삭, 면접 대비까지! 취업에 필요한 모든 과정 전문가와 함께 준비하세요. 효과적인 전략으로 취업 성공을 앞당깁니다.\"\n    24\t    />\n    25\t    <title>Hello Job</title>\n    26\t    <!-- Hotjar Tracking Code for Site 6401157 (name missing) -->\n    27\t    <script>\n    28\t      (function (h, o, t, j, a, r) {\n    29\t        h.hj =\n    30\t          h.hj ||\n    31\t          function () {\n    32\t            (h.hj.q = h.hj.q || []).push(arguments);\n    33\t          };\n    34\t        h._hjSettings = { hjid: 6401157, hjsv: 6 };\n    35\t        a = o.getElementsByTagName(\"head\")[0];\n    36\t        r = o.createElement(\"script\");\n    37\t        r.async = 1;\n    38\t        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;\n    39\t        a.appendChild(r);\n    40\t      })(window, document, \"https://static.hotjar.com/c/hotjar-\", \".js?sv=\");\n    41\t    </script>\n    42\t  </head>\n    43\t  <body>\n    44\t    <div id=\"root\"></div>\n    45\t    <script type=\"module\" src=\"/src/main.tsx\"></script>\n    46\t  </body>\n    47\t</html>\n1:@import \"tailwindcss\";\n2:@import \"tw-animate-css\";\n26:@font-face {\n27:  font-family: \"LINESeedKR\";\n28:  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\n29:  font-weight: normal;\n30:  font-style: normal;\n31:  font-display: swap;\n34:@font-face {\n35:  font-family: \"NEXONLv1Gothic\";\n36:  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\n37:  font-weight: light;\n38:  font-style: normal;\n39:  font-display: swap;\n42:@font-face {\n43:  font-family: \"Pretendard\";\n44:  font-weight: 700;\n45:  font-display: swap;\n47:    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n50:@font-face {\n51:  font-family: \"Pretendard\";\n52:  font-weight: 400;\n53:  font-display: swap;\n55:    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n58:.font-pretendard {\n59:  font-family: \"Pretendard\", sans-serif;\n62:.font-line {\n63:  font-family: \"LINESeedKR\", sans-serif;\n66:.font-gothic {\n67:  font-family: \"NEXONLv1Gothic\", sans-serif;\npublic:\nfavicon\nfonts\nrobots.txt\n\npublic/fonts:\nLINESeedSansKR-Regular.woff2\nNEXONLv1GothicLight.woff2\nwoff2-subset\n     1\timport path from \"path\";\n     2\timport { defineConfig } from \"vite\";\n     3\timport react from \"@vitejs/plugin-react\";\n     4\timport tailwindcss from \"@tailwindcss/vite\";\n     5\timport removeConsole from \"vite-plugin-remove-console\";\n     6\timport { visualizer } from \"rollup-plugin-visualizer\";\n     7\timport Inspector from \"vite-plugin-react-inspector\";\n     8\t// https://vite.dev/config/\n     9\texport default defineConfig({\n    10\t  plugins: [\n    11\t    react(),\n    12\t    tailwindcss(),\n    13\t    // Option+Shift+Click 으로 컴포넌트 소스 바로 열기\n    14\t    Inspector(),\n    15\t    removeConsole({\n    16\t      external: [\"src/pages/Home/Home.tsx\"],\n    17\t    }),\n    18\t    visualizer({\n    19\t      //번들 시각화를 위함\n    20\t      open: true, // 빌드 후 자동으로 시각화 파일 열기\n    21\t      filename: \"stats.html\", // 출력 파일명\n    22\t      gzipSize: true, // gzip 크기 표시\n    23\t      brotliSize: true, // brotli 크기 표시\n    24\t    }),\n    25\t  ],\n    26\t  server: {\n    27\t    port: 5173,\n    28\t    proxy: {\n    29\t      \"/api\": {\n    30\t        target: \"https://k12b105.p.ssafy.io\",\n    31\t        secure: true,\n    32\t        changeOrigin: true,\n    33\t        configure: (proxy, _options) => {\n    34\t          proxy.on(\"proxyReq\", function (proxyReq, req) {\n    35\t            proxyReq.setHeader(\"Cookie\", req.headers.cookie || \"\");\n    36\t          });\n    37\t        },\n    38\t        cookieDomainRewrite: \"localhost\",\n    39\t        cookiePathRewrite: \"/\",\n    40\t      },\n    41\t    },\n    42\t    host: true,\n    43\t    allowedHosts: true,\n    44\t  },\n    45\t  build: {\n    46\t    outDir: \"dist\",\n    47\t    modulePreload: {\n    48\t      polyfill: true, // 초기 라우트 청크를 index.js와 병렬로 다운로드\n    49\t    },\n    50\t    rollupOptions: {\n    51\t      output: {\n    52\t        // 너무 작은 청크는 부모 청크에 병합\n    53\t        experimentalMinChunkSize: 10000, // 10KB 미만은 병합\n    54\t        manualChunks: (id) => {\n    55\t          // Vendor 분리 (캐싱 효율성)\n    56\t          if (id.includes(\"node_modules\")) {\n    57\t            // Router\n    58\t            if (id.includes(\"react-router\")) return \"vendor-router\";\n    59\t\n    60\t            // TanStack Query (상태 관리)\n    61\t            if (id.includes(\"@tanstack\")) return \"vendor-query\";\n    62\t\n    63\t            // Radix UI (UI 라이브러리)\n    64\t            if (id.includes(\"@radix-ui\")) return \"vendor-ui\";\n    65\t\n    66\t            // 아이콘 라이브러리 (용량이 크고 자주 변경 안됨)\n    67\t            if (id.includes(\"react-icons\")) return \"vendor-icons\";\n    68\t\n    69\t            // 나머지 vendor (React 포함)\n    70\t            return \"vendor\";\n    71\t          }\n    72\t\n    73\t          // 공통 UI 컴포넌트를 별도 청크로 분리\n    74\t          if (\n    75\t            id.includes(\"/components/Button\") ||\n    76\t            id.includes(\"/components/Modal\")\n    77\t          ) {\n    78\t            return \"components-common\";\n    79\t          }\n    80\t\n    81\t          // 큰 페이지 그룹만 분리 (나머지는 자동 code splitting)\n    82\t          // Interview 관련 페이지들은 함께 사용될 가능성이 높음\n    83\t          if (id.includes(\"/pages/Interview/pages/\")) {\n    84\t            return \"pages-interview\";\n    85\t          }\n    86\t\n    87\t          // Mypage의 여러 탭들도 함께 사용될 가능성이 높음\n    88\t          if (id.includes(\"/pages/Mypage/components/\")) {\n    89\t            return \"pages-mypage\";\n    90\t          }\n    91\t\n    92\t          if (id.includes(\"/pages/CoverLetterAnalysis/components/\")) {\n    93\t            return \"pages-cover-letter-analysis\";\n    94\t          }\n    95\t\n    96\t          // 나머지는 Vite가 자동으로 분리 (dynamic import 기반)\n    97\t        },\n    98\t      },\n    99\t    },\n   100\t  },\n   101\t  resolve: {\n   102\t    alias: {\n   103\t      \"@\": path.resolve(__dirname, \"./src\"),\n   104\t    },\n   105\t  },\n   106\t});\nsrc/main.tsx:3:import \"./index.css\";",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "1c3cbab2-4426-4332-9391-44d8e68f1e1f",
+    "timestamp": "2026-12-18T11:34:47.453Z",
+    "tool_use_result": {
+      "stdout": "     1\t<!DOCTYPE html>\n     2\t<html lang=\"kr\">\n     3\t  <head>\n     4\t    <meta charset=\"UTF-8\" />\n     5\t    <link rel=\"icon\" type=\"image/svg+xml\" href=\"/favicon/favicon-96x96.png\" />\n     6\t    <link\n     7\t      rel=\"preload\"\n     8\t      href=\"/fonts/Pretendard-Bold.subset.woff2\"\n     9\t      as=\"font\"\n    10\t      type=\"font/woff2\"\n    11\t      crossorigin\n    12\t    />\n    13\t    <link\n    14\t      rel=\"preload\"\n    15\t      href=\"/fonts/Pretendard-Regular.subset.woff2\"\n    16\t      as=\"font\"\n    17\t      type=\"font/woff2\"\n    18\t      crossorigin\n    19\t    />\n    20\t    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    21\t    <meta\n    22\t      name=\"description\"\n    23\t      content=\"기업 분석부터 자기소개서 첨삭, 면접 대비까지! 취업에 필요한 모든 과정 전문가와 함께 준비하세요. 효과적인 전략으로 취업 성공을 앞당깁니다.\"\n    24\t    />\n    25\t    <title>Hello Job</title>\n    26\t    <!-- Hotjar Tracking Code for Site 6401157 (name missing) -->\n    27\t    <script>\n    28\t      (function (h, o, t, j, a, r) {\n    29\t        h.hj =\n    30\t          h.hj ||\n    31\t          function () {\n    32\t            (h.hj.q = h.hj.q || []).push(arguments);\n    33\t          };\n    34\t        h._hjSettings = { hjid: 6401157, hjsv: 6 };\n    35\t        a = o.getElementsByTagName(\"head\")[0];\n    36\t        r = o.createElement(\"script\");\n    37\t        r.async = 1;\n    38\t        r.src = t + h._hjSettings.hjid + j + h._hjSettings.hjsv;\n    39\t        a.appendChild(r);\n    40\t      })(window, document, \"https://static.hotjar.com/c/hotjar-\", \".js?sv=\");\n    41\t    </script>\n    42\t  </head>\n    43\t  <body>\n    44\t    <div id=\"root\"></div>\n    45\t    <script type=\"module\" src=\"/src/main.tsx\"></script>\n    46\t  </body>\n    47\t</html>\n1:@import \"tailwindcss\";\n2:@import \"tw-animate-css\";\n26:@font-face {\n27:  font-family: \"LINESeedKR\";\n28:  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\n29:  font-weight: normal;\n30:  font-style: normal;\n31:  font-display: swap;\n34:@font-face {\n35:  font-family: \"NEXONLv1Gothic\";\n36:  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\n37:  font-weight: light;\n38:  font-style: normal;\n39:  font-display: swap;\n42:@font-face {\n43:  font-family: \"Pretendard\";\n44:  font-weight: 700;\n45:  font-display: swap;\n47:    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n50:@font-face {\n51:  font-family: \"Pretendard\";\n52:  font-weight: 400;\n53:  font-display: swap;\n55:    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n58:.font-pretendard {\n59:  font-family: \"Pretendard\", sans-serif;\n62:.font-line {\n63:  font-family: \"LINESeedKR\", sans-serif;\n66:.font-gothic {\n67:  font-family: \"NEXONLv1Gothic\", sans-serif;\npublic:\nfavicon\nfonts\nrobots.txt\n\npublic/fonts:\nLINESeedSansKR-Regular.woff2\nNEXONLv1GothicLight.woff2\nwoff2-subset\n     1\timport path from \"path\";\n     2\timport { defineConfig } from \"vite\";\n     3\timport react from \"@vitejs/plugin-react\";\n     4\timport tailwindcss from \"@tailwindcss/vite\";\n     5\timport removeConsole from \"vite-plugin-remove-console\";\n     6\timport { visualizer } from \"rollup-plugin-visualizer\";\n     7\timport Inspector from \"vite-plugin-react-inspector\";\n     8\t// https://vite.dev/config/\n     9\texport default defineConfig({\n    10\t  plugins: [\n    11\t    react(),\n    12\t    tailwindcss(),\n    13\t    // Option+Shift+Click 으로 컴포넌트 소스 바로 열기\n    14\t    Inspector(),\n    15\t    removeConsole({\n    16\t      external: [\"src/pages/Home/Home.tsx\"],\n    17\t    }),\n    18\t    visualizer({\n    19\t      //번들 시각화를 위함\n    20\t      open: true, // 빌드 후 자동으로 시각화 파일 열기\n    21\t      filename: \"stats.html\", // 출력 파일명\n    22\t      gzipSize: true, // gzip 크기 표시\n    23\t      brotliSize: true, // brotli 크기 표시\n    24\t    }),\n    25\t  ],\n    26\t  server: {\n    27\t    port: 5173,\n    28\t    proxy: {\n    29\t      \"/api\": {\n    30\t        target: \"https://k12b105.p.ssafy.io\",\n    31\t        secure: true,\n    32\t        changeOrigin: true,\n    33\t        configure: (proxy, _options) => {\n    34\t          proxy.on(\"proxyReq\", function (proxyReq, req) {\n    35\t            proxyReq.setHeader(\"Cookie\", req.headers.cookie || \"\");\n    36\t          });\n    37\t        },\n    38\t        cookieDomainRewrite: \"localhost\",\n    39\t        cookiePathRewrite: \"/\",\n    40\t      },\n    41\t    },\n    42\t    host: true,\n    43\t    allowedHosts: true,\n    44\t  },\n    45\t  build: {\n    46\t    outDir: \"dist\",\n    47\t    modulePreload: {\n    48\t      polyfill: true, // 초기 라우트 청크를 index.js와 병렬로 다운로드\n    49\t    },\n    50\t    rollupOptions: {\n    51\t      output: {\n    52\t        // 너무 작은 청크는 부모 청크에 병합\n    53\t        experimentalMinChunkSize: 10000, // 10KB 미만은 병합\n    54\t        manualChunks: (id) => {\n    55\t          // Vendor 분리 (캐싱 효율성)\n    56\t          if (id.includes(\"node_modules\")) {\n    57\t            // Router\n    58\t            if (id.includes(\"react-router\")) return \"vendor-router\";\n    59\t\n    60\t            // TanStack Query (상태 관리)\n    61\t            if (id.includes(\"@tanstack\")) return \"vendor-query\";\n    62\t\n    63\t            // Radix UI (UI 라이브러리)\n    64\t            if (id.includes(\"@radix-ui\")) return \"vendor-ui\";\n    65\t\n    66\t            // 아이콘 라이브러리 (용량이 크고 자주 변경 안됨)\n    67\t            if (id.includes(\"react-icons\")) return \"vendor-icons\";\n    68\t\n    69\t            // 나머지 vendor (React 포함)\n    70\t            return \"vendor\";\n    71\t          }\n    72\t\n    73\t          // 공통 UI 컴포넌트를 별도 청크로 분리\n    74\t          if (\n    75\t            id.includes(\"/components/Button\") ||\n    76\t            id.includes(\"/components/Modal\")\n    77\t          ) {\n    78\t            return \"components-common\";\n    79\t          }\n    80\t\n    81\t          // 큰 페이지 그룹만 분리 (나머지는 자동 code splitting)\n    82\t          // Interview 관련 페이지들은 함께 사용될 가능성이 높음\n    83\t          if (id.includes(\"/pages/Interview/pages/\")) {\n    84\t            return \"pages-interview\";\n    85\t          }\n    86\t\n    87\t          // Mypage의 여러 탭들도 함께 사용될 가능성이 높음\n    88\t          if (id.includes(\"/pages/Mypage/components/\")) {\n    89\t            return \"pages-mypage\";\n    90\t          }\n    91\t\n    92\t          if (id.includes(\"/pages/CoverLetterAnalysis/components/\")) {\n    93\t            return \"pages-cover-letter-analysis\";\n    94\t          }\n    95\t\n    96\t          // 나머지는 Vite가 자동으로 분리 (dynamic import 기반)\n    97\t        },\n    98\t      },\n    99\t    },\n   100\t  },\n   101\t  resolve: {\n   102\t    alias: {\n   103\t      \"@\": path.resolve(__dirname, \"./src\"),\n   104\t    },\n   105\t  },\n   106\t});\nsrc/main.tsx:3:import \"./index.css\";",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01WYfE1P8QRWZ6t7vmw6pgpE",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 50,
+    "estimated_tokens_delta": 50,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "b67c1a1f-8e7b-421f-8e09-2ccff68931e1"
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 182,
+    "estimated_tokens_delta": 132,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "0388690f-f6a6-4010-a201-1ee27a63ef36"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xWeW8CaojbALpFZqL",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAQSzQUKEAgkGAI4AUIIdGhpbmtpbmcSDDwC69oEFiPOls1n7RoMRZJUyAGqmepGq/IXIjCLYTU+lYCToE1IzJGVNTc3OWrsNpQ+epbMgxdJ09jsdBa0sDlc4fNyxIYuEyU02GMq6gTjP0ad1p0keZISkRLTz2kI6oO9butwqVBUyxDUBSxHSttp3Wm/RxFB/WYCn940XQcVtUj0EZuuKbKdkm+cb5HShV7F24r8NWCJ4/d2S91POoOpngj0u8r4rnYBNliCD7e8rYduuu/zOb6z7L96gVnSKPFvhZ+DkhInp33Y+EjRyXQ09PpO3WE5htB/+O+FNnnKJxAcyBYkf8DIKu4HBpZknEfNtFlbxaNQegzecdsw+uP1xrqUoMZPzmv4H5TQXl8YVfh9ZvW0UpWp0ZvuF1bWgZqYEjoPAqUkE+KhbfHZrUQTjvskAfYcbiViTV0saXrJBDrdU2T/Fd4MvQAeMSJpyH3sQVpbgEfvrgKQeRa2UUEaOrO9ZVmikJsGx9ltBG643ZuCJBCrIm46kA1We1cLcJSs0S2IJZKTImTDUmeqgpUs740yY4u/kqw9jzQF2JxC0QVWB9hM3+Y5LFS7Dikd2ceX7HRb7Kmcjz46aFBSir7MMUpA5i8jo/XWK9S9jFRkf4rcSv+8DvkoF+RX4BAeezUv+DL2lq1TAdpJieWyqEHepq2rw6Vacc0JvnOq+ZVi5lKJgII91h3U8HvGaBLPxfHmFPYl4N6f+7z/UtmNtgPkXikSLwbj3Oz5lIERb0NdePU7M4ib40nTueingr41O0nG3GfyEa3BOgqqopkc5M4PNXvp7BBImuYxwNVIOC45DjNF5HqOKWRacKHiolgR8z+/PsXhZAQHDOvzRa6jBFEQoJwJI/hWRt54JeMe9cmUE+HEzBQKhA0AjnB8Le1gUwcMMIYOq27kbScUEfQ5x1GFVlkKSHPdV8cYAQ=="
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3254,
+        "cache_read_input_tokens": 31082,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3254
+        },
+        "output_tokens": 5,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "37ac04fe-424e-4123-a49e-8b5504be878e",
+    "timestamp": "2026-12-18T11:34:49.278Z",
+    "request_id": "req_011Ci97xWZnhsAfFpUocznon",
+    "thinking_duration_ms": 286,
+    "thinking_display": "updates"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xWeW8CaojbALpFZqL",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01NTX1DtMhc94v237K5Vp1Gy",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend; ls public/fonts/woff2-subset; sed -n 24,70p src/index.css | cat -n | sed -n 1,50p; grep -rn \"nginx\\|fonts\" nginx.conf vercel.json | head; git -C .. rev-parse --short HEAD"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 3254,
+        "cache_read_input_tokens": 31082,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 3254
+        },
+        "output_tokens": 5,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "1aaffeff-a9eb-4ce5-b557-908ec9dbb998",
+    "timestamp": "2026-12-18T11:34:50.116Z",
+    "request_id": "req_011Ci97xWZnhsAfFpUocznon",
+    "wire_tool_inputs": {
+      "toolu_01NTX1DtMhc94v237K5Vp1Gy": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job/frontend; ls public/fonts/woff2-subset; sed -n 24,70p src/index.css | cat -n | sed -n 1,50p; grep -rn \"nginx\\|fonts\" nginx.conf vercel.json | head; git -C .. rev-parse --short HEAD"
+      }
+    }
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.65,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "a85a7c6a-2362-4935-a00f-961461593c5c",
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "written_at": "2026-12-18T11:34:50.223Z"
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01NTX1DtMhc94v237K5Vp1Gy",
+          "type": "tool_result",
+          "content": "Pretendard-Bold.subset.woff2\nPretendard-Regular.subset.woff2\n     1\t}\n     2\t\n     3\t@font-face {\n     4\t  font-family: \"LINESeedKR\";\n     5\t  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\n     6\t  font-weight: normal;\n     7\t  font-style: normal;\n     8\t  font-display: swap;\n     9\t}\n    10\t\n    11\t@font-face {\n    12\t  font-family: \"NEXONLv1Gothic\";\n    13\t  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\n    14\t  font-weight: light;\n    15\t  font-style: normal;\n    16\t  font-display: swap;\n    17\t}\n    18\t\n    19\t@font-face {\n    20\t  font-family: \"Pretendard\";\n    21\t  font-weight: 700;\n    22\t  font-display: swap;\n    23\t  src: local(\"Pretendard Bold\"),\n    24\t    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n    25\t}\n    26\t\n    27\t@font-face {\n    28\t  font-family: \"Pretendard\";\n    29\t  font-weight: 400;\n    30\t  font-display: swap;\n    31\t  src: local(\"Pretendard Regular\"),\n    32\t    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n    33\t}\n    34\t\n    35\t.font-pretendard {\n    36\t  font-family: \"Pretendard\", sans-serif;\n    37\t}\n    38\t\n    39\t.font-line {\n    40\t  font-family: \"LINESeedKR\", sans-serif;\n    41\t}\n    42\t\n    43\t.font-gothic {\n    44\t  font-family: \"NEXONLv1Gothic\", sans-serif;\n    45\t}\n    46\t\n    47\t@keyframes typing1 {\nnginx.conf:6:    root /usr/share/nginx/html;\nnginx.conf:10:    error_log /var/log/nginx/error.log debug;\nnginx.conf:11:    access_log /var/log/nginx/access.log;\nnginx.conf:20:        alias /usr/share/nginx/html/assets/;\nnginx.conf:26:        root /usr/share/nginx/html;\n63dc418",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "74f0d1e1-a242-443b-866a-0fbf5240dbdf",
+    "timestamp": "2026-12-18T11:34:50.270Z",
+    "tool_use_result": {
+      "stdout": "Pretendard-Bold.subset.woff2\nPretendard-Regular.subset.woff2\n     1\t}\n     2\t\n     3\t@font-face {\n     4\t  font-family: \"LINESeedKR\";\n     5\t  src: url(\"/fonts/LINESeedSansKR-Regular.woff2\") format(\"woff2\");\n     6\t  font-weight: normal;\n     7\t  font-style: normal;\n     8\t  font-display: swap;\n     9\t}\n    10\t\n    11\t@font-face {\n    12\t  font-family: \"NEXONLv1Gothic\";\n    13\t  src: url(\"/fonts/NEXONLv1GothicLight.woff2\") format(\"woff2\");\n    14\t  font-weight: light;\n    15\t  font-style: normal;\n    16\t  font-display: swap;\n    17\t}\n    18\t\n    19\t@font-face {\n    20\t  font-family: \"Pretendard\";\n    21\t  font-weight: 700;\n    22\t  font-display: swap;\n    23\t  src: local(\"Pretendard Bold\"),\n    24\t    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n    25\t}\n    26\t\n    27\t@font-face {\n    28\t  font-family: \"Pretendard\";\n    29\t  font-weight: 400;\n    30\t  font-display: swap;\n    31\t  src: local(\"Pretendard Regular\"),\n    32\t    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n    33\t}\n    34\t\n    35\t.font-pretendard {\n    36\t  font-family: \"Pretendard\", sans-serif;\n    37\t}\n    38\t\n    39\t.font-line {\n    40\t  font-family: \"LINESeedKR\", sans-serif;\n    41\t}\n    42\t\n    43\t.font-gothic {\n    44\t  font-family: \"NEXONLv1Gothic\", sans-serif;\n    45\t}\n    46\t\n    47\t@keyframes typing1 {\nnginx.conf:6:    root /usr/share/nginx/html;\nnginx.conf:10:    error_log /var/log/nginx/error.log debug;\nnginx.conf:11:    access_log /var/log/nginx/access.log;\nnginx.conf:20:        alias /usr/share/nginx/html/assets/;\nnginx.conf:26:        root /usr/share/nginx/html;\n63dc418",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01NTX1DtMhc94v237K5Vp1Gy",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 50,
+    "estimated_tokens_delta": 50,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "42ea6b1f-befa-4e40-83c7-6e0b1ac6f2c0"
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 263,
+    "estimated_tokens_delta": 213,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "70b555a5-4dfa-49c1-add5-bc8a5375c5de"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xihYHPVimXsHguYse",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAQSkQgKEAgkGAI4AUIIdGhpbmtpbmcSDHfvO0qp1xi3UECLbxoMrKo3wPLDA28IgWpkIjC8l3HCGY8qD0F+atUWUla34+i5Ko0U30SYHaRD1YU4ky6B+u7bEeoxSCysEz3h4DMqrgc376PcaQdx1G9K+mlDZthRbxhDZ+wvy6NjYXD4NMAFqvLwMRlnw35PKvjrq0y4Rf5tdCRgcn310HHk+mpL9TN1DS7s1BWorrhKcEghBEXPpGNM/NoVMyL8xOt0EiU/Jg/cs676EVBuVmR5Db7QmrMSt0Bvqc8rTd7PTtNDYx0L6Qs8DbjcanK+KY82fgykdB6p86romoCZwQOV/fFsNUyFnSjEpnsAFnUF9MywZH4kqyZsyI7s08Par1shGqaheMOmvLRFi9Hj8gQQKJhF5pGfWwTLqtBSekv1RjkTLG5++nGCEnkFfVjzcne8khvJznCLXrug2xkWpvnblS1SQKBTML+If8P69nM2SvdBfNri5+n+NmbLhJ3K6wNdvTzQGsHnH53+KQHAvezfDr/dHnFpa05JxG7i16Ym6kx81AwQl99/+f6pOh9D5dWZTDpAgTnTkYWRsJ+tOr8SuwBTE30os4Wr4NWqmpdOvYGkhlUFeAkMIAwt63v2ID36aFbmq4QymZt9vvHicAQNkQN6t4hWeO5Hud2UNJ5JtjIO0qMDQe04zXqmYztyEWsolroSpzBsAq/8j0NbqBikW3dPpkwm1QhddILYVa4tBwScBMaQHOysrEXTnd/lEG7FV00dDnMNcgGlUIUAJnvTy3KpyvK6Nl4HivRVYZiBEu/G3/JcbqqphSZpW0npTQ8a4lwrOJ/U7ScVYOECy/nnZ5pcBT8KIoc5NpFa0fSItpwbb+V0s/G+pQYkrcYe43u4G+6NLPwfm43/i0ueFQrT5s6MU8Ayhe+31LOE75uo1x248vYU0pDfG8qUQn+d/75ywsasFrHpzS++VTNqtUNdUUm27loRZtw3NkIhruT7lqwKwZaxBKo8EMFoMMAZGm0UOxTGmoQznOoxev+S9cdPGAgYFBhNbuQpv9EaxHawZ/ER20oN8u32K5OPMwirxNrn86j1NnpEuejMi5+tAYfDxAGgiEtAP+8MPEkYfLqWlkLiggbEXZafS7YIPilKZ74dpaOx1bU7vwC47+UOfVCAcLVRgZWp0S/PHFBrP0vsovMsMinfkzzW3yCVSKlY5ZrRwuOB265a0ue4NYrctSf3MZr79rp5JmwgPSsB+hwikQBNR84ryhBNk5YIQohttjzqD6TIUF+uK0mrrZilVLZrRiJ5p5x8sJ37dhYwo1LkVLmgsvHwF4NWiRnB9YCYybMsnJi7IXqJLHkG3JrMj4HzaYjgCf7MP4GRcNqSFyR1NFZytekYAQ=="
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1056,
+        "cache_read_input_tokens": 34336,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1056
+        },
+        "output_tokens": 10,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "53a6f643-b3ed-468b-a665-d49c1e8d8c19",
+    "timestamp": "2026-12-18T11:34:52.571Z",
+    "request_id": "req_011Ci97xicqJNW8DGP5vCyU6",
+    "thinking_duration_ms": 1572,
+    "thinking_display": "updates"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xihYHPVimXsHguYse",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "폰트 중복 로드 원인(preload 경로와 CSS 경로가 서로 다름)을 확인했습니다. 이제 HTML과 manifest를 씁니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1056,
+        "cache_read_input_tokens": 34336,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1056
+        },
+        "output_tokens": 10,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "2bc521ec-ea7f-4a46-8f66-49f12c7729fe",
+    "timestamp": "2026-12-18T11:34:52.571Z",
+    "request_id": "req_011Ci97xicqJNW8DGP5vCyU6"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xihYHPVimXsHguYse",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01FGipr1QpsyPuu12FGR9qjp",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job; sed -n 40,57p frontend/src/index.css | cat -n | sed 's/^ *\\([0-9]*\\)/\\1/' | head -20; sed -n 1,30p frontend/nginx.conf"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1056,
+        "cache_read_input_tokens": 34336,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1056
+        },
+        "output_tokens": 10,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "5247adfe-b4a8-4eec-926c-64a7edd51998",
+    "timestamp": "2026-12-18T11:34:53.310Z",
+    "request_id": "req_011Ci97xicqJNW8DGP5vCyU6",
+    "wire_tool_inputs": {
+      "toolu_01FGipr1QpsyPuu12FGR9qjp": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job; sed -n 40,57p frontend/src/index.css | cat -n | sed 's/^ *\\([0-9]*\\)/\\1/' | head -20; sed -n 1,30p frontend/nginx.conf"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01FGipr1QpsyPuu12FGR9qjp",
+          "type": "tool_result",
+          "content": "1\t}\n2\t\n3\t@font-face {\n4\t  font-family: \"Pretendard\";\n5\t  font-weight: 700;\n6\t  font-display: swap;\n7\t  src: local(\"Pretendard Bold\"),\n8\t    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n9\t}\n10\t\n11\t@font-face {\n12\t  font-family: \"Pretendard\";\n13\t  font-weight: 400;\n14\t  font-display: swap;\n15\t  src: local(\"Pretendard Regular\"),\n16\t    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n17\t}\n18\t\nserver {\n    # Nginx가 k12b105.p.ssafy.io의 하위 서비스로 동작할 때는 도메인 없이 포트만 사용\n    listen 5173;\n    \n    # 루트 디렉토리 설정\n    root /usr/share/nginx/html;\n    index index.html;\n\n    # 상세한 오류 로그 활성화\n    error_log /var/log/nginx/error.log debug;\n    access_log /var/log/nginx/access.log;\n\n    # SPA 라우팅을 위한 설정\n    location / {\n        try_files $uri $uri/ /index.html;\n    }\n\n    # 정적 파일 경로 명시적 설정\n    location /assets/ {\n        alias /usr/share/nginx/html/assets/;\n        try_files $uri =404;\n    }\n\n    # 아이콘 및 기타 루트 레벨 파일\n    location ~* \\.(ico|png|jpg|jpeg|svg)$ {\n        root /usr/share/nginx/html;\n        try_files $uri =404;\n        access_log off;\n        expires 7d;\n    }",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "9a744ffa-7344-4464-98bc-15d5b044bd8c",
+    "timestamp": "2026-12-18T11:34:53.516Z",
+    "tool_use_result": {
+      "stdout": "1\t}\n2\t\n3\t@font-face {\n4\t  font-family: \"Pretendard\";\n5\t  font-weight: 700;\n6\t  font-display: swap;\n7\t  src: local(\"Pretendard Bold\"),\n8\t    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");\n9\t}\n10\t\n11\t@font-face {\n12\t  font-family: \"Pretendard\";\n13\t  font-weight: 400;\n14\t  font-display: swap;\n15\t  src: local(\"Pretendard Regular\"),\n16\t    url(\"/fonts/woff2-subset/Pretendard-Regular.subset.woff2\") format(\"woff2\");\n17\t}\n18\t\nserver {\n    # Nginx가 k12b105.p.ssafy.io의 하위 서비스로 동작할 때는 도메인 없이 포트만 사용\n    listen 5173;\n    \n    # 루트 디렉토리 설정\n    root /usr/share/nginx/html;\n    index index.html;\n\n    # 상세한 오류 로그 활성화\n    error_log /var/log/nginx/error.log debug;\n    access_log /var/log/nginx/access.log;\n\n    # SPA 라우팅을 위한 설정\n    location / {\n        try_files $uri $uri/ /index.html;\n    }\n\n    # 정적 파일 경로 명시적 설정\n    location /assets/ {\n        alias /usr/share/nginx/html/assets/;\n        try_files $uri =404;\n    }\n\n    # 아이콘 및 기타 루트 레벨 파일\n    location ~* \\.(ico|png|jpg|jpeg|svg)$ {\n        root /usr/share/nginx/html;\n        try_files $uri =404;\n        access_log off;\n        expires 7d;\n    }",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01FGipr1QpsyPuu12FGR9qjp",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xxbTYH6E1WDzkUTcN",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01NcSohBYFv49NEhVMwUvDq8",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job; mkdir -p docs/issues; B=https://github.com/kub938/Hello-Job/blob/63dc4182f98b88613e530a557497b49bec2abe54\npython3 - \"$B\" <<'EOF'\nimport sys\nB=sys.argv[1]\nt=open('.claude/skills/issue-explainer/assets/template.html',encoding='utf-8').read()\ns=t.index('<main>'); e=t.index('</main>')\nhead=t[:s]\nhead=head.replace('#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}','같은 폰트 파일이 중복으로 로드돼요')\nL=lambda p,a,b,txt:f'<a href=\"{B}/{p}#L{a}-L{b}\"><code>{txt}</code></a>'\nbody=f'''<main>\n  <div class=\"meta\"><span>이슈 hj08 (번호 없음)</span><span>작성 기준 커밋 <code>63dc418</code></span><span>2026-12-18</span></div>\n  <h1>같은 폰트 파일이 중복으로 로드돼요</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\"><dl>\n    <dt>문제</dt><dd>첫 화면 로딩 시 네트워크 탭에 같은 Pretendard 웹폰트 요청이 두 번 나가고, 성능 측정에도 중복으로 잡힌다. 기대 동작은 폰트 파일당 1회 요청이다.</dd>\n    <dt>문제 원인</dt><dd><ol>\n      <li><code>index.html</code>의 preload가 <code>/fonts/Pretendard-Bold.subset.woff2</code>, <code>/fonts/Pretendard-Regular.subset.woff2</code>를 가리킨다. {L(\"frontend/index.html\",6,19,\"frontend/index.html:6-19\")}</li>\n      <li><code>@font-face</code>는 <code>/fonts/woff2-subset/...</code> 경로를 쓴다. 파일은 <code>woff2-subset/</code> 아래에만 있다. {L(\"frontend/src/index.css\",42,56,\"frontend/src/index.css:42-56\")}</li>\n      <li>두 URL이 달라 브라우저는 preload 캐시를 재사용하지 못하고 폰트를 별도로 한 번 더 요청한다. preload URL은 실제 파일이 없어, nginx <code>try_files ... /index.html</code> 때문에 index.html이 응답될 수 있다 <span class=\"badge guess\">추정</span> {L(\"frontend/nginx.conf\",13,15,\"frontend/nginx.conf:13-15\")}</li>\n    </ol></dd>\n    <dt>결과</dt><dd>폰트 요청이 중복되어 낭비되고, preload는 효과 없이 대역폭만 쓴다. 화면 글꼴 자체는 CSS 경로로 정상 적용된다.</dd>\n  </dl></div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <svg viewBox=\"0 0 760 220\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node hot\"><rect x=\"20\" y=\"20\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"120\" y=\"50\" text-anchor=\"middle\">index.html (preload)</text></g>\n      <g class=\"node hot\"><rect x=\"20\" y=\"140\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"120\" y=\"170\" text-anchor=\"middle\">src/index.css (@font-face)</text></g>\n      <g class=\"node\"><rect x=\"300\" y=\"140\" width=\"190\" height=\"50\" rx=\"8\"/><text x=\"395\" y=\"170\" text-anchor=\"middle\">src/main.tsx</text></g>\n      <g class=\"node\"><rect x=\"560\" y=\"20\" width=\"180\" height=\"50\" rx=\"8\"/><text x=\"650\" y=\"50\" text-anchor=\"middle\">/fonts/*.woff2 (없음)</text></g>\n      <g class=\"node\"><rect x=\"560\" y=\"140\" width=\"180\" height=\"50\" rx=\"8\"/><text x=\"650\" y=\"170\" text-anchor=\"middle\">/fonts/woff2-subset/*</text></g>\n      <path class=\"edge\" d=\"M220,45 L560,45\" marker-end=\"url(#arrow)\"/><text class=\"edge-label\" x=\"390\" y=\"38\" text-anchor=\"middle\">preload</text>\n      <path class=\"edge\" d=\"M300,165 L220,165\" marker-end=\"url(#arrow)\"/><text class=\"edge-label\" x=\"260\" y=\"158\" text-anchor=\"middle\">import</text>\n      <path class=\"edge\" d=\"M220,175 C260,215 500,215 560,175\" marker-end=\"url(#arrow)\"/><text class=\"edge-label\" x=\"390\" y=\"212\" text-anchor=\"middle\">url()</text>\n    </svg>\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\"><ol class=\"flow\">\n    <li>브라우저가 <code>index.html</code>을 파싱한다.</li>\n    <li class=\"hot\"><code>&lt;link rel=\"preload\"&gt;</code>로 <code>/fonts/Pretendard-*.subset.woff2</code> 요청 <span class=\"badge hot\">1차 요청</span></li>\n    <li><code>main.tsx</code>가 <code>index.css</code>를 import, 번들 CSS가 로드된다.</li>\n    <li class=\"hot\">텍스트에 Pretendard가 필요해지면 <code>@font-face</code>의 <code>/fonts/woff2-subset/*.woff2</code>를 요청. preload와 URL이 달라 재사용 불가 <span class=\"badge hot\">중복 요청</span></li>\n    <li>폰트 적용(<code>font-display: swap</code>).</li>\n  </ol></div>\n\n  <h2>모듈별 상세 동작</h2>\n  <div class=\"card hot\">\n    <h3><code>frontend/index.html</code> <span class=\"badge role\">진입 HTML</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl><dt>역할</dt><dd>Bold/Regular Pretendard 서브셋을 preload로 선요청.</dd>\n    <dt>동작</dt><dd>href가 <code>/fonts/Pretendard-*.subset.woff2</code> (<code>woff2-subset/</code> 누락).</dd>\n    <dt>이슈 관계</dt><dd>CSS가 쓰는 URL과 달라 별개 요청이 된다.</dd></dl>\n<pre><code><span class=\"ln\">6</span>&lt;link\n<span class=\"ln\">7</span>  rel=\"preload\"\n<span class=\"hl\"><span class=\"ln\">8</span>  href=\"/fonts/Pretendard-Bold.subset.woff2\"</span>\n<span class=\"ln\">9</span>  as=\"font\" type=\"font/woff2\" crossorigin\n<span class=\"ln\">10</span>/&gt;</code></pre>\n    {L(\"frontend/index.html\",6,19,\"frontend/index.html:6-19\")}\n  </div>\n  <div class=\"card hot\">\n    <h3><code>frontend/src/index.css</code> <span class=\"badge role\">스타일</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl><dt>역할</dt><dd>Pretendard 400/700 <code>@font-face</code> 선언(+ LINESeedKR, NEXONLv1Gothic).</dd>\n    <dt>동작</dt><dd><code>local()</code> 우선, 없으면 <code>/fonts/woff2-subset/...</code> url 로드.</dd>\n    <dt>이슈 관계</dt><dd>실제 존재하는 경로. preload 경로와 불일치.</dd></dl>\n<pre><code><span class=\"ln\">42</span>@font-face {{\n<span class=\"ln\">43</span>  font-family: \"Pretendard\";\n<span class=\"ln\">44</span>  font-weight: 700;\n<span class=\"ln\">46</span>  src: local(\"Pretendard Bold\"),\n<span class=\"hl\"><span class=\"ln\">47</span>    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");</span>\n<span class=\"ln\">48</span>}}</code></pre>\n    {L(\"frontend/src/index.css\",42,56,\"frontend/src/index.css:42-56\")}\n  </div>\n  <div class=\"card\">\n    <h3><code>frontend/nginx.conf</code> <span class=\"badge role\">서버 설정</span></h3>\n    <dl><dt>역할</dt><dd>SPA 폴백 <code>try_files $uri $uri/ /index.html</code>.</dd>\n    <dt>이슈 관계</dt><dd>없는 preload URL에 404 대신 index.html을 줄 수 있다 <span class=\"badge guess\">추정</span></dd></dl>\n    {L(\"frontend/nginx.conf\",13,15,\"frontend/nginx.conf:13-15\")}\n  </div>\n\n  <h2>추가로 확인할 점</h2>\n  <ul>\n    <li>실제 네트워크 탭에서 preload 요청이 404인지 index.html 200인지 확인하지 않았다.</li>\n    <li><code>local(\"Pretendard ...\")</code> 설치 환경에서는 CSS 쪽 요청이 생기지 않아 증상이 다를 수 있다.</li>\n    <li>이슈의 \"서브셋 작업\" 이전 경로(<code>/fonts/Pretendard-*.woff2</code>)가 preload에 남은 것으로 보이나 이력은 확인하지 않았다 <span class=\"badge guess\">추정</span></li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"{B}/frontend/index.html\"><code>frontend/index.html</code></a> — preload 선언</li>\n    <li><a href=\"{B}/frontend/src/index.css\"><code>frontend/src/index.css</code></a> — @font-face</li>\n    <li><a href=\"{B}/frontend/nginx.conf\"><code>frontend/nginx.conf</code></a> — SPA 폴백</li>\n    <li><a href=\"{B}/frontend/vite.config.ts\"><code>frontend/vite.config.ts</code></a> — 빌드 설정(public 정적 복사)</li>\n  </ul>\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n'''\nopen('docs/issues/hj08-duplicate-font-load.html','w',encoding='utf-8').write(head+body+t[e:])\nEOF\nls docs/issues/hj08*"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1018,
+        "cache_read_input_tokens": 35392,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1018
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "6cf5b4d0-6260-4801-92c2-2439b15e5bb1",
+    "timestamp": "2026-12-18T11:35:16.559Z",
+    "request_id": "req_011Ci97xxWzkmbmRkhyBnALt",
+    "wire_tool_inputs": {
+      "toolu_01NcSohBYFv49NEhVMwUvDq8": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job; mkdir -p docs/issues; B=https://github.com/kub938/Hello-Job/blob/63dc4182f98b88613e530a557497b49bec2abe54\npython3 - \"$B\" <<'EOF'\nimport sys\nB=sys.argv[1]\nt=open('.claude/skills/issue-explainer/assets/template.html',encoding='utf-8').read()\ns=t.index('<main>'); e=t.index('</main>')\nhead=t[:s]\nhead=head.replace('#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}','같은 폰트 파일이 중복으로 로드돼요')\nL=lambda p,a,b,txt:f'<a href=\"{B}/{p}#L{a}-L{b}\"><code>{txt}</code></a>'\nbody=f'''<main>\n  <div class=\"meta\"><span>이슈 hj08 (번호 없음)</span><span>작성 기준 커밋 <code>63dc418</code></span><span>2026-12-18</span></div>\n  <h1>같은 폰트 파일이 중복으로 로드돼요</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\"><dl>\n    <dt>문제</dt><dd>첫 화면 로딩 시 네트워크 탭에 같은 Pretendard 웹폰트 요청이 두 번 나가고, 성능 측정에도 중복으로 잡힌다. 기대 동작은 폰트 파일당 1회 요청이다.</dd>\n    <dt>문제 원인</dt><dd><ol>\n      <li><code>index.html</code>의 preload가 <code>/fonts/Pretendard-Bold.subset.woff2</code>, <code>/fonts/Pretendard-Regular.subset.woff2</code>를 가리킨다. {L(\"frontend/index.html\",6,19,\"frontend/index.html:6-19\")}</li>\n      <li><code>@font-face</code>는 <code>/fonts/woff2-subset/...</code> 경로를 쓴다. 파일은 <code>woff2-subset/</code> 아래에만 있다. {L(\"frontend/src/index.css\",42,56,\"frontend/src/index.css:42-56\")}</li>\n      <li>두 URL이 달라 브라우저는 preload 캐시를 재사용하지 못하고 폰트를 별도로 한 번 더 요청한다. preload URL은 실제 파일이 없어, nginx <code>try_files ... /index.html</code> 때문에 index.html이 응답될 수 있다 <span class=\"badge guess\">추정</span> {L(\"frontend/nginx.conf\",13,15,\"frontend/nginx.conf:13-15\")}</li>\n    </ol></dd>\n    <dt>결과</dt><dd>폰트 요청이 중복되어 낭비되고, preload는 효과 없이 대역폭만 쓴다. 화면 글꼴 자체는 CSS 경로로 정상 적용된다.</dd>\n  </dl></div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <svg viewBox=\"0 0 760 220\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\"><path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node hot\"><rect x=\"20\" y=\"20\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"120\" y=\"50\" text-anchor=\"middle\">index.html (preload)</text></g>\n      <g class=\"node hot\"><rect x=\"20\" y=\"140\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"120\" y=\"170\" text-anchor=\"middle\">src/index.css (@font-face)</text></g>\n      <g class=\"node\"><rect x=\"300\" y=\"140\" width=\"190\" height=\"50\" rx=\"8\"/><text x=\"395\" y=\"170\" text-anchor=\"middle\">src/main.tsx</text></g>\n      <g class=\"node\"><rect x=\"560\" y=\"20\" width=\"180\" height=\"50\" rx=\"8\"/><text x=\"650\" y=\"50\" text-anchor=\"middle\">/fonts/*.woff2 (없음)</text></g>\n      <g class=\"node\"><rect x=\"560\" y=\"140\" width=\"180\" height=\"50\" rx=\"8\"/><text x=\"650\" y=\"170\" text-anchor=\"middle\">/fonts/woff2-subset/*</text></g>\n      <path class=\"edge\" d=\"M220,45 L560,45\" marker-end=\"url(#arrow)\"/><text class=\"edge-label\" x=\"390\" y=\"38\" text-anchor=\"middle\">preload</text>\n      <path class=\"edge\" d=\"M300,165 L220,165\" marker-end=\"url(#arrow)\"/><text class=\"edge-label\" x=\"260\" y=\"158\" text-anchor=\"middle\">import</text>\n      <path class=\"edge\" d=\"M220,175 C260,215 500,215 560,175\" marker-end=\"url(#arrow)\"/><text class=\"edge-label\" x=\"390\" y=\"212\" text-anchor=\"middle\">url()</text>\n    </svg>\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\"><ol class=\"flow\">\n    <li>브라우저가 <code>index.html</code>을 파싱한다.</li>\n    <li class=\"hot\"><code>&lt;link rel=\"preload\"&gt;</code>로 <code>/fonts/Pretendard-*.subset.woff2</code> 요청 <span class=\"badge hot\">1차 요청</span></li>\n    <li><code>main.tsx</code>가 <code>index.css</code>를 import, 번들 CSS가 로드된다.</li>\n    <li class=\"hot\">텍스트에 Pretendard가 필요해지면 <code>@font-face</code>의 <code>/fonts/woff2-subset/*.woff2</code>를 요청. preload와 URL이 달라 재사용 불가 <span class=\"badge hot\">중복 요청</span></li>\n    <li>폰트 적용(<code>font-display: swap</code>).</li>\n  </ol></div>\n\n  <h2>모듈별 상세 동작</h2>\n  <div class=\"card hot\">\n    <h3><code>frontend/index.html</code> <span class=\"badge role\">진입 HTML</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl><dt>역할</dt><dd>Bold/Regular Pretendard 서브셋을 preload로 선요청.</dd>\n    <dt>동작</dt><dd>href가 <code>/fonts/Pretendard-*.subset.woff2</code> (<code>woff2-subset/</code> 누락).</dd>\n    <dt>이슈 관계</dt><dd>CSS가 쓰는 URL과 달라 별개 요청이 된다.</dd></dl>\n<pre><code><span class=\"ln\">6</span>&lt;link\n<span class=\"ln\">7</span>  rel=\"preload\"\n<span class=\"hl\"><span class=\"ln\">8</span>  href=\"/fonts/Pretendard-Bold.subset.woff2\"</span>\n<span class=\"ln\">9</span>  as=\"font\" type=\"font/woff2\" crossorigin\n<span class=\"ln\">10</span>/&gt;</code></pre>\n    {L(\"frontend/index.html\",6,19,\"frontend/index.html:6-19\")}\n  </div>\n  <div class=\"card hot\">\n    <h3><code>frontend/src/index.css</code> <span class=\"badge role\">스타일</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl><dt>역할</dt><dd>Pretendard 400/700 <code>@font-face</code> 선언(+ LINESeedKR, NEXONLv1Gothic).</dd>\n    <dt>동작</dt><dd><code>local()</code> 우선, 없으면 <code>/fonts/woff2-subset/...</code> url 로드.</dd>\n    <dt>이슈 관계</dt><dd>실제 존재하는 경로. preload 경로와 불일치.</dd></dl>\n<pre><code><span class=\"ln\">42</span>@font-face {{\n<span class=\"ln\">43</span>  font-family: \"Pretendard\";\n<span class=\"ln\">44</span>  font-weight: 700;\n<span class=\"ln\">46</span>  src: local(\"Pretendard Bold\"),\n<span class=\"hl\"><span class=\"ln\">47</span>    url(\"/fonts/woff2-subset/Pretendard-Bold.subset.woff2\") format(\"woff2\");</span>\n<span class=\"ln\">48</span>}}</code></pre>\n    {L(\"frontend/src/index.css\",42,56,\"frontend/src/index.css:42-56\")}\n  </div>\n  <div class=\"card\">\n    <h3><code>frontend/nginx.conf</code> <span class=\"badge role\">서버 설정</span></h3>\n    <dl><dt>역할</dt><dd>SPA 폴백 <code>try_files $uri $uri/ /index.html</code>.</dd>\n    <dt>이슈 관계</dt><dd>없는 preload URL에 404 대신 index.html을 줄 수 있다 <span class=\"badge guess\">추정</span></dd></dl>\n    {L(\"frontend/nginx.conf\",13,15,\"frontend/nginx.conf:13-15\")}\n  </div>\n\n  <h2>추가로 확인할 점</h2>\n  <ul>\n    <li>실제 네트워크 탭에서 preload 요청이 404인지 index.html 200인지 확인하지 않았다.</li>\n    <li><code>local(\"Pretendard ...\")</code> 설치 환경에서는 CSS 쪽 요청이 생기지 않아 증상이 다를 수 있다.</li>\n    <li>이슈의 \"서브셋 작업\" 이전 경로(<code>/fonts/Pretendard-*.woff2</code>)가 preload에 남은 것으로 보이나 이력은 확인하지 않았다 <span class=\"badge guess\">추정</span></li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"{B}/frontend/index.html\"><code>frontend/index.html</code></a> — preload 선언</li>\n    <li><a href=\"{B}/frontend/src/index.css\"><code>frontend/src/index.css</code></a> — @font-face</li>\n    <li><a href=\"{B}/frontend/nginx.conf\"><code>frontend/nginx.conf</code></a> — SPA 폴백</li>\n    <li><a href=\"{B}/frontend/vite.config.ts\"><code>frontend/vite.config.ts</code></a> — 빌드 설정(public 정적 복사)</li>\n  </ul>\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n'''\nopen('docs/issues/hj08-duplicate-font-load.html','w',encoding='utf-8').write(head+body+t[e:])\nEOF\nls docs/issues/hj08*"
+      }
+    }
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97xxbTYH6E1WDzkUTcN",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_016KCTZCv7pumHeZaeqDeg3G",
+          "name": "Write",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/manifest.json",
+            "content": "{ \"files\": [\"frontend/index.html\", \"frontend/src/index.css\", \"frontend/nginx.conf\", \"frontend/vite.config.ts\"] }\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 1018,
+        "cache_read_input_tokens": 35392,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 1018
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "42f15568-d7ea-4ee2-9064-8401d723922f",
+    "timestamp": "2026-12-18T11:35:17.121Z",
+    "request_id": "req_011Ci97xxWzkmbmRkhyBnALt",
+    "wire_tool_inputs": {
+      "toolu_016KCTZCv7pumHeZaeqDeg3G": {
+        "file_path": "/home/runner/work/_temp/cbm/manifest.json",
+        "content": "{ \"files\": [\"frontend/index.html\", \"frontend/src/index.css\", \"frontend/nginx.conf\", \"frontend/vite.config.ts\"] }\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01NcSohBYFv49NEhVMwUvDq8",
+          "type": "tool_result",
+          "content": "docs/issues/hj08-duplicate-font-load.html",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "b7cea174-132a-439e-87b1-f341953ff945",
+    "timestamp": "2026-12-18T11:35:17.285Z",
+    "tool_use_result": {
+      "stdout": "docs/issues/hj08-duplicate-font-load.html",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01NcSohBYFv49NEhVMwUvDq8",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_016KCTZCv7pumHeZaeqDeg3G",
+          "type": "tool_result",
+          "content": "File created successfully at: /home/runner/work/_temp/cbm/manifest.json (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "dbaa6c85-7061-4a1c-93f6-3a90948c5dfb",
+    "timestamp": "2026-12-18T11:35:17.295Z",
+    "tool_use_result": {
+      "type": "create",
+      "filePath": "/home/runner/work/_temp/cbm/manifest.json",
+      "content": "{ \"files\": [\"frontend/index.html\", \"frontend/src/index.css\", \"frontend/nginx.conf\", \"frontend/vite.config.ts\"] }\n",
+      "structuredPatch": [],
+      "originalFile": null,
+      "userModified": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_016KCTZCv7pumHeZaeqDeg3G",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci97ziJnPeGpANT4uS62d",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "설명 HTML을 `docs/issues/hj08-duplicate-font-load.html`에 만들고, `/home/runner/work/_temp/cbm/manifest.json`도 썼습니다. 스킬의 6단계(커밋, push, 댓글)는 하지 않았습니다. 브라우저로 열어 렌더링을 확인하지는 않았습니다.\n\n**원인.** `frontend/index.html:6-19`의 preload는 `/fonts/Pretendard-Bold.subset.woff2` 같은 경로를 가리킵니다. `frontend/src/index.css:42-56`의 `@font-face`는 `/fonts/woff2-subset/Pretendard-*.subset.woff2`를 씁니다. 실제 파일은 `public/fonts/woff2-subset/`에만 있습니다. 두 URL이 달라서 브라우저가 preload 결과를 재사용하지 못하고, 같은 폰트를 두 번 요청합니다.\n\n**추정으로 표시한 부분.** `frontend/nginx.conf`의 SPA 폴백(`try_files ... /index.html`) 때문에, 없는 preload URL에 404 대신 `index.html`이 응답될 수 있다고 봤습니다. 네트워크 탭에서 실제 응답을 확인하지는 않았습니다.\n\n**manifest.json.** 수정 후보 파일을 관련도 순으로 4개 넣었습니다.\n1. `frontend/index.html`\n2. `frontend/src/index.css`\n3. `frontend/nginx.conf`\n4. `frontend/vite.config.ts`\n\n**이슈 번호.** 이슈 본문에 번호가 없어서 문서 안에는 \"이슈 hj08 (번호 없음)\"으로 적었습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4155,
+        "cache_read_input_tokens": 36410,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4155
+        },
+        "output_tokens": 613,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "uuid": "53b69188-9c6c-4fa9-a15f-3c21829d4185",
+    "timestamp": "2026-12-18T11:35:21.100Z",
+    "request_id": "req_011Ci97ziDKoFvWntSVTfjq5"
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.66,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.27,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "84f11f07-5ce2-4077-a4d1-e19f938831f0",
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "written_at": "2026-12-18T11:35:21.105Z"
+  },
+  {
+    "duration_api_ms": 42918,
+    "stop_reason": "end_turn",
+    "session_id": "1fa5714d-3ae8-4181-9e4d-9279b9b7a0c8",
+    "total_cost_usd": 0.1844512,
+    "usage": {
+      "input_tokens": 18,
+      "cache_creation_input_tokens": 25187,
+      "cache_read_input_tokens": 228945,
+      "output_tokens": 6042,
+      "output_tokens_details": {
+        "thinking_tokens": 219
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 25187,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 613,
+          "cache_read_input_tokens": 36410,
+          "cache_creation_input_tokens": 4155,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 4155
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-haiku-5-5": {
+        "inputTokens": 1622,
+        "outputTokens": 381,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0003527,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 359,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-sonnet-5-5": {
+        "inputTokens": 18,
+        "outputTokens": 6042,
+        "cacheReadInputTokens": 228945,
+        "cacheCreationInputTokens": 25187,
+        "webSearchRequests": 0,
+        "costUSD": 0.1840985,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 219,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 25187,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 12,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "설명 HTML을 `docs/issues/hj08-duplicate-font-load.html`에 만들고, `/home/runner/work/_temp/cbm/manifest.json`도 썼습니다. 스킬의 6단계(커밋, push, 댓글)는 하지 않았습니다. 브라우저로 열어 렌더링을 확인하지는 않았습니다.\n\n**원인.** `frontend/index.html:6-19`의 preload는 `/fonts/Pretendard-Bold.subset.woff2` 같은 경로를 가리킵니다. `frontend/src/index.css:42-56`의 `@font-face`는 `/fonts/woff2-subset/Pretendard-*.subset.woff2`를 씁니다. 실제 파일은 `public/fonts/woff2-subset/`에만 있습니다. 두 URL이 달라서 브라우저가 preload 결과를 재사용하지 못하고, 같은 폰트를 두 번 요청합니다.\n\n**추정으로 표시한 부분.** `frontend/nginx.conf`의 SPA 폴백(`try_files ... /index.html`) 때문에, 없는 preload URL에 404 대신 `index.html`이 응답될 수 있다고 봤습니다. 네트워크 탭에서 실제 응답을 확인하지는 않았습니다.\n\n**manifest.json.** 수정 후보 파일을 관련도 순으로 4개 넣었습니다.\n1. `frontend/index.html`\n2. `frontend/src/index.css`\n3. `frontend/nginx.conf`\n4. `frontend/vite.config.ts`\n\n**이슈 번호.** 이슈 본문에 번호가 없어서 문서 안에는 \"이슈 hj08 (번호 없음)\"으로 적었습니다.",
+    "ttft_ms": 1733,
+    "type": "result",
+    "duration_ms": 41972,
+    "uuid": "dce4adc1-5ba0-4464-a842-9c66321b7116",
+    "ttft_stream_ms": 1283,
+    "time_to_request_ms": 594,
+    "first_content_frame_ms": 1283,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "model_usage_since_last_result": {
+      "claude-haiku-5-5": {
+        "inputTokens": 1622,
+        "outputTokens": 381,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0003527,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 359,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-sonnet-5-5": {
+        "inputTokens": 18,
+        "outputTokens": 6042,
+        "cacheReadInputTokens": 228945,
+        "cacheCreationInputTokens": 25187,
+        "webSearchRequests": 0,
+        "costUSD": 0.1840985,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 219,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 25187,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "written_at": "2026-12-18T11:35:21.107Z"
+  }
+]
