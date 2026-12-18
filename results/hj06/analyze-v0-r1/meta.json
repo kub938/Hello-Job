@@ -1,0 +1,15 @@
+{
+  "case": "hj06",
+  "phase": "analyze",
+  "variant": "v0",
+  "rep": "1",
+  "base_sha": "cb8712cfe66b9247b9802aeca978ce7839e5b70a",
+  "run_id": "50286564635",
+  "workflow_seconds": 96,
+  "claude_outcome": "success",
+  "build_before": "",
+  "build_after": "",
+  "branch": "",
+  "graph_seconds": "",
+  "graph_edges": ""
+}

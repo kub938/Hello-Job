@@ -1,0 +1,17 @@
+{ "files": [
+  "frontend/src/pages/Resume/ProjectForm.tsx",
+  "frontend/src/pages/Resume/ExperienceForm.tsx",
+  "frontend/src/components/Modal.tsx",
+  "frontend/src/components/Common/DetailModal.tsx",
+  "frontend/src/pages/Mypage/components/Schedule/ScheduleModal.tsx",
+  "frontend/src/pages/CoverLetterAnalysis/InputQuestion/InputQuestion.tsx",
+  "frontend/src/pages/CoverLetterAnalysis/AddModal/AddAnalysisModal.tsx",
+  "frontend/src/pages/CoverLetterAnalysis/SearchInputModal/CompanySearch.tsx",
+  "frontend/src/pages/Mypage/components/MyExperience/ReadMyExperience.tsx",
+  "frontend/src/pages/Mypage/components/MyProject/ReadMyProject.tsx",
+  "frontend/src/pages/Mypage/components/ReadCoverLetter.tsx",
+  "frontend/src/pages/JobResearch/components/ReadJob.tsx",
+  "frontend/src/pages/CoverLetterAnalysis/SelectModal/SelectModal.tsx",
+  "frontend/src/pages/Mypage/components/MyExperience/MyExperience.tsx",
+  "frontend/src/index.css"
+] }

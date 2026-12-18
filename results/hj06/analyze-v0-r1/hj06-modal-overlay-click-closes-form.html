@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#hj06 입력 폼 바깥을 누르면 창이 닫혀서 입력하던 내용이 날아가요</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;
+    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;
+    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;
+      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;
+      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .card.hot { border-color: var(--hot); background: var(--hot-soft); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }
+  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }
+  .badge.role { color: var(--accent); background: var(--accent-soft); }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  dd ol, dd ul { margin: 0; padding-left: 20px; }
+  dd li + li { margin-top: 4px; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  pre code { background: none; padding: 0; display: block; }
+  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }
+  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }
+  .diagram { overflow-x: auto; }
+  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  .diagram svg text { fill: var(--text); font: 13px -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }
+  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .diagram .edge-label { fill: var(--muted); font-size: 11px; }
+  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }
+  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }
+  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }
+  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+  ol.flow li.hot { border-left-color: var(--hot); }
+  ol.flow li.hot::before { background: var(--hot); color: #fff; }
+  ul.files { padding-left: 18px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">
+    <span><a href="https://github.com/kub938/Hello-Job/issues">이슈 #hj06</a></span>
+    <span>작성 기준 커밋 <code>cb8712c</code></span>
+    <span>2026-12-18</span>
+  </div>
+  <h1>입력 폼 바깥을 누르면 창이 닫혀서 입력하던 내용이 날아가요</h1>
+
+  <h2>이슈 요약</h2>
+  <div class="card">
+    <dl>
+      <dt>문제</dt><dd>모달 입력 폼에서 내용을 쓰다가 어두운 배경(오버레이)을 누르면 모달이 바로 닫힌다. 기대 동작은 X 버튼으로만 닫히는 것이다.</dd>
+      <dt>문제 원인</dt><dd>
+        <ul>
+          <li>입력 폼 모달은 오버레이 <code>div</code>에 <code>onClick</code>을 걸고, <code>e.target === e.currentTarget</code>이면 <code>onClose()</code>를 호출한다. 이 로직이 공통 모달과 폼마다 따로 복붙돼 있다.
+            (<a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ExperienceForm.tsx#L23-L27">ExperienceForm.tsx:23-27</a>,
+            <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ProjectForm.tsx#L25-L29">ProjectForm.tsx:25-29</a>,
+            <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/components/Modal.tsx#L40-L44">Modal.tsx:40-44</a>,
+            <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/components/Common/DetailModal.tsx#L13-L17">DetailModal.tsx:13-17</a>)</li>
+          <li><code>onClose</code>가 부모에서 모달을 언마운트하므로 폼 <code>useState</code>(<code>formData</code>)가 사라져 입력이 유실된다.
+            (<a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Mypage/components/MyExperience/MyExperience.tsx#L179-L181">MyExperience.tsx:179-181</a>)</li>
+          <li>폼에는 X 버튼이 없고 하단 "취소" 버튼만 있다. <span class="badge guess">추정</span> 이슈가 말한 폼이 정확히 어느 것인지는 특정되지 않았다.</li>
+        </ul>
+      </dd>
+      <dt>결과</dt><dd>긴 입력 중 실수로 바깥을 누르면 확인 없이 폼이 닫히고 작성 내용이 모두 사라진다.</dd>
+    </dl>
+  </div>
+
+  <h2>연관 모듈 지도</h2>
+  <div class="card diagram">
+    <svg viewBox="0 0 760 270" role="img" aria-label="모듈 관계도">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <g class="node"><rect x="10" y="20" width="190" height="44" rx="8"/><text x="105" y="47" text-anchor="middle">MyExperience / MyProject</text></g>
+      <g class="node"><rect x="10" y="110" width="190" height="44" rx="8"/><text x="105" y="137" text-anchor="middle">QuestionItem</text></g>
+      <g class="node"><rect x="10" y="200" width="190" height="44" rx="8"/><text x="105" y="227" text-anchor="middle">Read* → DetailModal</text></g>
+      <g class="node hot"><rect x="290" y="45" width="190" height="44" rx="8"/><text x="385" y="72" text-anchor="middle">ExperienceForm / ProjectForm</text></g>
+      <g class="node hot"><rect x="290" y="200" width="190" height="44" rx="8"/><text x="385" y="227" text-anchor="middle">Modal / DetailModal</text></g>
+      <g class="node"><rect x="570" y="45" width="180" height="44" rx="8"/><text x="660" y="72" text-anchor="middle">index.css .modal-overlay</text></g>
+      <path class="edge" d="M200,42 L290,60" marker-end="url(#arrow)"/>
+      <path class="edge" d="M200,132 L290,78" marker-end="url(#arrow)"/>
+      <path class="edge" d="M200,222 L290,222" marker-end="url(#arrow)"/>
+      <path class="edge" d="M480,67 L570,67" marker-end="url(#arrow)"/>
+      <path class="edge" d="M480,215 L600,92" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="525" y="60" text-anchor="middle">style</text>
+    </svg>
+    <div class="legend"><span class="swatch"></span>빨간색 칸 = 이슈 발생 지점</div>
+  </div>
+
+  <h2>동작 흐름</h2>
+  <div class="card">
+    <ol class="flow">
+      <li>마이페이지 또는 자소서 질문 화면에서 "추가"를 눌러 <code>ExperienceForm</code>/<code>ProjectForm</code>을 연다 (<code>isPostModalOpen</code> / <code>projectFormOpen</code> 등).</li>
+      <li>사용자가 입력하면 <code>handleChange</code>가 <code>formData</code> 상태를 갱신한다.</li>
+      <li>사용자가 어두운 배경을 클릭한다 → 오버레이 <code>onClick</code> 실행.</li>
+      <li class="hot"><code>e.target === e.currentTarget</code>이 참이라 <code>onClose()</code> 호출 <span class="badge hot">증상 발생</span></li>
+      <li class="hot">부모가 <code>false</code>로 상태를 바꿔 폼이 언마운트되고 <code>formData</code>가 사라진다. <span class="badge hot">증상 발생</span></li>
+    </ol>
+  </div>
+
+  <h2>모듈별 상세 동작</h2>
+
+  <div class="card hot">
+    <h3><code>frontend/src/pages/Resume/ExperienceForm.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>경험 추가 입력 폼 모달. 자체 오버레이를 렌더한다.</dd>
+      <dt>입력</dt><dd><code>onClose</code> prop, 입력 이벤트</dd>
+      <dt>동작</dt><dd><code>formData</code> 상태 관리, 제출 성공 시 <code>onClose</code>. 오버레이 클릭 핸들러가 직접 구현돼 있다.</dd>
+      <dt>출력</dt><dd>모달 UI, 하단 "취소" 버튼(X 버튼 없음)</dd>
+      <dt>이슈 관계</dt><dd>오버레이 클릭 시 닫힘의 직접 원인.</dd>
+    </dl>
+    <pre><code><span class="ln">23</span>const handleOverlayClick = (e: React.MouseEvent&lt;HTMLDivElement&gt;) =&gt; {
+<span class="hl"><span class="ln">24</span>  if (e.target === e.currentTarget) {</span>
+<span class="hl"><span class="ln">25</span>    onClose();</span>
+<span class="ln">26</span>  }
+<span class="ln">27</span>};</code></pre>
+    <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ExperienceForm.tsx#L23-L27">ExperienceForm.tsx:23-27</a>
+  </div>
+
+  <div class="card hot">
+    <h3><code>frontend/src/pages/Resume/ProjectForm.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>프로젝트 추가 입력 폼 모달.</dd>
+      <dt>동작</dt><dd>ExperienceForm과 같은 구조. 입력 필드가 더 많아 유실 피해가 크다.</dd>
+      <dt>이슈 관계</dt><dd>동일한 오버레이 클릭 닫힘 (<a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ProjectForm.tsx#L25-L29">25-29</a>, 오버레이 렌더 <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ProjectForm.tsx#L53">53</a>).</dd>
+    </dl>
+  </div>
+
+  <div class="card hot">
+    <h3><code>frontend/src/components/Modal.tsx</code>, <code>components/Common/DetailModal.tsx</code> <span class="badge role">공통 모달</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd><code>Modal</code>은 제목/확인/취소가 있는 모달, <code>DetailModal</code>은 children을 감싸는 오버레이. 둘 다 오버레이 클릭·(Modal은) ESC로 닫는다.</dd>
+      <dt>동작</dt><dd><code>Modal</code>: <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/components/Modal.tsx#L28-L44">ESC 및 오버레이 클릭</a>. <code>DetailModal</code>: <a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/components/Common/DetailModal.tsx#L13-L17">오버레이 클릭</a>.</dd>
+      <dt>이슈 관계</dt><dd><code>ReadMyExperience</code>·<code>ReadMyProject</code>·<code>ReadCoverLetter</code>·<code>ReadJob</code> 등 수정 가능한 폼이 이 모달 안에 뜬다 <span class="badge guess">추정</span> (사용처 import는 확인, 수정 입력 여부는 일부만 확인). 닫기 방식을 옵션화할 지점이다.</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/pages/CoverLetterAnalysis/*</code>, <code>ScheduleModal.tsx</code> 등 <span class="badge role">개별 모달</span></h3>
+    <dl>
+      <dt>역할</dt><dd><code>AddAnalysisModal</code>, <code>InputQuestion</code>, <code>CompanySearch</code>, <code>SelectModal</code>, <code>CategorySelectModal</code>, <code>ScheduleModal</code>이 각자 오버레이 클릭 닫기를 별도로 구현한다.</dd>
+      <dt>이슈 관계</dt><dd>입력 필드가 있는 모달(<code>InputQuestion</code>의 제목 입력, <code>ScheduleModal</code>)은 같은 증상을 가진다. 공통화 없이 파일마다 수정해야 한다.</dd>
+    </dl>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/index.css</code> <span class="badge role">스타일</span></h3>
+    <dl>
+      <dt>역할</dt><dd><code>.modal-overlay</code>(고정 전체 화면, 반투명 배경)와 <code>.modal-container</code> 정의 (<a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/index.css#L228-L237">228-237</a>).</dd>
+      <dt>이슈 관계</dt><dd>닫기 동작과 무관. 폼에 X 버튼을 넣을 때 <code>.modal-container</code>가 <code>relative</code>라 절대 위치 배치가 가능하다.</dd>
+    </dl>
+  </div>
+
+  <h2>추가로 확인할 점</h2>
+  <ul>
+    <li>이슈가 가리키는 폼이 어느 것인지 불명확하다. 입력이 긴 폼은 <code>ProjectForm</code>, <code>ExperienceForm</code>, <code>ScheduleModal</code>이 유력하다.</li>
+    <li>"입력 폼"만 바꿀지, 공통 <code>Modal</code>/<code>DetailModal</code>에 닫기 방식 옵션을 둘지 결정이 필요하다. 읽기 전용 상세 모달은 바깥 클릭 닫기가 유용할 수 있다.</li>
+    <li>ESC로 닫히는 <code>Modal</code> 동작도 입력 유실 위험이 있어 같이 정책을 정해야 한다.</li>
+  </ul>
+
+  <h2>참고 파일</h2>
+  <ul class="files">
+    <li><a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ExperienceForm.tsx"><code>frontend/src/pages/Resume/ExperienceForm.tsx</code></a> — 경험 추가 폼</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/pages/Resume/ProjectForm.tsx"><code>frontend/src/pages/Resume/ProjectForm.tsx</code></a> — 프로젝트 추가 폼</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/components/Modal.tsx"><code>frontend/src/components/Modal.tsx</code></a> — 공통 모달</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/components/Common/DetailModal.tsx"><code>frontend/src/components/Common/DetailModal.tsx</code></a> — 상세 모달 래퍼</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/cb8712cfe66b9247b9802aeca978ce7839e5b70a/frontend/src/index.css"><code>frontend/src/index.css</code></a> — 모달 스타일</li>
+  </ul>
+
+  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>
+</main>
+</body>
+</html>
