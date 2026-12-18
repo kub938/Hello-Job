@@ -1,0 +1,8 @@
+{ "files": [
+  "frontend/src/pages/Interview/pages/PreparePage.tsx",
+  "frontend/src/hooks/interviewHooks.ts",
+  "frontend/src/store/interviewStore.ts",
+  "frontend/src/pages/Interview/components/CategorySelectModal.tsx",
+  "frontend/src/api/interviewApi.ts",
+  "frontend/src/pages/Interview/components/InterviewPreparationModal.tsx"
+] }
