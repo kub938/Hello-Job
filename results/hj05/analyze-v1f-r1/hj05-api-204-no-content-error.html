@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hj05 API가 204(내용 없음)로 응답하면 화면에서 에러가 나요</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;
+    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;
+    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;
+      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;
+      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .card.hot { border-color: var(--hot); background: var(--hot-soft); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }
+  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }
+  .badge.role { color: var(--accent); background: var(--accent-soft); }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  dd ol, dd ul { margin: 0; padding-left: 20px; }
+  dd li + li { margin-top: 4px; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  pre code { background: none; padding: 0; display: block; }
+  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }
+  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }
+  .diagram { overflow-x: auto; }
+  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  .diagram svg text { fill: var(--text); font: 13px -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }
+  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .diagram .edge-label { fill: var(--muted); font-size: 11px; }
+  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }
+  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }
+  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }
+  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+  ol.flow li.hot { border-left-color: var(--hot); }
+  ol.flow li.hot::before { background: var(--hot); color: #fff; }
+  ul.files { padding-left: 18px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">
+    <span>이슈 hj05</span>
+    <span>작성 기준 커밋 <code>b68cb36</code></span>
+    <span>2026-12-18</span>
+  </div>
+  <h1>API가 204(내용 없음)로 응답하면 화면에서 에러가 나요</h1>
+
+  <h2>이슈 요약</h2>
+  <div class="card">
+    <dl>
+      <dt>문제</dt><dd>백엔드가 본문 없는 204 No Content로 성공 응답하면, 화면이 "데이터 없음" 안내 대신 에러가 나거나 깨진다. 어느 화면인지는 이슈에 적혀 있지 않다.</dd>
+      <dt>문제 원인</dt><dd>
+        <ol>
+          <li>axios 응답 인터셉터는 성공 응답을 그대로 통과시키고 에러만 처리한다. 204를 따로 다루는 코드는 없다. (<a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/api/instance.ts#L100-L101">instance.ts:100-101</a>)</li>
+          <li>204이면 <code>response.data</code>는 <code>undefined</code>나 배열이 아니라 빈 문자열 <code>""</code>이다. <span class="badge guess">추정</span> 코드로는 실행 확인을 못 했고 axios의 기본 동작 기준이다.</li>
+          <li>API 함수는 <code>authApi.get&lt;T[]&gt;</code>로 배열 타입만 선언하고, 훅은 <code>response.data</code>를 그대로 반환한다. 빈 응답을 구분하는 단계가 없다. (<a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/hooks/scheduleHooks.ts#L27-L34">scheduleHooks.ts:27-34</a>)</li>
+          <li>화면은 데이터가 배열이라고 가정하고 쓴다. 그래서 화면마다 증상이 다르다.
+            <ul>
+              <li>기업 목록: <code>corporateList?.map</code>에서 <code>""</code>는 nullish가 아니라 <code>""?.map</code>이 <code>undefined</code>를 호출해 TypeError가 난다. (<a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/CorporateSearch/CorporateSearch.tsx#L50-L58">CorporateSearch.tsx:50-58</a>)</li>
+              <li>일정 관리: <code>""</code>가 falsy라 <code>!scheduleList</code> 분기에 걸려 "불러오고 있습니다" 로딩이 계속된다. (<a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Mypage/components/ScheduleManager.tsx#L151">ScheduleManager.tsx:151</a>)</li>
+              <li>문항 선택: <code>questionList.data</code>가 없다고 보고 스피너만 계속 보인다. (<a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Interview/pages/SelectQuestionPage.tsx#L79">SelectQuestionPage.tsx:79</a>)</li>
+            </ul>
+          </li>
+        </ol>
+      </dd>
+      <dt>결과</dt><dd>204를 받는 화면은 에러 화면이 뜨거나 무한 로딩에 빠진다. 사용자는 데이터가 없는 건지 장애인지 알 수 없다. 200 응답 경로는 영향이 없다.</dd>
+    </dl>
+  </div>
+
+  <h2>연관 모듈 지도</h2>
+  <div class="card diagram">
+    <svg viewBox="0 0 760 250" role="img" aria-label="모듈 관계도">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <g class="node"><rect x="10" y="95" width="130" height="50" rx="8"/><text x="75" y="125" text-anchor="middle">백엔드 204</text></g>
+      <path class="edge" d="M140,120 L180,120" marker-end="url(#arrow)"/>
+      <g class="node hot"><rect x="180" y="95" width="150" height="50" rx="8"/><text x="255" y="125" text-anchor="middle">api/instance.ts</text></g>
+      <path class="edge" d="M330,120 L370,120" marker-end="url(#arrow)"/>
+      <g class="node"><rect x="370" y="95" width="130" height="50" rx="8"/><text x="435" y="125" text-anchor="middle">api/*Api.ts</text></g>
+      <path class="edge" d="M500,120 L540,120" marker-end="url(#arrow)"/>
+      <g class="node hot"><rect x="540" y="95" width="130" height="50" rx="8"/><text x="605" y="125" text-anchor="middle">hooks/*Hooks.ts</text></g>
+      <path class="edge" d="M605,145 L605,170 L560,190" marker-end="url(#arrow)"/>
+      <path class="edge" d="M605,145 L605,170 L420,190" marker-end="url(#arrow)"/>
+      <path class="edge" d="M605,145 L605,170 L280,190" marker-end="url(#arrow)"/>
+      <g class="node hot"><rect x="470" y="190" width="170" height="45" rx="8"/><text x="555" y="217" text-anchor="middle">CorporateSearch</text></g>
+      <g class="node hot"><rect x="300" y="190" width="150" height="45" rx="8"/><text x="375" y="217" text-anchor="middle">ScheduleManager</text></g>
+      <g class="node hot"><rect x="100" y="190" width="170" height="45" rx="8"/><text x="185" y="217" text-anchor="middle">SelectQuestionPage</text></g>
+    </svg>
+    <div class="legend"><span class="swatch"></span>빨간색 칸 = 이슈 발생 지점</div>
+  </div>
+
+  <h2>동작 흐름</h2>
+  <div class="card">
+    <p>예: 기업 검색 화면에서 검색 결과가 204로 오는 경우.</p>
+    <ol class="flow">
+      <li>사용자가 기업 검색 화면에 들어가거나 검색어를 입력한다 → <code>useQuery</code>가 <code>queryFn</code> 실행</li>
+      <li><code>corporateListApi.getCorporateList</code>가 <code>authApi.get</code>을 호출한다.</li>
+      <li>서버가 204(본문 없음)로 응답한다.</li>
+      <li>응답 인터셉터의 성공 콜백 <code>(response) =&gt; response</code>가 그대로 통과시킨다. 에러 콜백은 실행되지 않는다.</li>
+      <li><code>queryFn</code>이 <code>response.data</code>(<code>""</code>)를 반환하고 쿼리는 성공 상태가 된다.</li>
+      <li class="hot"><code>corporateList?.map(...)</code>가 TypeError를 던진다. 렌더 중 예외라 화면이 깨진다. <span class="badge hot">증상 발생</span></li>
+    </ol>
+  </div>
+
+  <h2>모듈별 상세 동작</h2>
+
+  <div class="card hot">
+    <h3><code>frontend/src/api/instance.ts</code> <span class="badge role">axios 인스턴스</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd><code>plainApi</code>(쿠키 없음)와 <code>authApi</code>(쿠키 포함)를 만들고 응답 인터셉터를 붙인다.</dd>
+      <dt>입력</dt><dd>모든 응답과 에러</dd>
+      <dt>동작</dt><dd>성공 콜백은 응답을 그대로 반환한다. 에러 콜백은 상태 코드별 로그와 401 토큰 재발급을 처리한다.</dd>
+      <dt>출력</dt><dd>성공이면 원본 response, 에러면 reject</dd>
+      <dt>이슈 관계</dt><dd>성공 응답을 정규화하는 지점이 없다. 204도 <code>data: ""</code>인 채 그대로 내려간다. 인터셉터에서 처리할지는 이슈에서 미정이다.</dd>
+    </dl>
+    <pre><code><span class="ln">100</span>authApi.interceptors.response.use(
+<span class="hl"><span class="ln">101</span>  (response) =&gt; response,</span>
+<span class="ln">102</span>  //에러 핸들링 콜백 함수임임
+<span class="ln">103</span>  async (error) =&gt; {</code></pre>
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/api/instance.ts#L100-L103">instance.ts:100-103</a>
+  </div>
+
+  <div class="card hot">
+    <h3><code>frontend/src/hooks/scheduleHooks.ts</code> 외 <code>hooks/*</code> <span class="badge role">Query 훅</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>API 함수를 <code>useQuery</code>로 감싸 화면에 데이터를 준다.</dd>
+      <dt>입력</dt><dd>API 함수의 axios response</dd>
+      <dt>동작</dt><dd>대부분 <code>return response.data</code>만 한다. <code>mypageHooks</code>, <code>interviewHooks</code>, <code>companyHooks</code> 등 다른 훅도 같은 패턴이다.</dd>
+      <dt>출력</dt><dd><code>data</code>(타입은 배열이지만 204이면 실제 값은 <code>""</code>)</dd>
+      <dt>이슈 관계</dt><dd>빈 응답을 빈 배열 등으로 바꾸는 곳이 없다. 훅에서 처리하면 화면 수정을 줄일 수 있다.</dd>
+    </dl>
+    <pre><code><span class="ln">27</span>export const useGetSchedules = () =&gt; {
+<span class="ln">28</span>  return useQuery&lt;getSchedulesResponse[]&gt;({
+<span class="ln">29</span>    queryKey: ["schedules"],
+<span class="ln">30</span>    queryFn: async () =&gt; {
+<span class="ln">31</span>      const response = await scheduleApi.getSchedules();
+<span class="hl"><span class="ln">32</span>      return response.data;</span>
+<span class="ln">33</span>    },
+<span class="ln">34</span>  });</code></pre>
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/hooks/scheduleHooks.ts#L27-L34">scheduleHooks.ts:27-34</a>
+  </div>
+
+  <div class="card hot">
+    <h3><code>frontend/src/pages/CorporateSearch/CorporateSearch.tsx</code> <span class="badge role">페이지</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>기업 목록을 검색해 카드로 보여 주고, 결과가 없으면 안내 문구를 보여 준다.</dd>
+      <dt>입력</dt><dd><code>corporateList</code>(<code>useQuery</code> 결과), <code>isLoading</code></dd>
+      <dt>동작</dt><dd><code>corporateList?.map(...) || []</code>로 변환한다. 이후 <code>corporates.length &gt; 0</code>이면 카드, 아니면 빈 상태 문구를 보여 준다.</dd>
+      <dt>출력</dt><dd>카드 목록 또는 빈 상태 문구</dd>
+      <dt>이슈 관계</dt><dd>빈 상태 UI는 이미 있다. 하지만 <code>""</code>이 오면 <code>?.</code>를 통과해 <code>.map</code> 호출에서 TypeError가 나서 빈 상태에 도달하지 못한다.</dd>
+    </dl>
+    <pre><code><span class="ln">50</span>const corporates: CorporateData[] =
+<span class="hl"><span class="ln">51</span>  corporateList?.map((company) =&gt; ({</span>
+<span class="ln">52</span>    id: company.id.toString(),
+...
+<span class="ln">58</span>  })) || [];</code></pre>
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/CorporateSearch/CorporateSearch.tsx#L50-L58">CorporateSearch.tsx:50-58</a>
+  </div>
+
+  <div class="card hot">
+    <h3><code>frontend/src/pages/Mypage/components/ScheduleManager.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>일정 칸반과 캘린더를 보여 주는 마이페이지 컴포넌트</dd>
+      <dt>입력</dt><dd><code>useGetSchedules()</code>의 <code>schedulesList</code></dd>
+      <dt>동작</dt><dd><code>useEffect</code>가 <code>schedulesList</code>를 로컬 state <code>scheduleList</code>에 복사한다. <code>isLoading || !scheduleList</code>이면 로딩을 보여 주고, 아니면 <code>.filter</code>로 목록을 그린다.</dd>
+      <dt>출력</dt><dd>로딩 표시 또는 칸반과 캘린더</dd>
+      <dt>이슈 관계</dt><dd><code>""</code>이면 로딩 분기에 영구히 머문다. 빈 배열이어야 "일정이 없습니다"가 나온다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Mypage/components/ScheduleManager.tsx#L42-L44">ScheduleManager.tsx:42-44</a> ·
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Mypage/components/ScheduleManager.tsx#L151">:151</a>
+  </div>
+
+  <div class="card hot">
+    <h3><code>frontend/src/pages/Interview/pages/SelectQuestionPage.tsx</code> <span class="badge role">페이지</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>면접 질문 목록을 보여 주고 선택하게 한다.</dd>
+      <dt>입력</dt><dd><code>questionList</code>(<code>useGetQuestions</code> 결과)</dd>
+      <dt>동작</dt><dd><code>!questionList || !questionList.data</code>이면 스피너를 반환한다. 아니면 <code>questionList.data.map/filter</code>를 쓴다.</dd>
+      <dt>출력</dt><dd>스피너 또는 질문 목록</dd>
+      <dt>이슈 관계</dt><dd>응답 구조가 <code>{ data: [...] }</code>라면 204의 <code>""</code>에서는 <code>.data</code>가 없어 스피너가 계속 보인다. <span class="badge guess">추정</span> 응답 래퍼 구조는 서버 스펙을 확인하지 않았다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Interview/pages/SelectQuestionPage.tsx#L79-L97">SelectQuestionPage.tsx:79-97</a>
+  </div>
+
+  <div class="card">
+    <h3><code>frontend/src/api/api.ts</code> <span class="badge role">별도 axios 인스턴스</span></h3>
+    <dl>
+      <dt>역할</dt><dd><code>instance.ts</code>와 별개인 <code>api</code> 인스턴스. 응답 인터셉터가 같은 형태이고 성공 응답은 그대로 통과한다.</dd>
+      <dt>이슈 관계</dt><dd>공통 처리를 인터셉터에서 하려면 인스턴스가 3개(<code>plainApi</code>, <code>authApi</code>, <code>api</code>)라 모두 고쳐야 한다. 이 파일을 import하는 곳은 확인하지 못했다.</dd>
+    </dl>
+    <a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/api/api.ts#L13-L14">api.ts:13-14</a>
+  </div>
+
+  <h2>추가로 확인할 점</h2>
+  <ul>
+    <li>어느 API가 실제로 204를 반환하는지는 코드로 알 수 없다. 백엔드 컨트롤러 확인이 필요하다.</li>
+    <li>204일 때 axios <code>data</code>가 <code>""</code>인지 실제 요청으로 확인하지 않았다.</li>
+    <li>인터셉터(전역)에서 처리할지 훅/화면에서 처리할지는 이슈에서 미정이다. 인터셉터 처리는 DELETE나 PATCH처럼 본문 없는 정상 204 응답에도 영향이 있을 수 있다.</li>
+  </ul>
+
+  <h2>참고 파일</h2>
+  <ul class="files">
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/api/instance.ts"><code>frontend/src/api/instance.ts</code></a> — plainApi/authApi와 응답 인터셉터</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/api/api.ts"><code>frontend/src/api/api.ts</code></a> — 별도 axios 인스턴스</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/api/corporateReport.ts"><code>frontend/src/api/corporateReport.ts</code></a> — 기업 목록 API</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/hooks/scheduleHooks.ts"><code>frontend/src/hooks/scheduleHooks.ts</code></a> — 일정 Query 훅</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/CorporateSearch/CorporateSearch.tsx"><code>frontend/src/pages/CorporateSearch/CorporateSearch.tsx</code></a> — 기업 검색 화면</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Mypage/components/ScheduleManager.tsx"><code>frontend/src/pages/Mypage/components/ScheduleManager.tsx</code></a> — 일정 관리</li>
+    <li><a href="https://github.com/kub938/Hello-Job/blob/b68cb36510dad19348ca8a4458f0e0dab06efb5d/frontend/src/pages/Interview/pages/SelectQuestionPage.tsx"><code>frontend/src/pages/Interview/pages/SelectQuestionPage.tsx</code></a> — 질문 선택</li>
+  </ul>
+
+  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>
+</main>
+</body>
+</html>

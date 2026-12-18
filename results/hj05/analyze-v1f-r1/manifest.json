@@ -1,0 +1,14 @@
+{
+  "files": [
+    "frontend/src/api/instance.ts",
+    "frontend/src/hooks/scheduleHooks.ts",
+    "frontend/src/pages/CorporateSearch/CorporateSearch.tsx",
+    "frontend/src/pages/Mypage/components/ScheduleManager.tsx",
+    "frontend/src/pages/Interview/pages/SelectQuestionPage.tsx",
+    "frontend/src/api/api.ts",
+    "frontend/src/hooks/interviewHooks.ts",
+    "frontend/src/hooks/mypageHooks.ts",
+    "frontend/src/hooks/companyHooks.ts",
+    "frontend/src/api/corporateReport.ts"
+  ]
+}
