@@ -423,7 +423,7 @@ function PreparePage() {
 
   return (
     <>
-      {startInterviewMutation.isPending && (
+      {startInterviewMutation.isPending && selectCategory === "cover-letter" && (
         <>
           <div className="modal-overlay">
             <div className="modal-container h-50 w-100 flex flex-col justify-center items-center">
