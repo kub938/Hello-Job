@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}</title>
+<style>
+  :root {
+    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;
+    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;
+    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;
+      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;
+      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text);
+    font: 15px/1.65 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Segoe UI", sans-serif; }
+  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }
+  a { color: var(--accent); }
+  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }
+  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }
+  h3 { font-size: 16px; margin: 0 0 6px; }
+  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }
+  .card.hot { border-color: var(--hot); background: var(--hot-soft); }
+  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }
+  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }
+  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }
+  .badge.role { color: var(--accent); background: var(--accent-soft); }
+  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }
+  dt { color: var(--muted); font-size: 13px; }
+  dd { margin: 0; }
+  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }
+  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }
+  pre code { background: none; padding: 0; display: block; }
+  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }
+  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }
+  .diagram { overflow-x: auto; }
+  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }
+  .diagram svg text { fill: var(--text); font: 13px -apple-system, "Apple SD Gothic Neo", sans-serif; }
+  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }
+  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }
+  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }
+  .diagram .edge-label { fill: var(--muted); font-size: 11px; }
+  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }
+  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }
+  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }
+  ol.flow li.hot { border-left-color: var(--hot); }
+  ol.flow li.hot::before { background: var(--hot); color: #fff; }
+  ul.files { padding-left: 18px; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }
+  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="meta">
+    <span><a href="{{ISSUE_URL}}">이슈 #{{ISSUE_NUMBER}}</a></span>
+    <span>작성 기준 커밋 <code>{{COMMIT_SHORT}}</code></span>
+    <span>{{DATE}}</span>
+  </div>
+  <h1>{{ISSUE_TITLE}}</h1>
+
+  <h2>이슈 요약</h2>
+  <div class="card">
+    <!-- 무엇이 문제인지 2~4문장. 기대 동작 vs 실제 동작, 재현 조건. -->
+    <p>{{ISSUE_SUMMARY}}</p>
+  </div>
+
+  <h2>연관 모듈 지도</h2>
+  <div class="card diagram">
+    <!-- 인라인 SVG로 모듈 관계도. 이슈 지점 노드에는 class="node hot".
+    <svg viewBox="0 0 720 200" role="img" aria-label="모듈 관계도">
+      <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+        <path d="M0,0 L10,5 L0,10 z" fill="currentColor" style="color:var(--muted)"/></marker></defs>
+      <g class="node"><rect x="20" y="70" width="150" height="50" rx="8"/><text x="95" y="100" text-anchor="middle">main.tsx</text></g>
+      <path class="edge" d="M170,95 L270,95" marker-end="url(#arrow)"/>
+      <text class="edge-label" x="220" y="88" text-anchor="middle">render</text>
+      <g class="node hot"><rect x="270" y="70" width="150" height="50" rx="8"/><text x="345" y="100" text-anchor="middle">App.tsx</text></g>
+    </svg>
+    -->
+  </div>
+
+  <h2>모듈별 동작</h2>
+  <!-- 모듈마다 카드 하나. 이슈 핵심 모듈은 class="card hot".
+  <div class="card hot">
+    <h3><code>src/App.tsx</code> <span class="badge role">컴포넌트</span> <span class="badge hot">이슈 지점</span></h3>
+    <dl>
+      <dt>역할</dt><dd>...</dd>
+      <dt>입력</dt><dd>props / 이벤트 / 인자</dd>
+      <dt>동작</dt><dd>상태 변경, effect, 비동기 호출 등 내부 처리</dd>
+      <dt>출력</dt><dd>렌더 결과 / 반환값 / 부수효과</dd>
+      <dt>이슈 관계</dt><dd>... <span class="badge guess">추정</span></dd>
+    </dl>
+    <pre><code><span class="ln">14</span>useEffect(() =&gt; {
+<span class="hl"><span class="ln">15</span>  fetch(url)</span>
+<span class="ln">16</span>}, [])</code></pre>
+    <a href="https://github.com/OWNER/REPO/blob/SHA/src/App.tsx#L14-L16">src/App.tsx:14-16</a>
+  </div>
+  -->
+
+  <h2>동작 흐름</h2>
+  <div class="card">
+    <!-- 이슈 재현 시나리오를 시간 순서로. 증상이 발생하는 단계는 class="hot".
+    <ol class="flow">
+      <li>사용자가 입력창에 글자를 입력한다 → <code>onChange</code></li>
+      <li class="hot">... 여기서 기대와 다르게 동작 <span class="badge hot">증상 발생</span></li>
+    </ol>
+    -->
+  </div>
+
+  <h2>이슈 발생 지점</h2>
+  <div class="card hot">
+    <!-- 흐름 중 어디서, 왜 증상이 생기는지. 확인된 사실과 추정을 구분. 수정안은 쓰지 않는다. -->
+    <p>{{ROOT_CAUSE}}</p>
+  </div>
+
+  <h2>추가로 확인할 점</h2>
+  <!-- 코드만으로 확인하지 못한 것, 재현 환경 의존 요소, 열린 질문. 없으면 섹션 삭제. -->
+  <ul>
+    <li>{{OPEN_QUESTION}}</li>
+  </ul>
+
+  <h2>참고 파일</h2>
+  <ul class="files">
+    <li><a href="{{FILE_URL}}"><code>{{FILE_PATH}}</code></a> — {{FILE_NOTE}}</li>
+  </ul>
+
+  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>
+</main>
+</body>
+</html>

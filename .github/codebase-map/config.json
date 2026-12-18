@@ -1,0 +1,34 @@
+{
+  "sink_url": "https://script.google.com/macros/s/AKfycbwEH670ZwEqUj1yiK8wxKkR8IDyCQHqZ0qatUbkpeYvJRuqeRCFj1w81WFewfzZv-wo/exec",
+  "introduced_on": "",
+  "baseline_monthly_resolved": {},
+  "baseline_is_sample": true,
+  "issue_key_prefix": "HJ-",
+  "trigger_labels": [
+    "bug",
+    "improvement"
+  ],
+  "rerun_label": "explain",
+  "branch_issue_pattern": "(?:^|/)(?:issue-?)?(\\d+)(?:-|$)",
+  "pages_base_url": "https://kub938.github.io/Hello-Job",
+  "module_depth": 0,
+  "ignore_patterns": [
+    "**/*.jpg",
+    "**/*.lock",
+    "**/*.md",
+    "**/*.min.js",
+    "**/*.png",
+    "**/*.snap",
+    "**/*.svg",
+    "**/*.woff2",
+    "**/__snapshots__/**",
+    "**/gradle/**",
+    "**/node_modules/**",
+    "**/package-lock.json",
+    "**/pnpm-lock.yaml",
+    "**/public/fonts/**",
+    "**/yarn.lock",
+    "docs/issues/**",
+    "exec/**"
+  ]
+}

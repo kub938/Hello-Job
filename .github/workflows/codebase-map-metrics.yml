@@ -1,0 +1,26 @@
+name: codebase-map-metrics
+
+# PR이 머지될 때 -> 해결 기록 · HTML 열람 여부 · HTML 정확도 계산 후 저장
+on:
+  pull_request:
+    types: [closed]
+
+permissions:
+  contents: read
+  pull-requests: read
+  issues: read
+
+jobs:
+  measure-pr:
+    if: github.event.pull_request.merged == true
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/codebase-map
+      - name: 해결 기록 · 열람 여부 · HTML 정확도 측정
+        run: python .github/codebase-map/measure_pr.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CODEBASE_MAP_SINK_URL: ${{ secrets.CODEBASE_MAP_SINK_URL }}
+          CODEBASE_MAP_TOKEN: ${{ secrets.CODEBASE_MAP_TOKEN }}
