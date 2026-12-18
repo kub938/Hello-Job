@@ -1,3 +1,4 @@
+import { AxiosError } from "axios";
 import { RenderErrorHandlerProps } from "@/types/errorTypes";
 import ErrorPage from "./ErrorPage";
 
@@ -7,6 +8,7 @@ function RenderErrorFallback({
 }: RenderErrorHandlerProps) {
   return (
     <ErrorPage
+      status={(error as AxiosError).response?.status}
       title="컴포넌트 렌더링 오류"
       message={error.message || "컴포넌트를 표시하는 중 문제가 발생했습니다."}
       actionButton={{
