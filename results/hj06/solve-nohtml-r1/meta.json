@@ -1,0 +1,15 @@
+{
+  "case": "hj06",
+  "phase": "solve",
+  "variant": "nohtml",
+  "rep": "1",
+  "base_sha": "cb8712cfe66b9247b9802aeca978ce7839e5b70a",
+  "run_id": "50287134907",
+  "workflow_seconds": 67,
+  "claude_outcome": "success",
+  "build_before": "pass",
+  "build_after": "pass",
+  "branch": "exp/hj06-nohtml-r1",
+  "graph_seconds": "",
+  "graph_edges": ""
+}

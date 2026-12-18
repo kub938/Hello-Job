@@ -1,0 +1,39 @@
+diff --git a/frontend/src/components/Common/DetailModal.tsx b/frontend/src/components/Common/DetailModal.tsx
+index bfc163f..a2b29e2 100644
+--- a/frontend/src/components/Common/DetailModal.tsx
++++ b/frontend/src/components/Common/DetailModal.tsx
+@@ -9,23 +9,25 @@ interface DetailModalProps {
+ }
+ 
+ function DetailModal({ isOpen, onClose, children }: DetailModalProps) {
+-  // 모달 외부 클릭 시 닫기
+-  const handleOverlayClick = (e: React.MouseEvent<HTMLDivElement>) => {
+-    if (e.target === e.currentTarget) {
+-      onClose();
+-    }
+-  };
+-
+   if (!isOpen) return null;
+ 
+   return (
+     <div
+       className="modal-overlay gap-4 flex items-end justify-center"
+-      onClick={handleOverlayClick}
+       role="dialog"
+       aria-modal="true"
+     >
+-      {children}
++      <div className="relative">
++        {children}
++        <button
++          type="button"
++          onClick={onClose}
++          aria-label="닫기"
++          className="absolute top-3 right-4 z-10 w-8 h-8 flex items-center justify-center rounded-full text-xl text-[#6E7180] hover:bg-black/5"
++        >
++          ✕
++        </button>
++      </div>
+     </div>
+   );
+ }
