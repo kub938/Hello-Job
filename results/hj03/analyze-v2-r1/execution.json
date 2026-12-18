@@ -1,0 +1,1660 @@
+[
+  {
+    "type": "system",
+    "subtype": "init",
+    "cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "tools": [
+      "Task",
+      "Bash",
+      "CronCreate",
+      "CronDelete",
+      "CronList",
+      "DesignSync",
+      "Edit",
+      "EnterWorktree",
+      "ExitWorktree",
+      "Glob",
+      "Grep",
+      "ListAgents",
+      "Monitor",
+      "NotebookEdit",
+      "PushNotification",
+      "Read",
+      "RemoteTrigger",
+      "ReportFindings",
+      "ScheduleWakeup",
+      "SendMessage",
+      "Skill",
+      "TaskStop",
+      "ToolSearch",
+      "WebFetch",
+      "WebSearch",
+      "Workflow",
+      "Write"
+    ],
+    "mcp_servers": [],
+    "model": "claude-sonnet-5-5",
+    "permissionMode": "auto",
+    "slash_commands": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring",
+      "advisor",
+      "agents",
+      "auto-mode-setup",
+      "autocompact",
+      "clear",
+      "color",
+      "compact",
+      "config",
+      "output-style",
+      "context",
+      "effort",
+      "fast",
+      "focus",
+      "heapdump",
+      "init",
+      "mcp",
+      "import",
+      "model",
+      "__remote-workflow",
+      "workflow-launch-exec",
+      "reload-plugins",
+      "reload-skills",
+      "rename",
+      "ultrareview",
+      "security-review",
+      "usage",
+      "insights",
+      "recap",
+      "skill-doctor",
+      "goal",
+      "design-consent",
+      "design-revoke",
+      "list-agents",
+      "team-onboarding"
+    ],
+    "terminal_slash_commands": [
+      "doctor",
+      "color",
+      "focus",
+      "reload-plugins"
+    ],
+    "apiKeySource": "none",
+    "claude_code_version": "2.1.345",
+    "output_style": "default",
+    "agents": [
+      "claude",
+      "claude-code-guide",
+      "Explore",
+      "general-purpose",
+      "Plan",
+      "statusline-setup"
+    ],
+    "skills": [
+      "issue-explainer",
+      "deep-research",
+      "design",
+      "design-sync",
+      "dataviz",
+      "update-config",
+      "verify",
+      "debug",
+      "code-review",
+      "simplify",
+      "batch",
+      "fewer-permission-prompts",
+      "doctor",
+      "claude-approvals",
+      "loop",
+      "schedule",
+      "eval-builder",
+      "claude-api",
+      "workflow-authoring",
+      "run",
+      "run-skill-generator",
+      "plugin-authoring"
+    ],
+    "plugins": [
+      {
+        "name": "cc-plugin-agents-md",
+        "path": "builtin",
+        "source": "cc-plugin-agents-md@builtin"
+      },
+      {
+        "name": "cc-plugin-telemetry",
+        "path": "builtin",
+        "source": "cc-plugin-telemetry@builtin"
+      },
+      {
+        "name": "cc-plugin-privacy",
+        "path": "builtin",
+        "source": "cc-plugin-privacy@builtin"
+      },
+      {
+        "name": "cc-plugin-plugin-authoring",
+        "path": "builtin",
+        "source": "cc-plugin-plugin-authoring@builtin"
+      },
+      {
+        "name": "cc-plugin-verbs",
+        "path": "builtin",
+        "source": "cc-plugin-verbs@builtin"
+      }
+    ],
+    "capabilities": [
+      "interrupt_receipt_v1",
+      "interrupt_cancel_queued_v1",
+      "interrupt_send_now_v1",
+      "interrupt_requeue_taken_v1",
+      "msg_lifecycle_v1",
+      "request_marker_lists_v1",
+      "ask_user_question_unanswered_v1",
+      "lifecycle_wakeup_source_v1",
+      "sdk_mcp_tools_list_changed",
+      "sdk_mcp_manifests",
+      "mcp_read_resource_v1",
+      "mcp_tool_ui_meta_v1",
+      "ui_surface_v1",
+      "mcp_call_result_not_for_model_v1",
+      "mcp_call_soft_error_result_v1",
+      "mcp_call_check_permissions_v1",
+      "voice_call_talk_line_v1",
+      "withdrawn_files_note_v2",
+      "withdrawn_tools_v1",
+      "file_attachments_keep_existing_v1",
+      "ui_pane_widget_v1",
+      "reload_plugins_refuse_if_busy_v1",
+      "get_usage_detached_v1",
+      "rewind_replaces_restart_v1",
+      "draft_activity_no_model_request_v1",
+      "lifecycle_idle_v1",
+      "comment_images_v1"
+    ],
+    "analytics_disabled": false,
+    "product_feedback_disabled": false,
+    "served_by_anthropic": true,
+    "uuid": "7cb96588-a198-4483-82d9-ad1b1636196a",
+    "sandbox_enabled": false,
+    "memory_paths": {
+      "auto": "/home/runner/.claude/projects/-home-runner-work-Hello-Job-Hello-Job/memory/"
+    },
+    "original_cwd": "/home/runner/work/Hello-Job/Hello-Job",
+    "additional_directories": [
+      "/home/runner/work/_temp"
+    ],
+    "messaging_socket_path": "/run/user/1001/cc-socks/2443.sock",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "per_turn_effort_active": true,
+    "ultrathink_available": false,
+    "ultrathink_typed_raises": false,
+    "view_mode": "default",
+    "written_at": "2026-12-18T11:40:10.313Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NLaCEFXGkwJ3uipdV",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_013jZ86AP4Qto7VMiY7McZLK",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/SKILL.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5763,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5763
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "b1abd1db-ac29-4376-8f1a-b2707603f0ee",
+    "timestamp": "2026-12-18T11:40:11.980Z",
+    "request_id": "req_011Ci98NLVyYdFxMKfr91HTo",
+    "wire_tool_inputs": {
+      "toolu_013jZ86AP4Qto7VMiY7McZLK": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/SKILL.md"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_013jZ86AP4Qto7VMiY7McZLK",
+          "type": "tool_result",
+          "content": "1\t---\n2\tname: issue-explainer\n3\tdescription: GitHub 이슈 하나를 받아 그 이슈와 연관된 코드 모듈을 찾아내고, 각 모듈이 무슨 역할을 하며 실제로 어떻게 동작하는지(호출 관계, 상태·데이터 흐름)를 설명하는 단일 HTML 문서를 docs/issues/ 에 만든다. \"이슈 #12 설명 문서 만들어줘\", \"이 이슈 관련 코드가 어떻게 돌아가는지 정리해줘\", \"이슈 분석 HTML\", \"이슈 온보딩 문서\"처럼 이슈 번호·이슈 링크·이슈 본문이 주어지고 관련 코드의 구조나 동작을 이해하고 싶어 할 때 사용한다. 이슈를 바로 고치는 요청이 아니라 \"이해/설명/정리\"가 목적이면, 사용자가 HTML이라고 말하지 않아도 이 스킬을 쓴다. GitHub Action에서 이슈가 열릴 때 자동으로도 호출된다.\n4\t---\n5\t\n6\t# Issue Explainer\n7\t\n8\t이슈를 처음 보는 개발자가 이 문서 하나만 읽고 \"어떤 코드가 관련돼 있고, 지금 그 코드가 어떻게 동작하며, 이슈가 그 흐름의 어디에서 생기는지\"를 파악할 수 있게 만드는 것이 목표다. 수정 방법을 제안하는 문서가 아니라 **현재 동작을 설명하는 문서**다. 원인 추정은 해도 되지만 코드를 고치지는 않는다.\n9\t\n10\t## 1. 이슈 읽기\n11\t\n12\t- 이슈 번호가 주어지면: `gh issue view <번호> --json number,title,body,labels,comments,url`\n13\t- 본문만 주어지면 그 텍스트를 쓰고, 번호가 없으면 파일명에 `local`을 쓴다.\n14\t- 이슈에서 검색 단서를 뽑는다: 화면 문구, 컴포넌트·함수·변수 이름, 파일 경로, 에러 메시지, URL/라우트, 재현 단계에 나오는 사용자 동작.\n15\t\n16\t## 2. 연관 모듈 찾기\n17\t\n18\t단서로 코드베이스를 검색(Grep/Glob)하고, 찾은 지점에서 **양방향으로 추적**한다.\n19\t\n20\t- 위로: 이 코드를 누가 import/렌더/호출하는가 → 진입점(`index.html`, `main.tsx`, 라우터 등)까지\n21\t- 아래로: 이 코드가 의존하는 훅, 유틸, API 호출, 스타일, 외부 라이브러리\n22\t\n23\t추측으로 관계를 그리지 않는다. 문서에 넣는 모든 관계는 실제로 파일을 읽어서 확인한 것이어야 한다 — 이 문서를 믿고 디버깅을 시작할 사람이 있기 때문이다. 확인하지 못한 연결은 \"추정\"으로 명시한다.\n24\t\n25\t범위는 이슈를 이해하는 데 필요한 만큼만. 보통 3~8개 모듈이면 충분하고, 관련 없는 파일까지 나열하면 오히려 읽는 사람이 핵심을 놓친다.\n26\t\n27\t## 3. 동작 이해하기\n28\t\n29\t모듈마다 다음을 파악한다.\n30\t\n31\t- **역할**: 한두 문장. 이 모듈이 없으면 무엇이 안 되는가.\n32\t- **핵심 코드**: 이슈와 관련된 함수/컴포넌트/훅과 그 위치(`경로:라인`).\n33\t- **동작 방식**: 입력(props, 인자, 이벤트) → 내부 처리(상태 변경, effect, 비동기 호출) → 출력(렌더 결과, 반환값, 부수효과). React라면 언제 렌더되고 어떤 상태가 언제 바뀌는지가 핵심이다.\n34\t- **이슈와의 관계**: 이 모듈이 이슈의 증상에 어떻게 관여하는지.\n35\t\n36\t그 다음 모듈들을 엮어 **시나리오 하나를 시간 순서로** 따라간다. 이슈의 재현 단계가 있으면 그걸 그대로 쓴다 (예: 사용자가 입력 → onChange → setState → 리렌더 → effect는 실행되지 않음 → 목록 그대로). 증상이 발생하는 단계를 표시한다.\n37\t\n38\t## 4. HTML 작성\n39\t\n40\t`assets/template.html`을 읽고 그 구조와 스타일을 그대로 써서 채운다. 템플릿의 `{{...}}` 자리표시자와 주석 처리된 예시 블록을 실제 내용으로 바꾸고, 쓰지 않는 예시는 지운다.\n41\t\n42\t섹션은 반드시 이 순서로 쓴다. 섹션을 더하거나 순서를 바꾸지 않는다.\n43\t\n44\t1. **이슈 요약** — 아래 세 항목을 이 순서로. 각 1~3문장.\n45\t   - **문제**: 기대 동작과 실제 동작의 차이, 재현 조건\n46\t   - **문제 원인**: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 `경로:라인` 링크. 확인 못 한 부분은 `추정` 배지\n47\t     - 원인이 하나면 1~2문장으로 쓴다.\n48\t     - 원인이 **여러 단계로 이어지면**(A 때문에 B, B 때문에 C) 번호 목록(`<ol>`)으로 순서대로 쓴다.\n49\t     - 서로 **독립인 원인이 여러 개면** 글머리 목록(`<ul>`, `-`)으로 나눠 쓴다.\n50\t     - 단계가 있으면서 원인도 여러 개면 번호 목록 안에 `-` 하위 목록을 쓴다.\n51\t     - 목록 항목 하나에는 한 가지 내용만, 한 줄 안팎으로. 코드 링크는 해당 항목 끝에 붙인다.\n52\t   - **결과**: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향\n53\t2. **연관 모듈 지도** — 인라인 SVG 관계도. 이슈가 발생하는 모듈은 빨간 칸(`node hot`). 카드 오른쪽 아래에 \"빨간색 칸 = 이슈 발생 지점\" 범례(템플릿의 `.legend`)를 지우지 않는다.\n54\t3. **동작 흐름** — 재현 시나리오를 시간 순서로, 증상 단계 표시\n55\t4. **모듈별 상세 동작** — 모듈마다 카드 하나 (역할, 입력, 동작, 출력, 이슈 관계, 핵심 코드)\n56\t5. **추가로 확인할 점** — 없으면 섹션 삭제\n57\t6. **참고 파일**\n58\t\n59\t예전 문서에 있던 \"이슈 발생 지점\" 섹션은 쓰지 않는다. 그 내용은 이슈 요약의 \"문제 원인\"에 넣는다.\n60\t\n61\t- 파일 하나로 완결되게 만든다: CSS는 인라인, 외부 스크립트·폰트·CDN 없음. 비공개 레포나 오프라인에서도 열려야 하기 때문이다.\n62\t- 모듈 관계도는 인라인 SVG로 직접 그린다 (박스 + 화살표, 이슈 지점은 강조색). 모듈이 많지 않으니 좌→우 또는 위→아래 단순 배치면 된다.\n63\t- 코드 인용은 핵심 몇 줄만(대략 15줄 이하), 원본 라인 번호와 함께. HTML 특수문자(`<`, `>`, `&`)는 반드시 이스케이프한다.\n64\t- 코드 위치는 GitHub 링크로 건다: `https://github.com/<owner>/<repo>/blob/<commit-sha>/<path>#L<start>-L<end>`. 저장소는 `gh repo view --json nameWithOwner -q .nameWithOwner`, 커밋은 `git rev-parse HEAD`로 얻는다. 브랜치 이름 대신 SHA를 쓰는 이유는 코드가 바뀌어도 링크가 문서 작성 시점을 가리키게 하기 위해서다.\n65\t- 문서는 한국어로 쓰고, 코드 식별자는 원문 그대로 둔다.\n66\t- 확인한 사실과 추정을 구분한다. 추정에는 템플릿의 `추정` 배지를 붙인다.\n67\t\n68\t## 5. 저장\n69\t\n70\t- 경로: `docs/issues/<이슈번호>-<slug>.html` (slug는 이슈 제목을 영문 소문자-하이픈으로 요약, 40자 이내. 예: `docs/issues/12-search-list-not-updating.html`)\n71\t- 같은 이슈의 파일이 이미 있으면 덮어써서 갱신한다.\n72\t\n73\t## 6. 이슈에 붙이기\n74\t\n75\t이슈 번호가 있으면 문서를 이슈에 연결해야 작업이 끝난다. 이슈를 보는 사람은 레포의 `docs/` 폴더를 뒤지지 않기 때문이다. GitHub API로는 이슈에 파일을 첨부할 수 없으므로, 레포에 올린 파일의 링크와 핵심 내용을 댓글로 남긴다.\n76\t\n77\t1. 문서를 커밋하고 현재 브랜치로 push한다. 링크가 열리려면 파일이 원격에 있어야 한다.\n78\t   `git add docs/issues/<파일> && git commit -m \"docs: explain issue #<번호>\" && git push origin HEAD`\n79\t   다른 사람의 커밋이 먼저 올라가 push가 거절되면 `git pull --rebase` 후 다시 push한다.\n80\t2. `gh issue comment <번호> --body-file <임시파일>`로 아래 형식의 댓글을 남긴다. 링크만 있으면 클릭해야 내용을 알 수 있으니, 댓글만 읽어도 핵심이 보이도록 요약을 함께 넣는다.\n81\t\n82\t```markdown\n83\t## 📄 이슈 설명 문서\n84\t\n85\t**[docs/issues/<파일명>](https://github.com/<owner>/<repo>/blob/<커밋 SHA>/docs/issues/<파일명>)**\n86\t> 브라우저에서 렌더링된 화면으로 보려면 파일을 내려받아 열어 주세요 (Raw → 저장).\n87\t\n88\t### 이슈 요약\n89\t- **문제**: <한 문장>\n90\t- **문제 원인**: <원인이 하나면 한두 문장. 여러 단계면 아래처럼 번호 목록, 독립 원인 여러 개면 `-` 목록>\n91\t  1. <첫 단계> ([`경로:라인`](링크))\n92\t  2. <다음 단계> ([`경로:라인`](링크))\n93\t- **결과**: <한 문장>\n94\t\n95\t### 연관 모듈\n96\t| 모듈 | 역할 | 이슈 관계 |\n97\t|---|---|---|\n98\t| `src/App.tsx` | ... | ... |\n99\t\n100\t<details><summary>동작 흐름</summary>\n101\t\n102\t1. ...\n103\t2. ... ⚠️ 증상 발생\n104\t\n105\t</details>\n106\t```\n107\t\n108\t링크는 push한 커밋의 SHA로 건다. 브랜치 이름으로 걸면 나중에 파일이 바뀌거나 브랜치가 지워질 때 링크가 깨지기 때문이다.\n109\t\n110\t이슈 번호 없이 본문만 받았다면 이 단계는 건너뛴다. 마지막으로 사용자에게 파일 경로와 댓글 링크를 알려준다.\n111\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "186f7578-a963-47a4-81ac-b671b03af637",
+    "timestamp": "2026-12-18T11:40:11.991Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/SKILL.md",
+        "content": "---\nname: issue-explainer\ndescription: GitHub 이슈 하나를 받아 그 이슈와 연관된 코드 모듈을 찾아내고, 각 모듈이 무슨 역할을 하며 실제로 어떻게 동작하는지(호출 관계, 상태·데이터 흐름)를 설명하는 단일 HTML 문서를 docs/issues/ 에 만든다. \"이슈 #12 설명 문서 만들어줘\", \"이 이슈 관련 코드가 어떻게 돌아가는지 정리해줘\", \"이슈 분석 HTML\", \"이슈 온보딩 문서\"처럼 이슈 번호·이슈 링크·이슈 본문이 주어지고 관련 코드의 구조나 동작을 이해하고 싶어 할 때 사용한다. 이슈를 바로 고치는 요청이 아니라 \"이해/설명/정리\"가 목적이면, 사용자가 HTML이라고 말하지 않아도 이 스킬을 쓴다. GitHub Action에서 이슈가 열릴 때 자동으로도 호출된다.\n---\n\n# Issue Explainer\n\n이슈를 처음 보는 개발자가 이 문서 하나만 읽고 \"어떤 코드가 관련돼 있고, 지금 그 코드가 어떻게 동작하며, 이슈가 그 흐름의 어디에서 생기는지\"를 파악할 수 있게 만드는 것이 목표다. 수정 방법을 제안하는 문서가 아니라 **현재 동작을 설명하는 문서**다. 원인 추정은 해도 되지만 코드를 고치지는 않는다.\n\n## 1. 이슈 읽기\n\n- 이슈 번호가 주어지면: `gh issue view <번호> --json number,title,body,labels,comments,url`\n- 본문만 주어지면 그 텍스트를 쓰고, 번호가 없으면 파일명에 `local`을 쓴다.\n- 이슈에서 검색 단서를 뽑는다: 화면 문구, 컴포넌트·함수·변수 이름, 파일 경로, 에러 메시지, URL/라우트, 재현 단계에 나오는 사용자 동작.\n\n## 2. 연관 모듈 찾기\n\n단서로 코드베이스를 검색(Grep/Glob)하고, 찾은 지점에서 **양방향으로 추적**한다.\n\n- 위로: 이 코드를 누가 import/렌더/호출하는가 → 진입점(`index.html`, `main.tsx`, 라우터 등)까지\n- 아래로: 이 코드가 의존하는 훅, 유틸, API 호출, 스타일, 외부 라이브러리\n\n추측으로 관계를 그리지 않는다. 문서에 넣는 모든 관계는 실제로 파일을 읽어서 확인한 것이어야 한다 — 이 문서를 믿고 디버깅을 시작할 사람이 있기 때문이다. 확인하지 못한 연결은 \"추정\"으로 명시한다.\n\n범위는 이슈를 이해하는 데 필요한 만큼만. 보통 3~8개 모듈이면 충분하고, 관련 없는 파일까지 나열하면 오히려 읽는 사람이 핵심을 놓친다.\n\n## 3. 동작 이해하기\n\n모듈마다 다음을 파악한다.\n\n- **역할**: 한두 문장. 이 모듈이 없으면 무엇이 안 되는가.\n- **핵심 코드**: 이슈와 관련된 함수/컴포넌트/훅과 그 위치(`경로:라인`).\n- **동작 방식**: 입력(props, 인자, 이벤트) → 내부 처리(상태 변경, effect, 비동기 호출) → 출력(렌더 결과, 반환값, 부수효과). React라면 언제 렌더되고 어떤 상태가 언제 바뀌는지가 핵심이다.\n- **이슈와의 관계**: 이 모듈이 이슈의 증상에 어떻게 관여하는지.\n\n그 다음 모듈들을 엮어 **시나리오 하나를 시간 순서로** 따라간다. 이슈의 재현 단계가 있으면 그걸 그대로 쓴다 (예: 사용자가 입력 → onChange → setState → 리렌더 → effect는 실행되지 않음 → 목록 그대로). 증상이 발생하는 단계를 표시한다.\n\n## 4. HTML 작성\n\n`assets/template.html`을 읽고 그 구조와 스타일을 그대로 써서 채운다. 템플릿의 `{{...}}` 자리표시자와 주석 처리된 예시 블록을 실제 내용으로 바꾸고, 쓰지 않는 예시는 지운다.\n\n섹션은 반드시 이 순서로 쓴다. 섹션을 더하거나 순서를 바꾸지 않는다.\n\n1. **이슈 요약** — 아래 세 항목을 이 순서로. 각 1~3문장.\n   - **문제**: 기대 동작과 실제 동작의 차이, 재현 조건\n   - **문제 원인**: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 `경로:라인` 링크. 확인 못 한 부분은 `추정` 배지\n     - 원인이 하나면 1~2문장으로 쓴다.\n     - 원인이 **여러 단계로 이어지면**(A 때문에 B, B 때문에 C) 번호 목록(`<ol>`)으로 순서대로 쓴다.\n     - 서로 **독립인 원인이 여러 개면** 글머리 목록(`<ul>`, `-`)으로 나눠 쓴다.\n     - 단계가 있으면서 원인도 여러 개면 번호 목록 안에 `-` 하위 목록을 쓴다.\n     - 목록 항목 하나에는 한 가지 내용만, 한 줄 안팎으로. 코드 링크는 해당 항목 끝에 붙인다.\n   - **결과**: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향\n2. **연관 모듈 지도** — 인라인 SVG 관계도. 이슈가 발생하는 모듈은 빨간 칸(`node hot`). 카드 오른쪽 아래에 \"빨간색 칸 = 이슈 발생 지점\" 범례(템플릿의 `.legend`)를 지우지 않는다.\n3. **동작 흐름** — 재현 시나리오를 시간 순서로, 증상 단계 표시\n4. **모듈별 상세 동작** — 모듈마다 카드 하나 (역할, 입력, 동작, 출력, 이슈 관계, 핵심 코드)\n5. **추가로 확인할 점** — 없으면 섹션 삭제\n6. **참고 파일**\n\n예전 문서에 있던 \"이슈 발생 지점\" 섹션은 쓰지 않는다. 그 내용은 이슈 요약의 \"문제 원인\"에 넣는다.\n\n- 파일 하나로 완결되게 만든다: CSS는 인라인, 외부 스크립트·폰트·CDN 없음. 비공개 레포나 오프라인에서도 열려야 하기 때문이다.\n- 모듈 관계도는 인라인 SVG로 직접 그린다 (박스 + 화살표, 이슈 지점은 강조색). 모듈이 많지 않으니 좌→우 또는 위→아래 단순 배치면 된다.\n- 코드 인용은 핵심 몇 줄만(대략 15줄 이하), 원본 라인 번호와 함께. HTML 특수문자(`<`, `>`, `&`)는 반드시 이스케이프한다.\n- 코드 위치는 GitHub 링크로 건다: `https://github.com/<owner>/<repo>/blob/<commit-sha>/<path>#L<start>-L<end>`. 저장소는 `gh repo view --json nameWithOwner -q .nameWithOwner`, 커밋은 `git rev-parse HEAD`로 얻는다. 브랜치 이름 대신 SHA를 쓰는 이유는 코드가 바뀌어도 링크가 문서 작성 시점을 가리키게 하기 위해서다.\n- 문서는 한국어로 쓰고, 코드 식별자는 원문 그대로 둔다.\n- 확인한 사실과 추정을 구분한다. 추정에는 템플릿의 `추정` 배지를 붙인다.\n\n## 5. 저장\n\n- 경로: `docs/issues/<이슈번호>-<slug>.html` (slug는 이슈 제목을 영문 소문자-하이픈으로 요약, 40자 이내. 예: `docs/issues/12-search-list-not-updating.html`)\n- 같은 이슈의 파일이 이미 있으면 덮어써서 갱신한다.\n\n## 6. 이슈에 붙이기\n\n이슈 번호가 있으면 문서를 이슈에 연결해야 작업이 끝난다. 이슈를 보는 사람은 레포의 `docs/` 폴더를 뒤지지 않기 때문이다. GitHub API로는 이슈에 파일을 첨부할 수 없으므로, 레포에 올린 파일의 링크와 핵심 내용을 댓글로 남긴다.\n\n1. 문서를 커밋하고 현재 브랜치로 push한다. 링크가 열리려면 파일이 원격에 있어야 한다.\n   `git add docs/issues/<파일> && git commit -m \"docs: explain issue #<번호>\" && git push origin HEAD`\n   다른 사람의 커밋이 먼저 올라가 push가 거절되면 `git pull --rebase` 후 다시 push한다.\n2. `gh issue comment <번호> --body-file <임시파일>`로 아래 형식의 댓글을 남긴다. 링크만 있으면 클릭해야 내용을 알 수 있으니, 댓글만 읽어도 핵심이 보이도록 요약을 함께 넣는다.\n\n```markdown\n## 📄 이슈 설명 문서\n\n**[docs/issues/<파일명>](https://github.com/<owner>/<repo>/blob/<커밋 SHA>/docs/issues/<파일명>)**\n> 브라우저에서 렌더링된 화면으로 보려면 파일을 내려받아 열어 주세요 (Raw → 저장).\n\n### 이슈 요약\n- **문제**: <한 문장>\n- **문제 원인**: <원인이 하나면 한두 문장. 여러 단계면 아래처럼 번호 목록, 독립 원인 여러 개면 `-` 목록>\n  1. <첫 단계> ([`경로:라인`](링크))\n  2. <다음 단계> ([`경로:라인`](링크))\n- **결과**: <한 문장>\n\n### 연관 모듈\n| 모듈 | 역할 | 이슈 관계 |\n|---|---|---|\n| `src/App.tsx` | ... | ... |\n\n<details><summary>동작 흐름</summary>\n\n1. ...\n2. ... ⚠️ 증상 발생\n\n</details>\n```\n\n링크는 push한 커밋의 SHA로 건다. 브랜치 이름으로 걸면 나중에 파일이 바뀌거나 브랜치가 지워질 때 링크가 깨지기 때문이다.\n\n이슈 번호 없이 본문만 받았다면 이 단계는 건너뛴다. 마지막으로 사용자에게 파일 경로와 댓글 링크를 알려준다.\n",
+        "numLines": 111,
+        "startLine": 1,
+        "totalLines": 111
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_013jZ86AP4Qto7VMiY7McZLK",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NLaCEFXGkwJ3uipdV",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01B8TKs8tcxCMcfhDahoNGfT",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/issue.md"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 5763,
+        "cache_read_input_tokens": 15378,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 5763
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "93752b08-4eea-4d49-be9e-b00f7b8b9f2d",
+    "timestamp": "2026-12-18T11:40:12.131Z",
+    "request_id": "req_011Ci98NLVyYdFxMKfr91HTo",
+    "wire_tool_inputs": {
+      "toolu_01B8TKs8tcxCMcfhDahoNGfT": {
+        "file_path": "/home/runner/work/_temp/cbm/issue.md"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01B8TKs8tcxCMcfhDahoNGfT",
+          "type": "tool_result",
+          "content": "1\t제목: 면접 자기소개 화면에서 헤더 메뉴가 강조돼요\n2\t\n3\t## 문제\n4\t면접 진행 중 자기소개서 기반 질문 화면으로 가면 헤더의 자기소개서 메뉴가 강조돼 보여요. 이 화면은 자기소개서 메뉴 페이지가 아니에요.\n5\t\n6\t## 원하는 동작\n7\t면접 진행 화면에서는 자기소개서 메뉴가 강조되지 않아요.\n8\t\n9\t## 승인 기준\n10\t- [ ] 면접 하위 화면에서 자기소개서 메뉴가 강조되지 않는다\n11\t- [ ] 자기소개서 메뉴 페이지에서는 기존처럼 강조된다\n12\t\n13\t## 고려한 해결 방안 및 대안\n14\t원인 파악 전이라 정하지 않았어요.\n15\t\n16\t## 추가 컨텍스트\n17\t최근 헤더 강조 방식이 한 번 수정됐어요.\n18\t\n19\t> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj03` 브랜치\n20\t\n21\t\n22\t---\n23\t_Generated by [Claude Code](https://claude.ai/code)_\n24\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "809cfbc9-bc3a-4684-89a5-cf4ae22981fa",
+    "timestamp": "2026-12-18T11:40:12.138Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/_temp/cbm/issue.md",
+        "content": "제목: 면접 자기소개 화면에서 헤더 메뉴가 강조돼요\n\n## 문제\n면접 진행 중 자기소개서 기반 질문 화면으로 가면 헤더의 자기소개서 메뉴가 강조돼 보여요. 이 화면은 자기소개서 메뉴 페이지가 아니에요.\n\n## 원하는 동작\n면접 진행 화면에서는 자기소개서 메뉴가 강조되지 않아요.\n\n## 승인 기준\n- [ ] 면접 하위 화면에서 자기소개서 메뉴가 강조되지 않는다\n- [ ] 자기소개서 메뉴 페이지에서는 기존처럼 강조된다\n\n## 고려한 해결 방안 및 대안\n원인 파악 전이라 정하지 않았어요.\n\n## 추가 컨텍스트\n최근 헤더 강조 방식이 한 번 수정됐어요.\n\n> 코드베이스 분석 실험용 이슈입니다. 기준 코드: `case/hj03` 브랜치\n\n\n---\n_Generated by [Claude Code](https://claude.ai/code)_\n",
+        "numLines": 24,
+        "startLine": 1,
+        "totalLines": 24
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01B8TKs8tcxCMcfhDahoNGfT",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.78,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.29,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "4274789f-3220-4dd6-bd27-58195310080d",
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "written_at": "2026-12-18T11:40:12.140Z"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NT7LuQf4akvR5XRNy",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Vf1gQjkVtY1GbhZFPLaqKZ",
+          "name": "Grep",
+          "input": {
+            "pattern": "pathname|isActive|startsWith|usePathname",
+            "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src",
+            "glob": "**/*{eader,Nav,nav}*",
+            "output_mode": "content"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4929,
+        "cache_read_input_tokens": 21141,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4929
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "6d69a77c-81b3-483d-8ed6-dcfe3b03b053",
+    "timestamp": "2026-12-18T11:40:13.980Z",
+    "request_id": "req_011Ci98NSwBPEBBbk9tDzotV",
+    "wire_tool_inputs": {
+      "toolu_01Vf1gQjkVtY1GbhZFPLaqKZ": {
+        "pattern": "pathname|isActive|startsWith|usePathname",
+        "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src",
+        "glob": "**/*{eader,Nav,nav}*",
+        "output_mode": "content"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Vf1gQjkVtY1GbhZFPLaqKZ",
+          "type": "tool_result",
+          "content": "frontend/src/components/Common/Header.tsx:15:  const nowPath = location.pathname;"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "481035ed-7998-4be0-9761-632553807edd",
+    "timestamp": "2026-12-18T11:40:13.996Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "frontend/src/components/Common/Header.tsx:15:  const nowPath = location.pathname;",
+      "numLines": 1,
+      "totalLines": 1
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Vf1gQjkVtY1GbhZFPLaqKZ",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NT7LuQf4akvR5XRNy",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01TdgSx5i2hMhLYrAap86ALb",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job; ls .claude/skills/issue-explainer/assets; find frontend/src -ipath '*header*' -o -ipath '*navbar*'; git log --oneline -5"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 4929,
+        "cache_read_input_tokens": 21141,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 4929
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "bc9dc781-a597-4d37-9dbc-746063e8ec00",
+    "timestamp": "2026-12-18T11:40:14.480Z",
+    "request_id": "req_011Ci98NSwBPEBBbk9tDzotV",
+    "wire_tool_inputs": {
+      "toolu_01TdgSx5i2hMhLYrAap86ALb": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job; ls .claude/skills/issue-explainer/assets; find frontend/src -ipath '*header*' -o -ipath '*navbar*'; git log --oneline -5"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01TdgSx5i2hMhLYrAap86ALb",
+          "type": "tool_result",
+          "content": "template.html\nfrontend/src/pages/Mypage/components/MypageHeader.tsx\nfrontend/src/components/Common/Header.tsx\n3a357bb fix: build 오류 수정",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "f6b0d7f9-0d0f-4767-86fc-6df04eab8e8b",
+    "timestamp": "2026-12-18T11:40:14.817Z",
+    "tool_use_result": {
+      "stdout": "template.html\nfrontend/src/pages/Mypage/components/MypageHeader.tsx\nfrontend/src/components/Common/Header.tsx\n3a357bb fix: build 오류 수정",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01TdgSx5i2hMhLYrAap86ALb",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NeWCRX1pi6ku9dDBg",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01SmErxZFcTDxRgUq24zKvZE",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 448,
+        "cache_read_input_tokens": 26070,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 448
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "82404542-f980-4cf9-a1f8-024d14f0b5e8",
+    "timestamp": "2026-12-18T11:40:15.985Z",
+    "request_id": "req_011Ci98NeMX3iQiwj1qPEuds",
+    "wire_tool_inputs": {
+      "toolu_01SmErxZFcTDxRgUq24zKvZE": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01SmErxZFcTDxRgUq24zKvZE",
+          "type": "tool_result",
+          "content": "1\timport { useGetToken } from \"@/hooks/tokenHook\";\n2\timport { useAuthStore } from \"@/store/userStore\";\n3\timport { useEffect, useState } from \"react\";\n4\timport { Link, useLocation } from \"react-router\";\n5\t\n6\tinterface HeaderProps {\n7\t  isMinimize?: boolean;\n8\t}\n9\t\n10\tfunction Header({ isMinimize = false }: HeaderProps) {\n11\t  const [scrolled, setScrolled] = useState(false);\n12\t  const { isLoggedIn, userName } = useAuthStore();\n13\t  const [token, setToken] = useState<number | undefined>();\n14\t  const location = useLocation();\n15\t  const nowPath = location.pathname;\n16\t  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n17\t\n18\t  useEffect(() => {\n19\t    const handleScroll = () => {\n20\t      const isScrolled = window.scrollY >= 10;\n21\t      if (isScrolled !== scrolled) {\n22\t        setScrolled(isScrolled);\n23\t      }\n24\t    };\n25\t\n26\t    window.addEventListener(\"scroll\", handleScroll);\n27\t\n28\t    return () => {\n29\t      window.removeEventListener(\"scroll\", handleScroll);\n30\t    };\n31\t  }, [scrolled]);\n32\t\n33\t  console.log(location);\n34\t\n35\t  const tokenData = useGetToken(isLoggedIn && isMinimize);\n36\t\n37\t  useEffect(() => {\n38\t    if (tokenData.data?.token) {\n39\t      setToken(tokenData.data.token);\n40\t    }\n41\t  }, [tokenData.data?.token]);\n42\t\n43\t  return (\n44\t    <>\n45\t      <header\n46\t        className={`${\n47\t          scrolled && \"bg-white\"\n48\t        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n49\t      >\n50\t        <Link to=\"/\">\n51\t          <div className=\"font-bold text-2xl ml-5\">\n52\t            <span>HELLO</span>\n53\t            <span className=\"text-primary\">JOB</span>\n54\t          </div>\n55\t        </Link>\n56\t        {isMinimize ? (\n57\t          isLoggedIn ? (\n58\t            <div>\n59\t              <Link\n60\t                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n61\t                to=\"/mypage/account\"\n62\t              >\n63\t                토큰:{\" \"}\n64\t                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n65\t              </Link>\n66\t              <Link\n67\t                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n68\t                to=\"/mypage\"\n69\t              >\n70\t                {userName}님 정보\n71\t              </Link>\n72\t            </div>\n73\t          ) : (\n74\t            <Link\n75\t              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n76\t              to=\"/login\"\n77\t            >\n78\t              로그인\n79\t            </Link>\n80\t          )\n81\t        ) : (\n82\t          <div className=\"flex\">\n83\t            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n84\t              {/* <li>\n85\t                <Link to=\"/resume\">인적사항</Link>\n86\t              </li> */}\n87\t              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n88\t                <Link to=\"/corporate-search\">기업/직무분석</Link>\n89\t              </li>\n90\t\n91\t              <li\n92\t                className={`${\n93\t                  nowPath === pathName[1] || nowPath.includes(\"/cover-letter\")\n94\t                    ? \"text-accent\"\n95\t                    : \"\"\n96\t                }`}\n97\t              >\n98\t                <Link to=\"/cover-letter\">자기소개서</Link>\n99\t              </li>\n100\t              <li\n101\t                className={`${\n102\t                  nowPath === pathName[2] || nowPath.includes(\"/interview\")\n103\t                    ? \"text-accent\"\n104\t                    : \"\"\n105\t                }`}\n106\t              >\n107\t                <Link to=\"/interview/select\">모의 면접</Link>\n108\t              </li>\n109\t            </ul>\n110\t            <span>\n111\t              {isLoggedIn ? (\n112\t                <Link\n113\t                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n114\t                  to=\"/mypage\"\n115\t                >\n116\t                  {userName}님 정보\n117\t                </Link>\n118\t              ) : (\n119\t                <Link\n120\t                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n121\t                  to=\"/login\"\n122\t                >\n123\t                  로그인\n124\t                </Link>\n125\t              )}\n126\t            </span>\n127\t          </div>\n128\t        )}\n129\t      </header>\n130\t    </>\n131\t  );\n132\t}\n133\t\n134\texport default Header;\n135\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "6f8f394a-643b-4039-9eac-b0a13985e5dc",
+    "timestamp": "2026-12-18T11:40:15.992Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/components/Common/Header.tsx",
+        "content": "import { useGetToken } from \"@/hooks/tokenHook\";\nimport { useAuthStore } from \"@/store/userStore\";\nimport { useEffect, useState } from \"react\";\nimport { Link, useLocation } from \"react-router\";\n\ninterface HeaderProps {\n  isMinimize?: boolean;\n}\n\nfunction Header({ isMinimize = false }: HeaderProps) {\n  const [scrolled, setScrolled] = useState(false);\n  const { isLoggedIn, userName } = useAuthStore();\n  const [token, setToken] = useState<number | undefined>();\n  const location = useLocation();\n  const nowPath = location.pathname;\n  const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n\n  useEffect(() => {\n    const handleScroll = () => {\n      const isScrolled = window.scrollY >= 10;\n      if (isScrolled !== scrolled) {\n        setScrolled(isScrolled);\n      }\n    };\n\n    window.addEventListener(\"scroll\", handleScroll);\n\n    return () => {\n      window.removeEventListener(\"scroll\", handleScroll);\n    };\n  }, [scrolled]);\n\n  console.log(location);\n\n  const tokenData = useGetToken(isLoggedIn && isMinimize);\n\n  useEffect(() => {\n    if (tokenData.data?.token) {\n      setToken(tokenData.data.token);\n    }\n  }, [tokenData.data?.token]);\n\n  return (\n    <>\n      <header\n        className={`${\n          scrolled && \"bg-white\"\n        }  z-10 sticky top-0 transition-all duration-100 h-13 flex items-center justify-between text-sm`}\n      >\n        <Link to=\"/\">\n          <div className=\"font-bold text-2xl ml-5\">\n            <span>HELLO</span>\n            <span className=\"text-primary\">JOB</span>\n          </div>\n        </Link>\n        {isMinimize ? (\n          isLoggedIn ? (\n            <div>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage/account\"\n              >\n                토큰:{\" \"}\n                <span className=\"text-[#6F52E0]\">{token ? token : \"0\"}</span>\n              </Link>\n              <Link\n                className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                to=\"/mypage\"\n              >\n                {userName}님 정보\n              </Link>\n            </div>\n          ) : (\n            <Link\n              className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n              to=\"/login\"\n            >\n              로그인\n            </Link>\n          )\n        ) : (\n          <div className=\"flex\">\n            <ul className=\"flex font-semibold text-text-disabled gap-3 mr-5\">\n              {/* <li>\n                <Link to=\"/resume\">인적사항</Link>\n              </li> */}\n              <li className={`${nowPath === pathName[0] && \"text-accent \"}`}>\n                <Link to=\"/corporate-search\">기업/직무분석</Link>\n              </li>\n\n              <li\n                className={`${\n                  nowPath === pathName[1] || nowPath.includes(\"/cover-letter\")\n                    ? \"text-accent\"\n                    : \"\"\n                }`}\n              >\n                <Link to=\"/cover-letter\">자기소개서</Link>\n              </li>\n              <li\n                className={`${\n                  nowPath === pathName[2] || nowPath.includes(\"/interview\")\n                    ? \"text-accent\"\n                    : \"\"\n                }`}\n              >\n                <Link to=\"/interview/select\">모의 면접</Link>\n              </li>\n            </ul>\n            <span>\n              {isLoggedIn ? (\n                <Link\n                  className=\"shadow-xs border  rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/mypage\"\n                >\n                  {userName}님 정보\n                </Link>\n              ) : (\n                <Link\n                  className=\"shadow-xs border rounded-full px-4 py-1.5 text-sm mr-5 bg-white\"\n                  to=\"/login\"\n                >\n                  로그인\n                </Link>\n              )}\n            </span>\n          </div>\n        )}\n      </header>\n    </>\n  );\n}\n\nexport default Header;\n",
+        "numLines": 135,
+        "startLine": 1,
+        "totalLines": 135
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01SmErxZFcTDxRgUq24zKvZE",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NeWCRX1pi6ku9dDBg",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01WYoG29bRd4vAaFEYNSLqUV",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/assets/template.html"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 448,
+        "cache_read_input_tokens": 26070,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 448
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "f650780f-ea4c-454f-a92d-8b6d8c9fc577",
+    "timestamp": "2026-12-18T11:40:16.269Z",
+    "request_id": "req_011Ci98NeMX3iQiwj1qPEuds",
+    "wire_tool_inputs": {
+      "toolu_01WYoG29bRd4vAaFEYNSLqUV": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/assets/template.html"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01WYoG29bRd4vAaFEYNSLqUV",
+          "type": "tool_result",
+          "content": "1\t<!doctype html>\n2\t<html lang=\"ko\">\n3\t<head>\n4\t<meta charset=\"utf-8\">\n5\t<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n6\t<title>#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}</title>\n7\t<style>\n8\t  :root {\n9\t    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n10\t    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n11\t    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n12\t  }\n13\t  @media (prefers-color-scheme: dark) {\n14\t    :root {\n15\t      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n16\t      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n17\t      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n18\t    }\n19\t  }\n20\t  * { box-sizing: border-box; }\n21\t  body { margin: 0; background: var(--bg); color: var(--text);\n22\t    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n23\t  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n24\t  a { color: var(--accent); }\n25\t  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n26\t  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n27\t  h3 { font-size: 16px; margin: 0 0 6px; }\n28\t  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n29\t  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n30\t  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n31\t  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n32\t  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n33\t  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n34\t  .badge.role { color: var(--accent); background: var(--accent-soft); }\n35\t  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n36\t  dt { color: var(--muted); font-size: 13px; }\n37\t  dd { margin: 0; }\n38\t  dd ol, dd ul { margin: 0; padding-left: 20px; }\n39\t  dd li + li { margin-top: 4px; }\n40\t  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n41\t  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n42\t  pre code { background: none; padding: 0; display: block; }\n43\t  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n44\t  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n45\t  .diagram { overflow-x: auto; }\n46\t  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n47\t  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n48\t  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n49\t  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n50\t  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n51\t  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n52\t  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n53\t  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n54\t  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n55\t  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n56\t  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n57\t    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n58\t  ol.flow li.hot { border-left-color: var(--hot); }\n59\t  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n60\t  ul.files { padding-left: 18px; }\n61\t  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n62\t  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n63\t</style>\n64\t</head>\n65\t<body>\n66\t<main>\n67\t  <div class=\"meta\">\n68\t    <span><a href=\"{{ISSUE_URL}}\">이슈 #{{ISSUE_NUMBER}}</a></span>\n69\t    <span>작성 기준 커밋 <code>{{COMMIT_SHORT}}</code></span>\n70\t    <span>{{DATE}}</span>\n71\t  </div>\n72\t  <h1>{{ISSUE_TITLE}}</h1>\n73\t\n74\t  <h2>이슈 요약</h2>\n75\t  <div class=\"card\">\n76\t    <!-- 세 항목 모두 1~3문장. 수정안은 쓰지 않는다.\n77\t         문제: 기대 동작과 실제 동작의 차이, 재현 조건 (이슈 본문 기준)\n78\t         문제 원인: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 경로:라인 링크. 확인 못 한 부분은 추정 배지\n79\t           원인이 하나면 문장, 여러 단계로 이어지면 <ol>, 독립 원인이 여러 개면 <ul>. 예:\n80\t           <dd><ol><li>... <a href=\"...\">경로:라인</a></li><li>...</li></ol></dd>\n81\t         결과: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향 -->\n82\t    <dl>\n83\t      <dt>문제</dt><dd>{{PROBLEM}}</dd>\n84\t      <dt>문제 원인</dt><dd>{{CAUSE}}</dd>\n85\t      <dt>결과</dt><dd>{{RESULT}}</dd>\n86\t    </dl>\n87\t  </div>\n88\t\n89\t  <h2>연관 모듈 지도</h2>\n90\t  <div class=\"card diagram\">\n91\t    <!-- 인라인 SVG로 모듈 관계도. 이슈 지점 노드에는 class=\"node hot\".\n92\t    <svg viewBox=\"0 0 720 200\" role=\"img\" aria-label=\"모듈 관계도\">\n93\t      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n94\t        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n95\t      <g class=\"node\"><rect x=\"20\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"100\" text-anchor=\"middle\">main.tsx</text></g>\n96\t      <path class=\"edge\" d=\"M170,95 L270,95\" marker-end=\"url(#arrow)\"/>\n97\t      <text class=\"edge-label\" x=\"220\" y=\"88\" text-anchor=\"middle\">render</text>\n98\t      <g class=\"node hot\"><rect x=\"270\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"100\" text-anchor=\"middle\">App.tsx</text></g>\n99\t    </svg>\n100\t    -->\n101\t    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n102\t  </div>\n103\t\n104\t  <h2>동작 흐름</h2>\n105\t  <div class=\"card\">\n106\t    <!-- 이슈 재현 시나리오를 시간 순서로. 증상이 발생하는 단계는 class=\"hot\".\n107\t    <ol class=\"flow\">\n108\t      <li>사용자가 입력창에 글자를 입력한다 → <code>onChange</code></li>\n109\t      <li class=\"hot\">... 여기서 기대와 다르게 동작 <span class=\"badge hot\">증상 발생</span></li>\n110\t    </ol>\n111\t    -->\n112\t  </div>\n113\t\n114\t  <h2>모듈별 상세 동작</h2>\n115\t  <!-- 모듈마다 카드 하나. 이슈 핵심 모듈은 class=\"card hot\".\n116\t  <div class=\"card hot\">\n117\t    <h3><code>src/App.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n118\t    <dl>\n119\t      <dt>역할</dt><dd>...</dd>\n120\t      <dt>입력</dt><dd>props / 이벤트 / 인자</dd>\n121\t      <dt>동작</dt><dd>상태 변경, effect, 비동기 호출 등 내부 처리</dd>\n122\t      <dt>출력</dt><dd>렌더 결과 / 반환값 / 부수효과</dd>\n123\t      <dt>이슈 관계</dt><dd>... <span class=\"badge guess\">추정</span></dd>\n124\t    </dl>\n125\t    <pre><code><span class=\"ln\">14</span>useEffect(() =&gt; {\n126\t<span class=\"hl\"><span class=\"ln\">15</span>  fetch(url)</span>\n127\t<span class=\"ln\">16</span>}, [])</code></pre>\n128\t    <a href=\"https://github.com/OWNER/REPO/blob/SHA/src/App.tsx#L14-L16\">src/App.tsx:14-16</a>\n129\t  </div>\n130\t  -->\n131\t\n132\t  <h2>추가로 확인할 점</h2>\n133\t  <!-- 코드만으로 확인하지 못한 것, 재현 환경 의존 요소, 열린 질문. 없으면 섹션 삭제. -->\n134\t  <ul>\n135\t    <li>{{OPEN_QUESTION}}</li>\n136\t  </ul>\n137\t\n138\t  <h2>참고 파일</h2>\n139\t  <ul class=\"files\">\n140\t    <li><a href=\"{{FILE_URL}}\"><code>{{FILE_PATH}}</code></a> — {{FILE_NOTE}}</li>\n141\t  </ul>\n142\t\n143\t  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n144\t</main>\n145\t</body>\n146\t</html>\n147\t"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "a6529259-b23f-4f27-9485-3ecf8b5f1a94",
+    "timestamp": "2026-12-18T11:40:16.276Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/.claude/skills/issue-explainer/assets/template.html",
+        "content": "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>#{{ISSUE_NUMBER}} {{ISSUE_TITLE}}</title>\n<style>\n  :root {\n    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n  }\n  @media (prefers-color-scheme: dark) {\n    :root {\n      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n    }\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--bg); color: var(--text);\n    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n  a { color: var(--accent); }\n  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n  h3 { font-size: 16px; margin: 0 0 6px; }\n  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n  .badge.role { color: var(--accent); background: var(--accent-soft); }\n  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n  dt { color: var(--muted); font-size: 13px; }\n  dd { margin: 0; }\n  dd ol, dd ul { margin: 0; padding-left: 20px; }\n  dd li + li { margin-top: 4px; }\n  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n  pre code { background: none; padding: 0; display: block; }\n  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n  .diagram { overflow-x: auto; }\n  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n  ol.flow li.hot { border-left-color: var(--hot); }\n  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n  ul.files { padding-left: 18px; }\n  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n</style>\n</head>\n<body>\n<main>\n  <div class=\"meta\">\n    <span><a href=\"{{ISSUE_URL}}\">이슈 #{{ISSUE_NUMBER}}</a></span>\n    <span>작성 기준 커밋 <code>{{COMMIT_SHORT}}</code></span>\n    <span>{{DATE}}</span>\n  </div>\n  <h1>{{ISSUE_TITLE}}</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\">\n    <!-- 세 항목 모두 1~3문장. 수정안은 쓰지 않는다.\n         문제: 기대 동작과 실제 동작의 차이, 재현 조건 (이슈 본문 기준)\n         문제 원인: 코드상 어디서, 왜 그렇게 동작하는지. 핵심 위치는 경로:라인 링크. 확인 못 한 부분은 추정 배지\n           원인이 하나면 문장, 여러 단계로 이어지면 <ol>, 독립 원인이 여러 개면 <ul>. 예:\n           <dd><ol><li>... <a href=\"...\">경로:라인</a></li><li>...</li></ol></dd>\n         결과: 그 원인 때문에 사용자·데이터·시스템에 실제로 생기는 영향 -->\n    <dl>\n      <dt>문제</dt><dd>{{PROBLEM}}</dd>\n      <dt>문제 원인</dt><dd>{{CAUSE}}</dd>\n      <dt>결과</dt><dd>{{RESULT}}</dd>\n    </dl>\n  </div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <!-- 인라인 SVG로 모듈 관계도. 이슈 지점 노드에는 class=\"node hot\".\n    <svg viewBox=\"0 0 720 200\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node\"><rect x=\"20\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"100\" text-anchor=\"middle\">main.tsx</text></g>\n      <path class=\"edge\" d=\"M170,95 L270,95\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"220\" y=\"88\" text-anchor=\"middle\">render</text>\n      <g class=\"node hot\"><rect x=\"270\" y=\"70\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"100\" text-anchor=\"middle\">App.tsx</text></g>\n    </svg>\n    -->\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\">\n    <!-- 이슈 재현 시나리오를 시간 순서로. 증상이 발생하는 단계는 class=\"hot\".\n    <ol class=\"flow\">\n      <li>사용자가 입력창에 글자를 입력한다 → <code>onChange</code></li>\n      <li class=\"hot\">... 여기서 기대와 다르게 동작 <span class=\"badge hot\">증상 발생</span></li>\n    </ol>\n    -->\n  </div>\n\n  <h2>모듈별 상세 동작</h2>\n  <!-- 모듈마다 카드 하나. 이슈 핵심 모듈은 class=\"card hot\".\n  <div class=\"card hot\">\n    <h3><code>src/App.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl>\n      <dt>역할</dt><dd>...</dd>\n      <dt>입력</dt><dd>props / 이벤트 / 인자</dd>\n      <dt>동작</dt><dd>상태 변경, effect, 비동기 호출 등 내부 처리</dd>\n      <dt>출력</dt><dd>렌더 결과 / 반환값 / 부수효과</dd>\n      <dt>이슈 관계</dt><dd>... <span class=\"badge guess\">추정</span></dd>\n    </dl>\n    <pre><code><span class=\"ln\">14</span>useEffect(() =&gt; {\n<span class=\"hl\"><span class=\"ln\">15</span>  fetch(url)</span>\n<span class=\"ln\">16</span>}, [])</code></pre>\n    <a href=\"https://github.com/OWNER/REPO/blob/SHA/src/App.tsx#L14-L16\">src/App.tsx:14-16</a>\n  </div>\n  -->\n\n  <h2>추가로 확인할 점</h2>\n  <!-- 코드만으로 확인하지 못한 것, 재현 환경 의존 요소, 열린 질문. 없으면 섹션 삭제. -->\n  <ul>\n    <li>{{OPEN_QUESTION}}</li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"{{FILE_URL}}\"><code>{{FILE_PATH}}</code></a> — {{FILE_NOTE}}</li>\n  </ul>\n\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n</main>\n</body>\n</html>\n",
+        "numLines": 147,
+        "startLine": 1,
+        "totalLines": 147
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01WYoG29bRd4vAaFEYNSLqUV",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NeWCRX1pi6ku9dDBg",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Uuudne2GQdER5DJHqZbBpZ",
+          "name": "Grep",
+          "input": {
+            "pattern": "path:|path=",
+            "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src",
+            "output_mode": "content"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 448,
+        "cache_read_input_tokens": 26070,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 448
+        },
+        "output_tokens": 16,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "2d7e7f46-7646-4768-9dfd-9dfd87c2781d",
+    "timestamp": "2026-12-18T11:40:16.766Z",
+    "request_id": "req_011Ci98NeMX3iQiwj1qPEuds",
+    "wire_tool_inputs": {
+      "toolu_01Uuudne2GQdER5DJHqZbBpZ": {
+        "pattern": "path:|path=",
+        "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src",
+        "output_mode": "content"
+      }
+    }
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.79,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.29,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "a8200c99-dd32-4732-aab7-18bfe9588315",
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "written_at": "2026-12-18T11:40:16.777Z"
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Uuudne2GQdER5DJHqZbBpZ",
+          "type": "tool_result",
+          "content": "frontend/src/pages/Interview/pages/PreparePage.tsx:414:  const handleNavigation = (path: string): void => {\nfrontend/src/pages/Mypage/Mypage.tsx:32:    { path: \"schedule\", label: \"일정 관리\" },\nfrontend/src/pages/Mypage/Mypage.tsx:33:    { path: \"cover-letter-list\", label: \"자기소개서 목록\" },\nfrontend/src/pages/Mypage/Mypage.tsx:34:    { path: \"bookmarks/companies\", label: \"기업 분석 즐겨찾기\" },\nfrontend/src/pages/Mypage/Mypage.tsx:35:    { path: \"bookmarks/jobs\", label: \"직무 분석 즐겨찾기\" },\nfrontend/src/pages/Mypage/Mypage.tsx:36:    { path: \"my-companies\", label: \"나의 기업 분석\" },\nfrontend/src/pages/Mypage/Mypage.tsx:37:    { path: \"my-jobs\", label: \"나의 직무 분석\" },\nfrontend/src/pages/Mypage/Mypage.tsx:38:    { path: \"my-project\", label: \"나의 프로젝트\" },\nfrontend/src/pages/Mypage/Mypage.tsx:39:    { path: \"my-experience\", label: \"나의 경험\" },\nfrontend/src/pages/Mypage/Mypage.tsx:40:    { path: \"interviews-videos\", label: \"모의 면접 영상\" },\nfrontend/src/pages/Mypage/Mypage.tsx:41:    { path: \"account\", label: \"계정 설정\" },\nfrontend/src/routes/routes.tsx:72:    path: \"/\",\nfrontend/src/routes/routes.tsx:80:            path: \"cover-letter/:id\",\nfrontend/src/routes/routes.tsx:89:            path: \"cover-letter\",\nfrontend/src/routes/routes.tsx:92:              { path: \"select-job\" },\nfrontend/src/routes/routes.tsx:93:              { path: \"select-company\" },\nfrontend/src/routes/routes.tsx:94:              { path: \"input-question\" },\nfrontend/src/routes/routes.tsx:98:            path: \"corporate-search\",\nfrontend/src/routes/routes.tsx:102:            path: \"job-research/:id\",\nfrontend/src/routes/routes.tsx:106:            path: \"corporate-research/:id\",\nfrontend/src/routes/routes.tsx:110:            path: \"interview\",\nfrontend/src/routes/routes.tsx:114:                path: \"result\",\nfrontend/src/routes/routes.tsx:118:                path: \"result-list\",\nfrontend/src/routes/routes.tsx:122:                path: \"prepare\",\nfrontend/src/routes/routes.tsx:126:                path: \"select\",\nfrontend/src/routes/routes.tsx:130:                path: \"cover-letter\",\nfrontend/src/routes/routes.tsx:134:                path: \":category\",\nfrontend/src/routes/routes.tsx:139:                path: \"practice\",\nfrontend/src/routes/routes.tsx:151:            path: \"\",\nfrontend/src/routes/routes.tsx:155:            path: \"login\",\nfrontend/src/routes/routes.tsx:159:            path: \"mypage\",\nfrontend/src/routes/routes.tsx:163:                path: \"\",\nfrontend/src/routes/routes.tsx:167:                path: \"schedule\",\nfrontend/src/routes/routes.tsx:171:                path: \"cover-letter-list\",\nfrontend/src/routes/routes.tsx:175:                path: \"bookmarks/companies\",\nfrontend/src/routes/routes.tsx:179:                path: \"bookmarks/jobs\",\nfrontend/src/routes/routes.tsx:183:                path: \"interviews-videos\",\nfrontend/src/routes/routes.tsx:187:                path: \"account\",\nfrontend/src/routes/routes.tsx:191:                path: \"my-companies\",\nfrontend/src/routes/routes.tsx:195:                path: \"my-jobs\",\nfrontend/src/routes/routes.tsx:199:                path: \"my-experience\",\nfrontend/src/routes/routes.tsx:203:                path: \"my-project\",\nfrontend/src/routes/routes.tsx:207:                path: \"interview-detail\",\nfrontend/src/utils/addCookies.ts:13:    document.cookie = `refresh_token=${refreshToken}; path=/; max-age=3600`;\nfrontend/src/utils/addCookies.ts:14:    document.cookie = `access_token=${accessToken}; path=/; max-age=3600`;"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "1986eb12-58c7-4a7d-8a5f-20af6c9d99f4",
+    "timestamp": "2026-12-18T11:40:16.780Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "frontend/src/pages/Interview/pages/PreparePage.tsx:414:  const handleNavigation = (path: string): void => {\nfrontend/src/pages/Mypage/Mypage.tsx:32:    { path: \"schedule\", label: \"일정 관리\" },\nfrontend/src/pages/Mypage/Mypage.tsx:33:    { path: \"cover-letter-list\", label: \"자기소개서 목록\" },\nfrontend/src/pages/Mypage/Mypage.tsx:34:    { path: \"bookmarks/companies\", label: \"기업 분석 즐겨찾기\" },\nfrontend/src/pages/Mypage/Mypage.tsx:35:    { path: \"bookmarks/jobs\", label: \"직무 분석 즐겨찾기\" },\nfrontend/src/pages/Mypage/Mypage.tsx:36:    { path: \"my-companies\", label: \"나의 기업 분석\" },\nfrontend/src/pages/Mypage/Mypage.tsx:37:    { path: \"my-jobs\", label: \"나의 직무 분석\" },\nfrontend/src/pages/Mypage/Mypage.tsx:38:    { path: \"my-project\", label: \"나의 프로젝트\" },\nfrontend/src/pages/Mypage/Mypage.tsx:39:    { path: \"my-experience\", label: \"나의 경험\" },\nfrontend/src/pages/Mypage/Mypage.tsx:40:    { path: \"interviews-videos\", label: \"모의 면접 영상\" },\nfrontend/src/pages/Mypage/Mypage.tsx:41:    { path: \"account\", label: \"계정 설정\" },\nfrontend/src/routes/routes.tsx:72:    path: \"/\",\nfrontend/src/routes/routes.tsx:80:            path: \"cover-letter/:id\",\nfrontend/src/routes/routes.tsx:89:            path: \"cover-letter\",\nfrontend/src/routes/routes.tsx:92:              { path: \"select-job\" },\nfrontend/src/routes/routes.tsx:93:              { path: \"select-company\" },\nfrontend/src/routes/routes.tsx:94:              { path: \"input-question\" },\nfrontend/src/routes/routes.tsx:98:            path: \"corporate-search\",\nfrontend/src/routes/routes.tsx:102:            path: \"job-research/:id\",\nfrontend/src/routes/routes.tsx:106:            path: \"corporate-research/:id\",\nfrontend/src/routes/routes.tsx:110:            path: \"interview\",\nfrontend/src/routes/routes.tsx:114:                path: \"result\",\nfrontend/src/routes/routes.tsx:118:                path: \"result-list\",\nfrontend/src/routes/routes.tsx:122:                path: \"prepare\",\nfrontend/src/routes/routes.tsx:126:                path: \"select\",\nfrontend/src/routes/routes.tsx:130:                path: \"cover-letter\",\nfrontend/src/routes/routes.tsx:134:                path: \":category\",\nfrontend/src/routes/routes.tsx:139:                path: \"practice\",\nfrontend/src/routes/routes.tsx:151:            path: \"\",\nfrontend/src/routes/routes.tsx:155:            path: \"login\",\nfrontend/src/routes/routes.tsx:159:            path: \"mypage\",\nfrontend/src/routes/routes.tsx:163:                path: \"\",\nfrontend/src/routes/routes.tsx:167:                path: \"schedule\",\nfrontend/src/routes/routes.tsx:171:                path: \"cover-letter-list\",\nfrontend/src/routes/routes.tsx:175:                path: \"bookmarks/companies\",\nfrontend/src/routes/routes.tsx:179:                path: \"bookmarks/jobs\",\nfrontend/src/routes/routes.tsx:183:                path: \"interviews-videos\",\nfrontend/src/routes/routes.tsx:187:                path: \"account\",\nfrontend/src/routes/routes.tsx:191:                path: \"my-companies\",\nfrontend/src/routes/routes.tsx:195:                path: \"my-jobs\",\nfrontend/src/routes/routes.tsx:199:                path: \"my-experience\",\nfrontend/src/routes/routes.tsx:203:                path: \"my-project\",\nfrontend/src/routes/routes.tsx:207:                path: \"interview-detail\",\nfrontend/src/utils/addCookies.ts:13:    document.cookie = `refresh_token=${refreshToken}; path=/; max-age=3600`;\nfrontend/src/utils/addCookies.ts:14:    document.cookie = `access_token=${accessToken}; path=/; max-age=3600`;",
+      "numLines": 45,
+      "totalLines": 45
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Uuudne2GQdER5DJHqZbBpZ",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 50,
+    "estimated_tokens_delta": 50,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "8310f685-42dc-4396-9072-04b020f14ac6"
+  },
+  {
+    "type": "system",
+    "subtype": "thinking_tokens",
+    "estimated_tokens": 186,
+    "estimated_tokens_delta": 136,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "a9a9d095-7d05-4893-9a0e-e3fd44849782"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NnnGzzasNkpArVaF8",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "thinking",
+          "thinking": "",
+          "signature": "CAQS4QUKEAgkGAI4AUIIdGhpbmtpbmcSDDMtFqIK+ZQRgF9OThoM5G23bdIDObQ/tEqGIjCPYJrtIBKuSi6hABQAED+9hYN/Yh+W3+A4iJ97oSt7+xNGDxWW1ivU+IwqYXtQjkoq/gQ+77PD0eD9/UE32NIODd508NTIPA8x55oQthdPYZ4B6YepdxYRZB2Umtm/eCxLBbDjsMsC/WZbp7xJKZKmCcltYZXnqFY1d/++aj+0IoZzisN8rhP7SU7qYr7p+NIzVo1cdo7EHCVlNeRfWBfR0mfB2RcJpl8N8Cn4nWVXpSyD4gj9o/a6Ytq+YatXVCm5cgZtkJiAWml0U+6wVujPrFIdT8e1yOu0X8nT+O79HcNMArLP4ANorCdjAOcGPnf3YRaVoAhOtVdxySO0W1g70q/SSVljgwse07sqkI07ymMxAEPpMaYaH8Q91x3+XIVGXnvosNkdmKSwxdsrNQE6snP0MD70bLdz8fciyr4Nud8i04bN8NH5oNzY/FP5bgbWwDwB1++L8cfH3RBwDrdMvfk0VpINhriU75mhFAOrV8M/1jTCmeHk85sh8/CT9PRSWQsFANt3OGPwNQYCbXmEPaaLEJiUvu+v0UE7UAqGk7QgplAiNz01girApdwfNuIq3DPJir7mwB7ONOnYiwvviFlOxOiwZF9IRn/DZyctfVaAPlO/xAwY9GSBSUU6+sNH2YggREXkCZMGzNgttlkGfVLvvmK7fNZamvQ6Fhn6sGb2mjJCoEf5oll8JBQxX1JIiSDBpSiXT2BQc5KUNdku6zRFfAvivKLtBrGxI6omrInHuTbDfB0Xoz1uuwv2PujUXSWPrewAWjFKs+gH1cr98OnUNu4IkRLDWJ0jDCqPAAmSWA2rX+Gc/lySK5mu7MeifEwzg0/yVvmQ0AcjPDuH3Ri8WcHyJhXkjWPz14ki4KEbILpA5xDt0pzkKjXh++AewXniSfEPJd9J8h5SKYjCxRgB"
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7953,
+        "cache_read_input_tokens": 26518,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7953
+        },
+        "output_tokens": 10,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "d0f9eed3-9655-4de9-b8b2-9b7ef2ce1f7d",
+    "timestamp": "2026-12-18T11:40:18.521Z",
+    "request_id": "req_011Ci98NnhZnsCN8Booo2nze",
+    "thinking_duration_ms": 336,
+    "thinking_display": "updates"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NnnGzzasNkpArVaF8",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01Wn5U9zwHdygn2brRJHyHWR",
+          "name": "Read",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/routes/routes.tsx",
+            "offset": 108,
+            "limit": 36
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7953,
+        "cache_read_input_tokens": 26518,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7953
+        },
+        "output_tokens": 10,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "a3dd747b-15f0-4fb4-9a13-e31e78385a08",
+    "timestamp": "2026-12-18T11:40:18.969Z",
+    "request_id": "req_011Ci98NnhZnsCN8Booo2nze",
+    "wire_tool_inputs": {
+      "toolu_01Wn5U9zwHdygn2brRJHyHWR": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/routes/routes.tsx",
+        "offset": 108,
+        "limit": 36
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01Wn5U9zwHdygn2brRJHyHWR",
+          "type": "tool_result",
+          "content": "108\t          },\n109\t          {\n110\t            path: \"interview\",\n111\t            element: <LazyComponent component={InterviewPage} />,\n112\t            children: [\n113\t              {\n114\t                path: \"result\",\n115\t                element: <ResultPage />,\n116\t              },\n117\t              {\n118\t                path: \"result-list\",\n119\t                element: <ResultList />,\n120\t              },\n121\t              {\n122\t                path: \"prepare\",\n123\t                element: <PreparePage />,\n124\t              },\n125\t              {\n126\t                path: \"select\",\n127\t                element: <TypeSelectPage />,\n128\t              },\n129\t              {\n130\t                path: \"cover-letter\",\n131\t                element: <CoverLetterQuestionPage />,\n132\t              },\n133\t              {\n134\t                path: \":category\",\n135\t                element: <SelectQuestionPage />,\n136\t                loader: categoryValidator,\n137\t              },\n138\t              {\n139\t                path: \"practice\",\n140\t                element: <PracticeInterviewPage />,\n141\t              },\n142\t            ],\n143\t          },"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "db8eefea-16e5-42ea-946f-c95278caeab8",
+    "timestamp": "2026-12-18T11:40:18.976Z",
+    "tool_use_result": {
+      "type": "text",
+      "file": {
+        "filePath": "/home/runner/work/Hello-Job/Hello-Job/frontend/src/routes/routes.tsx",
+        "content": "          },\n          {\n            path: \"interview\",\n            element: <LazyComponent component={InterviewPage} />,\n            children: [\n              {\n                path: \"result\",\n                element: <ResultPage />,\n              },\n              {\n                path: \"result-list\",\n                element: <ResultList />,\n              },\n              {\n                path: \"prepare\",\n                element: <PreparePage />,\n              },\n              {\n                path: \"select\",\n                element: <TypeSelectPage />,\n              },\n              {\n                path: \"cover-letter\",\n                element: <CoverLetterQuestionPage />,\n              },\n              {\n                path: \":category\",\n                element: <SelectQuestionPage />,\n                loader: categoryValidator,\n              },\n              {\n                path: \"practice\",\n                element: <PracticeInterviewPage />,\n              },\n            ],\n          },",
+        "numLines": 36,
+        "startLine": 108,
+        "totalLines": 219
+      }
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01Wn5U9zwHdygn2brRJHyHWR",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NnnGzzasNkpArVaF8",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01ChZz92BTZtqQuNhpWvqCBC",
+          "name": "Grep",
+          "input": {
+            "pattern": "components/Common/Header|<Header",
+            "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src",
+            "output_mode": "content"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7953,
+        "cache_read_input_tokens": 26518,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7953
+        },
+        "output_tokens": 10,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "7fe6e466-b43b-42da-8607-73940349ab06",
+    "timestamp": "2026-12-18T11:40:19.472Z",
+    "request_id": "req_011Ci98NnhZnsCN8Booo2nze",
+    "wire_tool_inputs": {
+      "toolu_01ChZz92BTZtqQuNhpWvqCBC": {
+        "pattern": "components/Common/Header|<Header",
+        "path": "/home/runner/work/Hello-Job/Hello-Job/frontend/src",
+        "output_mode": "content"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01ChZz92BTZtqQuNhpWvqCBC",
+          "type": "tool_result",
+          "content": "frontend/src/components/layouts/DefaultLayout.tsx:7:      <Header />\nfrontend/src/components/layouts/StandardLayout.tsx:7:      <Header />\nfrontend/src/pages/Home/Home.tsx:1:import Header from \"@/components/Common/Header\";\nfrontend/src/pages/Home/Home.tsx:32:      <Header isMinimize={true} />"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "01063c60-757b-4eab-958c-65d9d8ffa701",
+    "timestamp": "2026-12-18T11:40:19.486Z",
+    "tool_use_result": {
+      "mode": "content",
+      "numFiles": 0,
+      "filenames": [],
+      "content": "frontend/src/components/layouts/DefaultLayout.tsx:7:      <Header />\nfrontend/src/components/layouts/StandardLayout.tsx:7:      <Header />\nfrontend/src/pages/Home/Home.tsx:1:import Header from \"@/components/Common/Header\";\nfrontend/src/pages/Home/Home.tsx:32:      <Header isMinimize={true} />",
+      "numLines": 4,
+      "totalLines": 4
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01ChZz92BTZtqQuNhpWvqCBC",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98NzKZM223EFW6EPUDD",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01KBjVKSPk7c7473m7dC4jsc",
+          "name": "Bash",
+          "input": {
+            "command": "cd /home/runner/work/Hello-Job/Hello-Job; grep -rn \"CoverLetterQuestionPage\" frontend/src | head -3; sed -n 1,15p frontend/src/components/layouts/DefaultLayout.tsx; mkdir -p docs/issues"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 832,
+        "cache_read_input_tokens": 34471,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 832
+        },
+        "output_tokens": 21,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "c601f9b9-101a-4e6b-b80a-93b8b237469f",
+    "timestamp": "2026-12-18T11:40:20.825Z",
+    "request_id": "req_011Ci98NzFMESBJmsXdzvq1D",
+    "wire_tool_inputs": {
+      "toolu_01KBjVKSPk7c7473m7dC4jsc": {
+        "command": "cd /home/runner/work/Hello-Job/Hello-Job; grep -rn \"CoverLetterQuestionPage\" frontend/src | head -3; sed -n 1,15p frontend/src/components/layouts/DefaultLayout.tsx; mkdir -p docs/issues"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01KBjVKSPk7c7473m7dC4jsc",
+          "type": "tool_result",
+          "content": "frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx:25:function CoverLetterQuestionPage() {\nfrontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx:337:export default CoverLetterQuestionPage;\nfrontend/src/routes/routes.tsx:52:import CoverLetterQuestionPage from \"@/pages/Interview/pages/CoverLetterQuestionPage\";\nimport { Outlet } from \"react-router\";\nimport Header from \"../Common/Header\";\n\nfunction DefaultLayout() {\n  return (\n    <>\n      <Header />\n      <main className=\"grow max-w-screen-xl mx-auto w-full\">\n        <Outlet />\n      </main>\n    </>\n  );\n}\n\nexport default DefaultLayout;",
+          "is_error": false
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "cdada0c0-aebe-4137-a1f2-c8c94a97b9b8",
+    "timestamp": "2026-12-18T11:40:21.118Z",
+    "tool_use_result": {
+      "stdout": "frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx:25:function CoverLetterQuestionPage() {\nfrontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx:337:export default CoverLetterQuestionPage;\nfrontend/src/routes/routes.tsx:52:import CoverLetterQuestionPage from \"@/pages/Interview/pages/CoverLetterQuestionPage\";\nimport { Outlet } from \"react-router\";\nimport Header from \"../Common/Header\";\n\nfunction DefaultLayout() {\n  return (\n    <>\n      <Header />\n      <main className=\"grow max-w-screen-xl mx-auto w-full\">\n        <Outlet />\n      </main>\n    </>\n  );\n}\n\nexport default DefaultLayout;",
+      "stderr": "",
+      "interrupted": false,
+      "isImage": false,
+      "noOutputExpected": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01KBjVKSPk7c7473m7dC4jsc",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "classifier"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98P7Lz3NsgsAz6VCGr8",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "Header 확인을 마쳤고, 이제 HTML 문서와 manifest를 작성합니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 450,
+        "cache_read_input_tokens": 35303,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 450
+        },
+        "output_tokens": 53,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "dde3d87c-adb4-48fc-9f28-d833176339b3",
+    "timestamp": "2026-12-18T11:40:22.238Z",
+    "request_id": "req_011Ci98P7H1zh87BsDRPNgWC"
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98P7Lz3NsgsAz6VCGr8",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_011MX7KumeQtPA2dpvUntarh",
+          "name": "Write",
+          "input": {
+            "file_path": "/home/runner/work/Hello-Job/Hello-Job/docs/issues/hj03-header-menu-highlight-interview-cover-letter.html",
+            "content": "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>면접 자기소개 화면에서 헤더 메뉴가 강조돼요</title>\n<style>\n  :root {\n    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n  }\n  @media (prefers-color-scheme: dark) {\n    :root {\n      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n    }\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--bg); color: var(--text);\n    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n  a { color: var(--accent); }\n  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n  h3 { font-size: 16px; margin: 0 0 6px; }\n  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n  .badge.role { color: var(--accent); background: var(--accent-soft); }\n  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n  dt { color: var(--muted); font-size: 13px; }\n  dd { margin: 0; }\n  dd ol, dd ul { margin: 0; padding-left: 20px; }\n  dd li + li { margin-top: 4px; }\n  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n  pre code { background: none; padding: 0; display: block; }\n  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n  .diagram { overflow-x: auto; }\n  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n  ol.flow li.hot { border-left-color: var(--hot); }\n  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n  ul.files { padding-left: 18px; }\n  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n</style>\n</head>\n<body>\n<main>\n  <div class=\"meta\">\n    <span>이슈 (번호 없음, 브랜치 <code>case/hj03</code>)</span>\n    <span>작성 기준 커밋 <code>3a357bb</code></span>\n    <span>2026-12-18</span>\n  </div>\n  <h1>면접 자기소개 화면에서 헤더 메뉴가 강조돼요</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\">\n    <dl>\n      <dt>문제</dt><dd>면접 진행 중 자기소개서 기반 질문 화면(<code>/interview/cover-letter</code>)으로 가면 헤더의 \"자기소개서\" 메뉴가 강조된다. 이 화면은 자기소개서 메뉴 페이지가 아니므로 강조되지 않아야 한다.</dd>\n      <dt>문제 원인</dt>\n      <dd>\n        <ol>\n          <li>자기소개서 메뉴의 강조 조건이 <code>nowPath.includes(\"/cover-letter\")</code>로, 경로 \"시작\"이 아니라 \"포함\" 여부만 본다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L93\">Header.tsx:93</a></li>\n          <li>면접 하위 라우트 <code>interview/cover-letter</code>의 전체 경로 <code>/interview/cover-letter</code>에 이 문자열이 들어 있어 자기소개서 메뉴 조건이 참이 된다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx#L129-L132\">routes.tsx:129-132</a></li>\n          <li>같은 경로에서 모의 면접 메뉴도 <code>includes(\"/interview\")</code>로 참이라, 두 메뉴가 동시에 강조된다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L102\">Header.tsx:102</a></li>\n        </ol>\n      </dd>\n      <dt>결과</dt><dd>면접 화면에서 사용자가 현재 위치를 잘못 인식한다(자기소개서 메뉴와 모의 면접 메뉴가 함께 강조). 기능 동작이나 데이터에는 영향이 없는 UI 표시 오류다.</dd>\n    </dl>\n  </div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <svg viewBox=\"0 0 760 220\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node\"><rect x=\"20\" y=\"85\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"115\" text-anchor=\"middle\">routes.tsx</text></g>\n      <path class=\"edge\" d=\"M170,100 L260,50\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"205\" y=\"64\" text-anchor=\"middle\">layout</text>\n      <path class=\"edge\" d=\"M170,120 L260,170\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"205\" y=\"160\" text-anchor=\"middle\">/interview/cover-letter</text>\n      <g class=\"node\"><rect x=\"260\" y=\"25\" width=\"170\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"55\" text-anchor=\"middle\">DefaultLayout.tsx</text></g>\n      <path class=\"edge\" d=\"M430,50 L520,100\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"490\" y=\"66\" text-anchor=\"middle\">render</text>\n      <g class=\"node hot\"><rect x=\"520\" y=\"85\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"620\" y=\"115\" text-anchor=\"middle\">Common/Header.tsx</text></g>\n      <g class=\"node\"><rect x=\"260\" y=\"145\" width=\"230\" height=\"50\" rx=\"8\"/><text x=\"375\" y=\"175\" text-anchor=\"middle\">CoverLetterQuestionPage.tsx</text></g>\n      <path class=\"edge\" d=\"M490,170 L620,135\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"580\" y=\"168\" text-anchor=\"middle\">pathname 영향</text>\n    </svg>\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\">\n    <ol class=\"flow\">\n      <li>사용자가 모의 면접 메뉴(<code>/interview/select</code>)에서 자기소개서 기반 면접을 고른다.</li>\n      <li><code>/interview/cover-letter</code>로 이동하고 <code>CoverLetterQuestionPage</code>가 렌더된다.</li>\n      <li><code>DefaultLayout</code> 안의 <code>Header</code>가 <code>useLocation()</code>으로 얻은 <code>pathname</code>을 <code>nowPath</code>에 담아 다시 렌더한다.</li>\n      <li class=\"hot\">자기소개서 <code>li</code>의 조건 <code>nowPath.includes(\"/cover-letter\")</code>가 참이 되어 <code>text-accent</code>가 붙는다. <span class=\"badge hot\">증상 발생</span></li>\n      <li>모의 면접 <code>li</code>도 <code>includes(\"/interview\")</code>로 강조된다. 의도된 동작이다.</li>\n    </ol>\n  </div>\n\n  <h2>모듈별 상세 동작</h2>\n  <div class=\"card hot\">\n    <h3><code>frontend/src/components/Common/Header.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl>\n      <dt>역할</dt><dd>상단 헤더. 메뉴 3개를 그리고 현재 경로에 맞는 메뉴에 <code>text-accent</code>를 붙인다.</dd>\n      <dt>입력</dt><dd><code>isMinimize</code> prop, <code>useLocation().pathname</code>, 로그인 상태(store)</dd>\n      <dt>동작</dt><dd>라우트가 바뀔 때마다 리렌더되어 <code>nowPath</code>를 다시 계산한다. 기업/직무분석은 <code>===</code> 비교, 자기소개서·모의 면접은 <code>=== || includes</code> 비교를 쓴다.</dd>\n      <dt>출력</dt><dd>메뉴 <code>li</code>의 className(강조 여부)</dd>\n      <dt>이슈 관계</dt><dd>자기소개서 메뉴의 <code>includes(\"/cover-letter\")</code>가 <code>/interview/cover-letter</code>까지 잡는다. 이슈 추가 컨텍스트의 \"최근 헤더 강조 방식 수정\"이 이 <code>includes</code> 도입을 가리키는지는 이력을 확인하지 않아 <span class=\"badge guess\">추정</span>.</dd>\n    </dl>\n    <pre><code><span class=\"ln\">16</span>const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n<span class=\"ln\">91</span>&lt;li className={`${\n<span class=\"hl\"><span class=\"ln\">93</span>  nowPath === pathName[1] || nowPath.includes(\"/cover-letter\")</span>\n<span class=\"ln\">94</span>    ? \"text-accent\" : \"\"\n<span class=\"ln\">95</span>}`}&gt;\n<span class=\"ln\">98</span>  &lt;Link to=\"/cover-letter\"&gt;자기소개서&lt;/Link&gt;</code></pre>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L87-L108\">Header.tsx:87-108</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/routes/routes.tsx</code> <span class=\"badge role\">라우터</span></h3>\n    <dl>\n      <dt>역할</dt><dd>URL과 페이지 매핑. <code>cover-letter</code>(자기소개서 메뉴)와 <code>interview</code>의 자식 <code>cover-letter</code>가 둘 다 존재한다.</dd>\n      <dt>입력</dt><dd>URL</dd>\n      <dt>동작</dt><dd><code>interview/cover-letter</code>는 <code>CoverLetterQuestionPage</code>를 렌더한다.</dd>\n      <dt>출력</dt><dd>페이지 요소</dd>\n      <dt>이슈 관계</dt><dd>경로 문자열에 <code>/cover-letter</code>가 들어가는 면접 하위 경로를 만들어, Header의 부분 문자열 비교와 충돌한다.</dd>\n    </dl>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx#L109-L142\">routes.tsx:109-142</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/components/layouts/DefaultLayout.tsx</code> <span class=\"badge role\">레이아웃</span></h3>\n    <dl>\n      <dt>역할</dt><dd><code>Header</code>를 그리고 <code>Outlet</code>으로 하위 페이지를 렌더한다.</dd>\n      <dt>이슈 관계</dt><dd>면접 화면에서도 같은 Header가 렌더된다. 이 파일 자체에는 문제가 없다.</dd>\n    </dl>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/layouts/DefaultLayout.tsx#L4-L12\">DefaultLayout.tsx:4-12</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx</code> <span class=\"badge role\">페이지</span></h3>\n    <dl>\n      <dt>역할</dt><dd>자기소개서 기반 면접 질문 선택 화면. 이슈에서 말하는 화면이다.</dd>\n      <dt>이슈 관계</dt><dd>URL이 <code>/interview/cover-letter</code>라는 점만 영향을 준다. 이 컴포넌트는 Header 상태를 바꾸지 않는다.</dd>\n    </dl>\n  </div>\n\n  <h2>추가로 확인할 점</h2>\n  <ul>\n    <li>다른 하위 경로도 비슷하게 걸리는지(예: 마이페이지 <code>/mypage/cover-letter-list</code>는 <code>includes(\"/cover-letter\")</code>에 해당하지 않는다. 하이픈 뒤 문자열이라 <code>/cover-letter-list</code>가 <code>/cover-letter</code>를 포함하므로 실제로는 해당될 수 있다) — 코드로 판단했으며 화면에서는 확인하지 않았다. <span class=\"badge guess\">추정</span></li>\n    <li>승인 기준 2번(자기소개서 메뉴 페이지에서 기존처럼 강조): <code>/cover-letter/:id</code> 상세 페이지도 강조 대상인지 정해야 한다.</li>\n    <li>Header 33행의 <code>console.log(location)</code>은 이슈와 무관한 디버그 코드다.</li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx\"><code>frontend/src/components/Common/Header.tsx</code></a> — 메뉴 강조 로직</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx\"><code>frontend/src/routes/routes.tsx</code></a> — 라우트 정의</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/layouts/DefaultLayout.tsx\"><code>frontend/src/components/layouts/DefaultLayout.tsx</code></a> — Header 렌더</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx\"><code>frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx</code></a> — 해당 면접 화면</li>\n  </ul>\n\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n</main>\n</body>\n</html>\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 450,
+        "cache_read_input_tokens": 35303,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 450
+        },
+        "output_tokens": 53,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "505d7dda-2017-4a0e-9ccf-1ae37b078c51",
+    "timestamp": "2026-12-18T11:40:58.983Z",
+    "request_id": "req_011Ci98P7H1zh87BsDRPNgWC",
+    "wire_tool_inputs": {
+      "toolu_011MX7KumeQtPA2dpvUntarh": {
+        "file_path": "/home/runner/work/Hello-Job/Hello-Job/docs/issues/hj03-header-menu-highlight-interview-cover-letter.html",
+        "content": "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>면접 자기소개 화면에서 헤더 메뉴가 강조돼요</title>\n<style>\n  :root {\n    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n  }\n  @media (prefers-color-scheme: dark) {\n    :root {\n      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n    }\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--bg); color: var(--text);\n    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n  a { color: var(--accent); }\n  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n  h3 { font-size: 16px; margin: 0 0 6px; }\n  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n  .badge.role { color: var(--accent); background: var(--accent-soft); }\n  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n  dt { color: var(--muted); font-size: 13px; }\n  dd { margin: 0; }\n  dd ol, dd ul { margin: 0; padding-left: 20px; }\n  dd li + li { margin-top: 4px; }\n  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n  pre code { background: none; padding: 0; display: block; }\n  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n  .diagram { overflow-x: auto; }\n  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n  ol.flow li.hot { border-left-color: var(--hot); }\n  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n  ul.files { padding-left: 18px; }\n  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n</style>\n</head>\n<body>\n<main>\n  <div class=\"meta\">\n    <span>이슈 (번호 없음, 브랜치 <code>case/hj03</code>)</span>\n    <span>작성 기준 커밋 <code>3a357bb</code></span>\n    <span>2026-12-18</span>\n  </div>\n  <h1>면접 자기소개 화면에서 헤더 메뉴가 강조돼요</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\">\n    <dl>\n      <dt>문제</dt><dd>면접 진행 중 자기소개서 기반 질문 화면(<code>/interview/cover-letter</code>)으로 가면 헤더의 \"자기소개서\" 메뉴가 강조된다. 이 화면은 자기소개서 메뉴 페이지가 아니므로 강조되지 않아야 한다.</dd>\n      <dt>문제 원인</dt>\n      <dd>\n        <ol>\n          <li>자기소개서 메뉴의 강조 조건이 <code>nowPath.includes(\"/cover-letter\")</code>로, 경로 \"시작\"이 아니라 \"포함\" 여부만 본다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L93\">Header.tsx:93</a></li>\n          <li>면접 하위 라우트 <code>interview/cover-letter</code>의 전체 경로 <code>/interview/cover-letter</code>에 이 문자열이 들어 있어 자기소개서 메뉴 조건이 참이 된다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx#L129-L132\">routes.tsx:129-132</a></li>\n          <li>같은 경로에서 모의 면접 메뉴도 <code>includes(\"/interview\")</code>로 참이라, 두 메뉴가 동시에 강조된다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L102\">Header.tsx:102</a></li>\n        </ol>\n      </dd>\n      <dt>결과</dt><dd>면접 화면에서 사용자가 현재 위치를 잘못 인식한다(자기소개서 메뉴와 모의 면접 메뉴가 함께 강조). 기능 동작이나 데이터에는 영향이 없는 UI 표시 오류다.</dd>\n    </dl>\n  </div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <svg viewBox=\"0 0 760 220\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node\"><rect x=\"20\" y=\"85\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"115\" text-anchor=\"middle\">routes.tsx</text></g>\n      <path class=\"edge\" d=\"M170,100 L260,50\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"205\" y=\"64\" text-anchor=\"middle\">layout</text>\n      <path class=\"edge\" d=\"M170,120 L260,170\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"205\" y=\"160\" text-anchor=\"middle\">/interview/cover-letter</text>\n      <g class=\"node\"><rect x=\"260\" y=\"25\" width=\"170\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"55\" text-anchor=\"middle\">DefaultLayout.tsx</text></g>\n      <path class=\"edge\" d=\"M430,50 L520,100\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"490\" y=\"66\" text-anchor=\"middle\">render</text>\n      <g class=\"node hot\"><rect x=\"520\" y=\"85\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"620\" y=\"115\" text-anchor=\"middle\">Common/Header.tsx</text></g>\n      <g class=\"node\"><rect x=\"260\" y=\"145\" width=\"230\" height=\"50\" rx=\"8\"/><text x=\"375\" y=\"175\" text-anchor=\"middle\">CoverLetterQuestionPage.tsx</text></g>\n      <path class=\"edge\" d=\"M490,170 L620,135\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"580\" y=\"168\" text-anchor=\"middle\">pathname 영향</text>\n    </svg>\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\">\n    <ol class=\"flow\">\n      <li>사용자가 모의 면접 메뉴(<code>/interview/select</code>)에서 자기소개서 기반 면접을 고른다.</li>\n      <li><code>/interview/cover-letter</code>로 이동하고 <code>CoverLetterQuestionPage</code>가 렌더된다.</li>\n      <li><code>DefaultLayout</code> 안의 <code>Header</code>가 <code>useLocation()</code>으로 얻은 <code>pathname</code>을 <code>nowPath</code>에 담아 다시 렌더한다.</li>\n      <li class=\"hot\">자기소개서 <code>li</code>의 조건 <code>nowPath.includes(\"/cover-letter\")</code>가 참이 되어 <code>text-accent</code>가 붙는다. <span class=\"badge hot\">증상 발생</span></li>\n      <li>모의 면접 <code>li</code>도 <code>includes(\"/interview\")</code>로 강조된다. 의도된 동작이다.</li>\n    </ol>\n  </div>\n\n  <h2>모듈별 상세 동작</h2>\n  <div class=\"card hot\">\n    <h3><code>frontend/src/components/Common/Header.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl>\n      <dt>역할</dt><dd>상단 헤더. 메뉴 3개를 그리고 현재 경로에 맞는 메뉴에 <code>text-accent</code>를 붙인다.</dd>\n      <dt>입력</dt><dd><code>isMinimize</code> prop, <code>useLocation().pathname</code>, 로그인 상태(store)</dd>\n      <dt>동작</dt><dd>라우트가 바뀔 때마다 리렌더되어 <code>nowPath</code>를 다시 계산한다. 기업/직무분석은 <code>===</code> 비교, 자기소개서·모의 면접은 <code>=== || includes</code> 비교를 쓴다.</dd>\n      <dt>출력</dt><dd>메뉴 <code>li</code>의 className(강조 여부)</dd>\n      <dt>이슈 관계</dt><dd>자기소개서 메뉴의 <code>includes(\"/cover-letter\")</code>가 <code>/interview/cover-letter</code>까지 잡는다. 이슈 추가 컨텍스트의 \"최근 헤더 강조 방식 수정\"이 이 <code>includes</code> 도입을 가리키는지는 이력을 확인하지 않아 <span class=\"badge guess\">추정</span>.</dd>\n    </dl>\n    <pre><code><span class=\"ln\">16</span>const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n<span class=\"ln\">91</span>&lt;li className={`${\n<span class=\"hl\"><span class=\"ln\">93</span>  nowPath === pathName[1] || nowPath.includes(\"/cover-letter\")</span>\n<span class=\"ln\">94</span>    ? \"text-accent\" : \"\"\n<span class=\"ln\">95</span>}`}&gt;\n<span class=\"ln\">98</span>  &lt;Link to=\"/cover-letter\"&gt;자기소개서&lt;/Link&gt;</code></pre>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L87-L108\">Header.tsx:87-108</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/routes/routes.tsx</code> <span class=\"badge role\">라우터</span></h3>\n    <dl>\n      <dt>역할</dt><dd>URL과 페이지 매핑. <code>cover-letter</code>(자기소개서 메뉴)와 <code>interview</code>의 자식 <code>cover-letter</code>가 둘 다 존재한다.</dd>\n      <dt>입력</dt><dd>URL</dd>\n      <dt>동작</dt><dd><code>interview/cover-letter</code>는 <code>CoverLetterQuestionPage</code>를 렌더한다.</dd>\n      <dt>출력</dt><dd>페이지 요소</dd>\n      <dt>이슈 관계</dt><dd>경로 문자열에 <code>/cover-letter</code>가 들어가는 면접 하위 경로를 만들어, Header의 부분 문자열 비교와 충돌한다.</dd>\n    </dl>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx#L109-L142\">routes.tsx:109-142</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/components/layouts/DefaultLayout.tsx</code> <span class=\"badge role\">레이아웃</span></h3>\n    <dl>\n      <dt>역할</dt><dd><code>Header</code>를 그리고 <code>Outlet</code>으로 하위 페이지를 렌더한다.</dd>\n      <dt>이슈 관계</dt><dd>면접 화면에서도 같은 Header가 렌더된다. 이 파일 자체에는 문제가 없다.</dd>\n    </dl>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/layouts/DefaultLayout.tsx#L4-L12\">DefaultLayout.tsx:4-12</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx</code> <span class=\"badge role\">페이지</span></h3>\n    <dl>\n      <dt>역할</dt><dd>자기소개서 기반 면접 질문 선택 화면. 이슈에서 말하는 화면이다.</dd>\n      <dt>이슈 관계</dt><dd>URL이 <code>/interview/cover-letter</code>라는 점만 영향을 준다. 이 컴포넌트는 Header 상태를 바꾸지 않는다.</dd>\n    </dl>\n  </div>\n\n  <h2>추가로 확인할 점</h2>\n  <ul>\n    <li>다른 하위 경로도 비슷하게 걸리는지(예: 마이페이지 <code>/mypage/cover-letter-list</code>는 <code>includes(\"/cover-letter\")</code>에 해당하지 않는다. 하이픈 뒤 문자열이라 <code>/cover-letter-list</code>가 <code>/cover-letter</code>를 포함하므로 실제로는 해당될 수 있다) — 코드로 판단했으며 화면에서는 확인하지 않았다. <span class=\"badge guess\">추정</span></li>\n    <li>승인 기준 2번(자기소개서 메뉴 페이지에서 기존처럼 강조): <code>/cover-letter/:id</code> 상세 페이지도 강조 대상인지 정해야 한다.</li>\n    <li>Header 33행의 <code>console.log(location)</code>은 이슈와 무관한 디버그 코드다.</li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx\"><code>frontend/src/components/Common/Header.tsx</code></a> — 메뉴 강조 로직</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx\"><code>frontend/src/routes/routes.tsx</code></a> — 라우트 정의</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/layouts/DefaultLayout.tsx\"><code>frontend/src/components/layouts/DefaultLayout.tsx</code></a> — Header 렌더</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx\"><code>frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx</code></a> — 해당 면접 화면</li>\n  </ul>\n\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n</main>\n</body>\n</html>\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_011MX7KumeQtPA2dpvUntarh",
+          "type": "tool_result",
+          "content": "File created successfully at: /home/runner/work/Hello-Job/Hello-Job/docs/issues/hj03-header-menu-highlight-interview-cover-letter.html (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "0a0214b7-67bf-4ff2-8c44-81af83a4f948",
+    "timestamp": "2026-12-18T11:40:58.996Z",
+    "tool_use_result": {
+      "type": "create",
+      "filePath": "/home/runner/work/Hello-Job/Hello-Job/docs/issues/hj03-header-menu-highlight-interview-cover-letter.html",
+      "content": "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>면접 자기소개 화면에서 헤더 메뉴가 강조돼요</title>\n<style>\n  :root {\n    --bg: #ffffff; --surface: #f6f7f9; --border: #e2e5ea; --text: #1d2330; --muted: #5d6675;\n    --accent: #2f6feb; --accent-soft: #e8f0fe; --hot: #d1242f; --hot-soft: #fdecee;\n    --guess: #9a6700; --guess-soft: #fff4d6; --code-bg: #f3f4f6;\n  }\n  @media (prefers-color-scheme: dark) {\n    :root {\n      --bg: #0f1218; --surface: #171b23; --border: #2a303b; --text: #e6e9ef; --muted: #9aa3b2;\n      --accent: #6ea8fe; --accent-soft: #1b2a44; --hot: #ff6b6b; --hot-soft: #3a1d22;\n      --guess: #e3b341; --guess-soft: #3a2f12; --code-bg: #1d222b;\n    }\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--bg); color: var(--text);\n    font: 15px/1.65 -apple-system, BlinkMacSystemFont, \"Apple SD Gothic Neo\", \"Pretendard\", \"Segoe UI\", sans-serif; }\n  main { max-width: 920px; margin: 0 auto; padding: 32px 16px 64px; }\n  a { color: var(--accent); }\n  h1 { font-size: 26px; line-height: 1.3; margin: 4px 0 8px; }\n  h2 { font-size: 19px; margin: 40px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--border); }\n  h3 { font-size: 16px; margin: 0 0 6px; }\n  .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 14px; }\n  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px; margin: 12px 0; }\n  .card.hot { border-color: var(--hot); background: var(--hot-soft); }\n  .badge { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px; vertical-align: middle; }\n  .badge.hot { color: var(--hot); background: var(--hot-soft); border: 1px solid var(--hot); }\n  .badge.guess { color: var(--guess); background: var(--guess-soft); border: 1px solid var(--guess); }\n  .badge.role { color: var(--accent); background: var(--accent-soft); }\n  dl { display: grid; grid-template-columns: 96px 1fr; gap: 6px 12px; margin: 10px 0 0; }\n  dt { color: var(--muted); font-size: 13px; }\n  dd { margin: 0; }\n  dd ol, dd ul { margin: 0; padding-left: 20px; }\n  dd li + li { margin-top: 4px; }\n  code { font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--code-bg); padding: 1px 5px; border-radius: 4px; }\n  pre { background: var(--code-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow-x: auto; margin: 10px 0; }\n  pre code { background: none; padding: 0; display: block; }\n  .ln { color: var(--muted); user-select: none; display: inline-block; width: 3ch; text-align: right; margin-right: 12px; }\n  .hl { background: var(--hot-soft); display: inline-block; width: 100%; }\n  .diagram { overflow-x: auto; }\n  .diagram svg { display: block; margin: 0 auto; max-width: 100%; height: auto; }\n  .diagram svg text { fill: var(--text); font: 13px -apple-system, \"Apple SD Gothic Neo\", sans-serif; }\n  .diagram .node rect { fill: var(--surface); stroke: var(--border); stroke-width: 1.5; }\n  .diagram .node.hot rect { fill: var(--hot-soft); stroke: var(--hot); }\n  .diagram .edge { stroke: var(--muted); stroke-width: 1.5; fill: none; }\n  .diagram .edge-label { fill: var(--muted); font-size: 11px; }\n  .legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; margin-top: 8px; color: var(--muted); font-size: 12px; }\n  .legend .swatch { width: 14px; height: 14px; border-radius: 3px; background: var(--hot-soft); border: 1.5px solid var(--hot); }\n  ol.flow { list-style: none; counter-reset: step; padding: 0; margin: 12px 0; }\n  ol.flow li { counter-increment: step; position: relative; padding: 8px 12px 8px 44px; border-left: 2px solid var(--border); margin-left: 14px; }\n  ol.flow li::before { content: counter(step); position: absolute; left: -15px; top: 8px; width: 28px; height: 28px; border-radius: 50%;\n    background: var(--accent-soft); color: var(--accent); font-weight: 700; font-size: 13px; display: grid; place-items: center; }\n  ol.flow li.hot { border-left-color: var(--hot); }\n  ol.flow li.hot::before { background: var(--hot); color: #fff; }\n  ul.files { padding-left: 18px; }\n  footer { margin-top: 48px; color: var(--muted); font-size: 12px; }\n  @media (max-width: 560px) { dl { grid-template-columns: 1fr; } dt { margin-top: 6px; } }\n</style>\n</head>\n<body>\n<main>\n  <div class=\"meta\">\n    <span>이슈 (번호 없음, 브랜치 <code>case/hj03</code>)</span>\n    <span>작성 기준 커밋 <code>3a357bb</code></span>\n    <span>2026-12-18</span>\n  </div>\n  <h1>면접 자기소개 화면에서 헤더 메뉴가 강조돼요</h1>\n\n  <h2>이슈 요약</h2>\n  <div class=\"card\">\n    <dl>\n      <dt>문제</dt><dd>면접 진행 중 자기소개서 기반 질문 화면(<code>/interview/cover-letter</code>)으로 가면 헤더의 \"자기소개서\" 메뉴가 강조된다. 이 화면은 자기소개서 메뉴 페이지가 아니므로 강조되지 않아야 한다.</dd>\n      <dt>문제 원인</dt>\n      <dd>\n        <ol>\n          <li>자기소개서 메뉴의 강조 조건이 <code>nowPath.includes(\"/cover-letter\")</code>로, 경로 \"시작\"이 아니라 \"포함\" 여부만 본다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L93\">Header.tsx:93</a></li>\n          <li>면접 하위 라우트 <code>interview/cover-letter</code>의 전체 경로 <code>/interview/cover-letter</code>에 이 문자열이 들어 있어 자기소개서 메뉴 조건이 참이 된다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx#L129-L132\">routes.tsx:129-132</a></li>\n          <li>같은 경로에서 모의 면접 메뉴도 <code>includes(\"/interview\")</code>로 참이라, 두 메뉴가 동시에 강조된다. <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L102\">Header.tsx:102</a></li>\n        </ol>\n      </dd>\n      <dt>결과</dt><dd>면접 화면에서 사용자가 현재 위치를 잘못 인식한다(자기소개서 메뉴와 모의 면접 메뉴가 함께 강조). 기능 동작이나 데이터에는 영향이 없는 UI 표시 오류다.</dd>\n    </dl>\n  </div>\n\n  <h2>연관 모듈 지도</h2>\n  <div class=\"card diagram\">\n    <svg viewBox=\"0 0 760 220\" role=\"img\" aria-label=\"모듈 관계도\">\n      <defs><marker id=\"arrow\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto-start-reverse\">\n        <path d=\"M0,0 L10,5 L0,10 z\" fill=\"currentColor\" style=\"color:var(--muted)\"/></marker></defs>\n      <g class=\"node\"><rect x=\"20\" y=\"85\" width=\"150\" height=\"50\" rx=\"8\"/><text x=\"95\" y=\"115\" text-anchor=\"middle\">routes.tsx</text></g>\n      <path class=\"edge\" d=\"M170,100 L260,50\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"205\" y=\"64\" text-anchor=\"middle\">layout</text>\n      <path class=\"edge\" d=\"M170,120 L260,170\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"205\" y=\"160\" text-anchor=\"middle\">/interview/cover-letter</text>\n      <g class=\"node\"><rect x=\"260\" y=\"25\" width=\"170\" height=\"50\" rx=\"8\"/><text x=\"345\" y=\"55\" text-anchor=\"middle\">DefaultLayout.tsx</text></g>\n      <path class=\"edge\" d=\"M430,50 L520,100\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"490\" y=\"66\" text-anchor=\"middle\">render</text>\n      <g class=\"node hot\"><rect x=\"520\" y=\"85\" width=\"200\" height=\"50\" rx=\"8\"/><text x=\"620\" y=\"115\" text-anchor=\"middle\">Common/Header.tsx</text></g>\n      <g class=\"node\"><rect x=\"260\" y=\"145\" width=\"230\" height=\"50\" rx=\"8\"/><text x=\"375\" y=\"175\" text-anchor=\"middle\">CoverLetterQuestionPage.tsx</text></g>\n      <path class=\"edge\" d=\"M490,170 L620,135\" marker-end=\"url(#arrow)\"/>\n      <text class=\"edge-label\" x=\"580\" y=\"168\" text-anchor=\"middle\">pathname 영향</text>\n    </svg>\n    <div class=\"legend\"><span class=\"swatch\"></span>빨간색 칸 = 이슈 발생 지점</div>\n  </div>\n\n  <h2>동작 흐름</h2>\n  <div class=\"card\">\n    <ol class=\"flow\">\n      <li>사용자가 모의 면접 메뉴(<code>/interview/select</code>)에서 자기소개서 기반 면접을 고른다.</li>\n      <li><code>/interview/cover-letter</code>로 이동하고 <code>CoverLetterQuestionPage</code>가 렌더된다.</li>\n      <li><code>DefaultLayout</code> 안의 <code>Header</code>가 <code>useLocation()</code>으로 얻은 <code>pathname</code>을 <code>nowPath</code>에 담아 다시 렌더한다.</li>\n      <li class=\"hot\">자기소개서 <code>li</code>의 조건 <code>nowPath.includes(\"/cover-letter\")</code>가 참이 되어 <code>text-accent</code>가 붙는다. <span class=\"badge hot\">증상 발생</span></li>\n      <li>모의 면접 <code>li</code>도 <code>includes(\"/interview\")</code>로 강조된다. 의도된 동작이다.</li>\n    </ol>\n  </div>\n\n  <h2>모듈별 상세 동작</h2>\n  <div class=\"card hot\">\n    <h3><code>frontend/src/components/Common/Header.tsx</code> <span class=\"badge role\">컴포넌트</span> <span class=\"badge hot\">이슈 지점</span></h3>\n    <dl>\n      <dt>역할</dt><dd>상단 헤더. 메뉴 3개를 그리고 현재 경로에 맞는 메뉴에 <code>text-accent</code>를 붙인다.</dd>\n      <dt>입력</dt><dd><code>isMinimize</code> prop, <code>useLocation().pathname</code>, 로그인 상태(store)</dd>\n      <dt>동작</dt><dd>라우트가 바뀔 때마다 리렌더되어 <code>nowPath</code>를 다시 계산한다. 기업/직무분석은 <code>===</code> 비교, 자기소개서·모의 면접은 <code>=== || includes</code> 비교를 쓴다.</dd>\n      <dt>출력</dt><dd>메뉴 <code>li</code>의 className(강조 여부)</dd>\n      <dt>이슈 관계</dt><dd>자기소개서 메뉴의 <code>includes(\"/cover-letter\")</code>가 <code>/interview/cover-letter</code>까지 잡는다. 이슈 추가 컨텍스트의 \"최근 헤더 강조 방식 수정\"이 이 <code>includes</code> 도입을 가리키는지는 이력을 확인하지 않아 <span class=\"badge guess\">추정</span>.</dd>\n    </dl>\n    <pre><code><span class=\"ln\">16</span>const pathName = [\"/corporate-search\", \"/cover-letter\", \"/interview\"];\n<span class=\"ln\">91</span>&lt;li className={`${\n<span class=\"hl\"><span class=\"ln\">93</span>  nowPath === pathName[1] || nowPath.includes(\"/cover-letter\")</span>\n<span class=\"ln\">94</span>    ? \"text-accent\" : \"\"\n<span class=\"ln\">95</span>}`}&gt;\n<span class=\"ln\">98</span>  &lt;Link to=\"/cover-letter\"&gt;자기소개서&lt;/Link&gt;</code></pre>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx#L87-L108\">Header.tsx:87-108</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/routes/routes.tsx</code> <span class=\"badge role\">라우터</span></h3>\n    <dl>\n      <dt>역할</dt><dd>URL과 페이지 매핑. <code>cover-letter</code>(자기소개서 메뉴)와 <code>interview</code>의 자식 <code>cover-letter</code>가 둘 다 존재한다.</dd>\n      <dt>입력</dt><dd>URL</dd>\n      <dt>동작</dt><dd><code>interview/cover-letter</code>는 <code>CoverLetterQuestionPage</code>를 렌더한다.</dd>\n      <dt>출력</dt><dd>페이지 요소</dd>\n      <dt>이슈 관계</dt><dd>경로 문자열에 <code>/cover-letter</code>가 들어가는 면접 하위 경로를 만들어, Header의 부분 문자열 비교와 충돌한다.</dd>\n    </dl>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx#L109-L142\">routes.tsx:109-142</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/components/layouts/DefaultLayout.tsx</code> <span class=\"badge role\">레이아웃</span></h3>\n    <dl>\n      <dt>역할</dt><dd><code>Header</code>를 그리고 <code>Outlet</code>으로 하위 페이지를 렌더한다.</dd>\n      <dt>이슈 관계</dt><dd>면접 화면에서도 같은 Header가 렌더된다. 이 파일 자체에는 문제가 없다.</dd>\n    </dl>\n    <a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/layouts/DefaultLayout.tsx#L4-L12\">DefaultLayout.tsx:4-12</a>\n  </div>\n\n  <div class=\"card\">\n    <h3><code>frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx</code> <span class=\"badge role\">페이지</span></h3>\n    <dl>\n      <dt>역할</dt><dd>자기소개서 기반 면접 질문 선택 화면. 이슈에서 말하는 화면이다.</dd>\n      <dt>이슈 관계</dt><dd>URL이 <code>/interview/cover-letter</code>라는 점만 영향을 준다. 이 컴포넌트는 Header 상태를 바꾸지 않는다.</dd>\n    </dl>\n  </div>\n\n  <h2>추가로 확인할 점</h2>\n  <ul>\n    <li>다른 하위 경로도 비슷하게 걸리는지(예: 마이페이지 <code>/mypage/cover-letter-list</code>는 <code>includes(\"/cover-letter\")</code>에 해당하지 않는다. 하이픈 뒤 문자열이라 <code>/cover-letter-list</code>가 <code>/cover-letter</code>를 포함하므로 실제로는 해당될 수 있다) — 코드로 판단했으며 화면에서는 확인하지 않았다. <span class=\"badge guess\">추정</span></li>\n    <li>승인 기준 2번(자기소개서 메뉴 페이지에서 기존처럼 강조): <code>/cover-letter/:id</code> 상세 페이지도 강조 대상인지 정해야 한다.</li>\n    <li>Header 33행의 <code>console.log(location)</code>은 이슈와 무관한 디버그 코드다.</li>\n  </ul>\n\n  <h2>참고 파일</h2>\n  <ul class=\"files\">\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/Common/Header.tsx\"><code>frontend/src/components/Common/Header.tsx</code></a> — 메뉴 강조 로직</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/routes/routes.tsx\"><code>frontend/src/routes/routes.tsx</code></a> — 라우트 정의</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/components/layouts/DefaultLayout.tsx\"><code>frontend/src/components/layouts/DefaultLayout.tsx</code></a> — Header 렌더</li>\n    <li><a href=\"https://github.com/kub938/Hello-Job/blob/3a357bb05b4122d700344991320dc8618d7f099e/frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx\"><code>frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx</code></a> — 해당 면접 화면</li>\n  </ul>\n\n  <footer>issue-explainer 스킬로 생성됨 · 이 문서는 작성 시점 커밋의 코드를 기준으로 한다.</footer>\n</main>\n</body>\n</html>\n",
+      "structuredPatch": [],
+      "originalFile": null,
+      "userModified": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_011MX7KumeQtPA2dpvUntarh",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98P7Lz3NsgsAz6VCGr8",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "tool_use",
+          "id": "toolu_01GugWwWqGBvx8SWgz9k7yxV",
+          "name": "Write",
+          "input": {
+            "file_path": "/home/runner/work/_temp/cbm/manifest.json",
+            "content": "{ \"files\": [\"frontend/src/components/Common/Header.tsx\", \"frontend/src/routes/routes.tsx\", \"frontend/src/components/layouts/DefaultLayout.tsx\", \"frontend/src/components/layouts/StandardLayout.tsx\", \"frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx\"] }\n"
+          },
+          "caller": {
+            "type": "direct"
+          }
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 450,
+        "cache_read_input_tokens": 35303,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 450
+        },
+        "output_tokens": 53,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "9c4a6686-4cbb-4e40-8d39-e68130d6c97b",
+    "timestamp": "2026-12-18T11:40:59.811Z",
+    "request_id": "req_011Ci98P7H1zh87BsDRPNgWC",
+    "wire_tool_inputs": {
+      "toolu_01GugWwWqGBvx8SWgz9k7yxV": {
+        "file_path": "/home/runner/work/_temp/cbm/manifest.json",
+        "content": "{ \"files\": [\"frontend/src/components/Common/Header.tsx\", \"frontend/src/routes/routes.tsx\", \"frontend/src/components/layouts/DefaultLayout.tsx\", \"frontend/src/components/layouts/StandardLayout.tsx\", \"frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx\"] }\n"
+      }
+    }
+  },
+  {
+    "type": "user",
+    "message": {
+      "role": "user",
+      "content": [
+        {
+          "tool_use_id": "toolu_01GugWwWqGBvx8SWgz9k7yxV",
+          "type": "tool_result",
+          "content": "File created successfully at: /home/runner/work/_temp/cbm/manifest.json (file state is current in your context — no need to Read it back)"
+        }
+      ]
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "9d82bf57-64a1-4350-a414-3f4273ea7e54",
+    "timestamp": "2026-12-18T11:40:59.818Z",
+    "tool_use_result": {
+      "type": "create",
+      "filePath": "/home/runner/work/_temp/cbm/manifest.json",
+      "content": "{ \"files\": [\"frontend/src/components/Common/Header.tsx\", \"frontend/src/routes/routes.tsx\", \"frontend/src/components/layouts/DefaultLayout.tsx\", \"frontend/src/components/layouts/StandardLayout.tsx\", \"frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx\"] }\n",
+      "structuredPatch": [],
+      "originalFile": null,
+      "userModified": false
+    },
+    "tool_result_meta": [
+      {
+        "id": "toolu_01GugWwWqGBvx8SWgz9k7yxV",
+        "permission_decision": {
+          "decision": "accept",
+          "source": "config",
+          "reason_type": "rule"
+        }
+      }
+    ]
+  },
+  {
+    "type": "assistant",
+    "message": {
+      "model": "claude-sonnet-5-5",
+      "id": "msg_011Ci98Rxpc5cuy5x6VjBomf",
+      "type": "message",
+      "role": "assistant",
+      "content": [
+        {
+          "type": "text",
+          "text": "`docs/issues/hj03-header-menu-highlight-interview-cover-letter.html`과 `/home/runner/work/_temp/cbm/manifest.json`을 만들었습니다. 스킬의 6단계(커밋, push, 댓글)는 하지 않았습니다. 화면에서 직접 확인하지는 않았고 코드만 읽고 분석했습니다.\n\n**원인:** `frontend/src/components/Common/Header.tsx:93`에서 자기소개서 메뉴를 `nowPath.includes(\"/cover-letter\")`로 판정합니다. 면접 하위 라우트 `/interview/cover-letter`(`routes.tsx:129-132`)에도 이 문자열이 들어 있어서, 이 화면에서 자기소개서 메뉴가 강조됩니다. 모의 면접 메뉴도 `includes(\"/interview\")`로 함께 강조됩니다.\n\n**추정으로 표시한 부분:** 이슈의 \"최근 헤더 강조 방식 수정\"이 이 `includes` 도입을 가리키는지는 git 이력을 보지 않아 추정으로 남겼습니다.\n\n**문서의 오류:** \"추가로 확인할 점\"의 첫 항목은 앞뒤가 안 맞게 적혔습니다. 마이페이지 `/mypage/cover-letter-list`가 해당 안 된다고 썼다가 괄호 안에서 실제로는 해당될 수 있다고 뒤집었습니다. 코드상으로는 `/cover-letter-list`가 `/cover-letter`를 포함하므로 해당될 가능성이 높고, 문서에는 추정 배지를 붙였습니다. 다듬기 전에는 이 문장을 그대로 믿지 마세요.\n\n**manifest.json:** 파일은 수정 가능성이 높은 순서로 5개입니다.\n1. `frontend/src/components/Common/Header.tsx`\n2. `frontend/src/routes/routes.tsx`\n3. `frontend/src/components/layouts/DefaultLayout.tsx`\n4. `frontend/src/components/layouts/StandardLayout.tsx`\n5. `frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx`\n\n고칠 곳은 사실상 `Header.tsx` 하나이고, 나머지는 연관 파일입니다. `.claude/context/`의 정적 분석 파일은 열지 않았습니다. Grep으로 Header 사용처를 직접 확인했습니다."
+        }
+      ],
+      "container": null,
+      "stop_reason": null,
+      "stop_sequence": null,
+      "stop_details": null,
+      "usage": {
+        "input_tokens": 2,
+        "cache_creation_input_tokens": 7478,
+        "cache_read_input_tokens": 35753,
+        "cache_creation": {
+          "ephemeral_5m_input_tokens": 0,
+          "ephemeral_1h_input_tokens": 7478
+        },
+        "output_tokens": 875,
+        "service_tier": "standard",
+        "inference_geo": "global",
+        "speed": "standard"
+      },
+      "input_transformations": [],
+      "diagnostics": null,
+      "context_management": null
+    },
+    "parent_tool_use_id": null,
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "uuid": "2d13ca7c-ab22-4ece-8623-72b375846cba",
+    "timestamp": "2026-12-18T11:41:05.827Z",
+    "request_id": "req_011Ci98RxmP2kg6bGYfHCvQu"
+  },
+  {
+    "type": "rate_limit_event",
+    "rate_limit_info": {
+      "status": "allowed",
+      "resetsAt": 1797601800,
+      "rateLimitType": "five_hour",
+      "overageStatus": "rejected",
+      "overageDisabledReason": "org_level_disabled",
+      "isUsingOverage": false,
+      "unifiedWindows": {
+        "five_hour": {
+          "utilization": 0.82,
+          "resetsAt": 1797601800,
+          "status": "allowed"
+        },
+        "seven_day": {
+          "utilization": 0.29,
+          "resetsAt": 1797764400,
+          "status": "allowed"
+        }
+      }
+    },
+    "uuid": "fb145452-d720-4078-b934-f1dfb3b2eec3",
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "written_at": "2026-12-18T11:41:05.829Z"
+  },
+  {
+    "duration_api_ms": 56716,
+    "stop_reason": "end_turn",
+    "session_id": "9f441607-9c08-450f-8653-e6604227cb5f",
+    "total_cost_usd": 0.2249436,
+    "usage": {
+      "input_tokens": 14,
+      "cache_creation_input_tokens": 27853,
+      "cache_read_input_tokens": 194634,
+      "output_tokens": 9372,
+      "output_tokens_details": {
+        "thinking_tokens": 53
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 27853,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 875,
+          "cache_read_input_tokens": 35753,
+          "cache_creation_input_tokens": 7478,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 7478
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    },
+    "modelUsage": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 14,
+        "outputTokens": 9372,
+        "cacheReadInputTokens": 194634,
+        "cacheCreationInputTokens": 27853,
+        "webSearchRequests": 0,
+        "costUSD": 0.2246234,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 53,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 27853,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1762,
+        "outputTokens": 288,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0003202,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 263,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "permission_denials": [],
+    "terminal_reason": "completed",
+    "fast_mode_state": "off",
+    "fast_mode_disabled_reason": "sdk_opt_in_required",
+    "subagent_stats": {
+      "spawned": 0,
+      "requested": {
+        "background": 0,
+        "foreground": 0,
+        "unset": 0
+      },
+      "started_in_background": 0,
+      "max_depth": 0,
+      "spawned_by_subagents": 0,
+      "completed": 0,
+      "failed": 0,
+      "killed": {
+        "parent": 0,
+        "user": 0,
+        "system": 0
+      },
+      "refused": {
+        "depth_limit": 0,
+        "concurrency_limit": 0,
+        "budget": 0
+      },
+      "by_type": {}
+    },
+    "safety_stops": 0,
+    "is_error": false,
+    "num_turns": 13,
+    "subtype": "success",
+    "api_error_status": null,
+    "result": "`docs/issues/hj03-header-menu-highlight-interview-cover-letter.html`과 `/home/runner/work/_temp/cbm/manifest.json`을 만들었습니다. 스킬의 6단계(커밋, push, 댓글)는 하지 않았습니다. 화면에서 직접 확인하지는 않았고 코드만 읽고 분석했습니다.\n\n**원인:** `frontend/src/components/Common/Header.tsx:93`에서 자기소개서 메뉴를 `nowPath.includes(\"/cover-letter\")`로 판정합니다. 면접 하위 라우트 `/interview/cover-letter`(`routes.tsx:129-132`)에도 이 문자열이 들어 있어서, 이 화면에서 자기소개서 메뉴가 강조됩니다. 모의 면접 메뉴도 `includes(\"/interview\")`로 함께 강조됩니다.\n\n**추정으로 표시한 부분:** 이슈의 \"최근 헤더 강조 방식 수정\"이 이 `includes` 도입을 가리키는지는 git 이력을 보지 않아 추정으로 남겼습니다.\n\n**문서의 오류:** \"추가로 확인할 점\"의 첫 항목은 앞뒤가 안 맞게 적혔습니다. 마이페이지 `/mypage/cover-letter-list`가 해당 안 된다고 썼다가 괄호 안에서 실제로는 해당될 수 있다고 뒤집었습니다. 코드상으로는 `/cover-letter-list`가 `/cover-letter`를 포함하므로 해당될 가능성이 높고, 문서에는 추정 배지를 붙였습니다. 다듬기 전에는 이 문장을 그대로 믿지 마세요.\n\n**manifest.json:** 파일은 수정 가능성이 높은 순서로 5개입니다.\n1. `frontend/src/components/Common/Header.tsx`\n2. `frontend/src/routes/routes.tsx`\n3. `frontend/src/components/layouts/DefaultLayout.tsx`\n4. `frontend/src/components/layouts/StandardLayout.tsx`\n5. `frontend/src/pages/Interview/pages/CoverLetterQuestionPage.tsx`\n\n고칠 곳은 사실상 `Header.tsx` 하나이고, 나머지는 연관 파일입니다. `.claude/context/`의 정적 분석 파일은 열지 않았습니다. Grep으로 Header 사용처를 직접 확인했습니다.",
+    "ttft_ms": 1708,
+    "type": "result",
+    "duration_ms": 55559,
+    "uuid": "f370e5e6-87d1-4445-a668-a48a108d87d5",
+    "ttft_stream_ms": 1291,
+    "time_to_request_ms": 362,
+    "first_content_frame_ms": 1291,
+    "queued_turn_count": 0,
+    "result_index": 0,
+    "model_usage_since_last_result": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 14,
+        "outputTokens": 9372,
+        "cacheReadInputTokens": 194634,
+        "cacheCreationInputTokens": 27853,
+        "webSearchRequests": 0,
+        "costUSD": 0.2246234,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 53,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 27853,
+        "canonicalModel": "claude-sonnet-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 1762,
+        "outputTokens": 288,
+        "cacheReadInputTokens": 0,
+        "cacheCreationInputTokens": 0,
+        "webSearchRequests": 0,
+        "costUSD": 0.0003202,
+        "contextWindow": 1000000,
+        "maxOutputTokens": 128000,
+        "thinkingTokens": 263,
+        "cacheCreationEphemeral5mInputTokens": 0,
+        "cacheCreationEphemeral1hInputTokens": 0,
+        "canonicalModel": "claude-haiku-5-5",
+        "provider": "firstParty",
+        "costBasis": "list"
+      }
+    },
+    "written_at": "2026-12-18T11:41:05.832Z"
+  }
+]
