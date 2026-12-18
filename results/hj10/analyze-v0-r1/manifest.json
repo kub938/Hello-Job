@@ -1,0 +1,1 @@
+{ "files": ["frontend/src/hooks/coverLetterHooks.ts", "frontend/src/pages/CoverLetter/CoverLetter.tsx", "frontend/src/pages/CoverLetter/components/QuestionStep.tsx", "frontend/src/pages/CoverLetter/components/CoverLetterEditor.tsx", "frontend/src/api/coverLetterApi.ts", "frontend/src/types/coverLetterTypes.ts", "frontend/src/types/coverLetterApiType.ts"] }
